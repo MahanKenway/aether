@@ -1,0 +1,43 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/companion_controller.gd" id="1_comp"]
+[ext_resource type="Script" path="res://scripts/core/state_machine.gd" id="2_sm"]
+[ext_resource type="Script" path="res://scripts/combat/companion_follow_state.gd" id="3_follow"]
+[ext_resource type="Script" path="res://scripts/combat/companion_attack_state.gd" id="4_attack"]
+[ext_resource type="Resource" path="res://data/character_aether_wisp.tres" id="10_wisp"]
+[ext_resource type="Resource" path="res://data/ability_light.tres" id="11_light"]
+[ext_resource type="Resource" path="res://data/ability_aether_bolt.tres" id="12_bolt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_col"]
+size = Vector2(20, 20)
+
+[node name="Companion" type="CharacterBody2D"]
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1_comp")
+character_data = ExtResource("10_wisp")
+basic_attack = ExtResource("11_light")
+special_ability = ExtResource("12_bolt")
+
+[node name="StateMachine" type="Node" parent="."]
+script = ExtResource("2_sm")
+initial_state = "Follow"
+
+[node name="Follow" type="Node" parent="StateMachine"]
+script = ExtResource("3_follow")
+
+[node name="Attack" type="Node" parent="StateMachine"]
+script = ExtResource("4_attack")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_col")
+
+[node name="Visual" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -8)
+
+[node name="HPBar" type="ProgressBar" parent="."]
+offset_left = -20.0
+offset_top = -28.0
+offset_right = 20.0
+offset_bottom = -21.0
+show_percentage = false

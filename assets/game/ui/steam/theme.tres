@@ -1,0 +1,80 @@
+[gd_resource type="Theme" format=3 uid="uid://bibo5rogtor17"]
+
+[ext_resource type="StyleBox" path="res://assets/game/ui/steam/panel_tex.tres" id="1_panel"]
+[ext_resource type="StyleBox" path="res://assets/game/ui/steam/btn_green_n_tex.tres" id="2_bn"]
+[ext_resource type="StyleBox" path="res://assets/game/ui/steam/btn_green_h_tex.tres" id="3_bh"]
+[ext_resource type="StyleBox" path="res://assets/game/ui/steam/btn_green_p_tex.tres" id="4_bp"]
+[ext_resource type="FontFile" uid="uid://bq1gnplkal67o" path="res://assets/game/fonts/PressStart2P-Regular.ttf" id="8_pix"]
+[ext_resource type="StyleBox" path="res://assets/game/ui/steam/slot_tex.tres" id="9_slot"]
+
+[sub_resource type="StyleBoxFlat" id="SB_bar_bg"]
+bg_color = Color(0.145, 0.094, 0.055, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.376, 0.224, 0.157, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxEmpty" id="SB_btn_focus"]
+
+[sub_resource type="StyleBoxFlat" id="SB_bar_fill_hp"]
+bg_color = Color(0.827, 0.412, 0.392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.447, 0.16, 0.133, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_bar_fill_pressure"]
+bg_color = Color(0.898, 0.753, 0.286, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.482, 0.345, 0.075, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_bar_fill_resonance"]
+bg_color = Color(0.408, 0.78, 0.682, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.157, 0.42, 0.365, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_slot_ready"]
+bg_color = Color(0.85, 0.66, 0.28, 0.28)
+
+[resource]
+Button/colors/font_color = Color(0.098, 0.075, 0.055, 1)
+Button/colors/font_disabled_color = Color(0.322, 0.278, 0.22, 0.72)
+Button/colors/font_focus_color = Color(0.043, 0.031, 0.02, 1)
+Button/colors/font_hover_color = Color(0.043, 0.031, 0.02, 1)
+Button/colors/font_hover_pressed_color = Color(0.043, 0.031, 0.02, 1)
+Button/colors/font_pressed_color = Color(0.043, 0.031, 0.02, 1)
+Button/font_sizes/font_size = 8
+Button/fonts/font = ExtResource("8_pix")
+Button/styles/disabled = SubResource("SB_bar_bg")
+Button/styles/focus = SubResource("SB_btn_focus")
+Button/styles/hover = ExtResource("3_bh")
+Button/styles/hover_pressed = ExtResource("4_bp")
+Button/styles/normal = ExtResource("2_bn")
+Button/styles/pressed = ExtResource("4_bp")
+Label/colors/font_color = Color(0.93, 0.89, 0.78, 1)
+Label/font_sizes/font_size = 14
+Panel/styles/panel = ExtResource("1_panel")
+PanelContainer/styles/panel = ExtResource("1_panel")
+ProgressBar/styles/background = SubResource("SB_bar_bg")
+ProgressBar/styles/fill = SubResource("SB_bar_fill_hp")
+TooltipLabel/colors/font_color = Color(0.95, 0.9, 0.78, 1)
+TooltipLabel/font_sizes/font_size = 11
+TooltipPanel/styles/panel = ExtResource("1_panel")
+steam/styles/hud_bar_bg = SubResource("SB_bar_bg")
+steam/styles/hud_fill_hp = SubResource("SB_bar_fill_hp")
+steam/styles/hud_fill_pressure = SubResource("SB_bar_fill_pressure")
+steam/styles/hud_fill_resonance = SubResource("SB_bar_fill_resonance")
+steam/styles/slot = ExtResource("9_slot")
+steam/styles/slot_ready = SubResource("SB_slot_ready")

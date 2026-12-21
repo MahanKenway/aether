@@ -1,0 +1,58 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/player_controller.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/core/state_machine.gd" id="2_sm"]
+[ext_resource type="Script" path="res://scripts/characters/player_idle_state.gd" id="3_idle"]
+[ext_resource type="Script" path="res://scripts/characters/player_move_state.gd" id="4_move"]
+[ext_resource type="Script" path="res://scripts/characters/player_dash_state.gd" id="5_dash"]
+[ext_resource type="Script" path="res://scripts/characters/player_light_attack_state.gd" id="6_light"]
+[ext_resource type="Script" path="res://scripts/characters/player_heavy_attack_state.gd" id="7_heavy"]
+[ext_resource type="Script" path="res://scripts/characters/player_hurt_state.gd" id="8_hurt"]
+[ext_resource type="Script" path="res://scripts/characters/player_parry_state.gd" id="9_parry"]
+[ext_resource type="Resource" path="res://data/character_hero.tres" id="10_hero"]
+[ext_resource type="Resource" path="res://data/ability_light.tres" id="11_light"]
+[ext_resource type="Resource" path="res://data/ability_heavy.tres" id="12_heavy"]
+[ext_resource type="Resource" path="res://data/link_twin_strike.tres" id="13_link"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_col"]
+size = Vector2(22, 22)
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 1
+collision_mask = 1
+script = ExtResource("1_player")
+character_data = ExtResource("10_hero")
+light_attack = ExtResource("11_light")
+heavy_attack = ExtResource("12_heavy")
+burst_link = ExtResource("13_link")
+
+[node name="StateMachine" type="Node" parent="."]
+script = ExtResource("2_sm")
+initial_state = "Idle"
+
+[node name="Idle" type="Node" parent="StateMachine"]
+script = ExtResource("3_idle")
+
+[node name="Move" type="Node" parent="StateMachine"]
+script = ExtResource("4_move")
+
+[node name="Dash" type="Node" parent="StateMachine"]
+script = ExtResource("5_dash")
+
+[node name="LightAttack" type="Node" parent="StateMachine"]
+script = ExtResource("6_light")
+
+[node name="HeavyAttack" type="Node" parent="StateMachine"]
+script = ExtResource("7_heavy")
+
+[node name="Hurt" type="Node" parent="StateMachine"]
+script = ExtResource("8_hurt")
+
+[node name="Parry" type="Node" parent="StateMachine"]
+script = ExtResource("9_parry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_col")
+
+[node name="Visual" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -8)

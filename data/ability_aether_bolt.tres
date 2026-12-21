@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ability_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Aether Bolt"
+description = "Companion special: an aether burst around the caster."
+power = 25
+target_type = 3
+ability_type = 1
+resonance_gain = 0
+cooldown_sec = 6.0
+effect_radius = 100.0

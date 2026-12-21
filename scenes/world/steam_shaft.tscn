@@ -1,0 +1,85 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/shaft_painter.gd" id="1_painter"]
+[ext_resource type="PackedScene" path="res://scenes/characters/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/characters/companion.tscn" id="3_comp"]
+[ext_resource type="Resource" path="res://data/character_aether_wisp.tres" id="4_wisp"]
+[ext_resource type="Script" path="res://scripts/world/camera_profile_node.gd" id="5_profn"]
+[ext_resource type="Script" path="res://resources/scene_camera_profile.gd" id="6_prof"]
+[ext_resource type="Script" path="res://scripts/world/shaft_spawn.gd" id="7_placer"]
+[ext_resource type="Script" path="res://scripts/world/plane_gate.gd" id="8_gate"]
+[ext_resource type="Script" path="res://scripts/test_ui.gd" id="9_ui"]
+
+[sub_resource type="Resource" id="ProfileSide"]
+script = ExtResource("6_prof")
+camera_mode = 1
+gravity_scale = 1.0
+jump_velocity = -323.0
+air_dash = true
+coyote_sec = 0.1
+variable_jump_sec = 0.2
+apex_hang = true
+jump_buffer_sec = 0.15
+
+[node name="SteamShaft" type="Node2D"]
+script = ExtResource("1_painter")
+
+[node name="CameraProfile" type="Node" parent="."]
+script = ExtResource("5_profn")
+profile = SubResource("ProfileSide")
+
+[node name="Actors" type="Node2D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(136, 700)
+
+[node name="Wisp" parent="." instance=ExtResource("3_comp")]
+position = Vector2(166, 716)
+character_data = ExtResource("4_wisp")
+
+[node name="Spawn_ShaftEntry" type="Marker2D" parent="."]
+position = Vector2(136, 700)
+groups=["shaft_entry"]
+
+[node name="ShaftPlacer" type="Node2D" parent="."]
+script = ExtResource("7_placer")
+
+[node name="GateToBrasswater" type="Area2D" parent="."]
+script = ExtResource("8_gate")
+position = Vector2(24, 676)
+target_scene = "res://scenes/world/brasswater_city.tscn"
+target_spawn = "ShaftGate"
+gate_name = "< Brasswater — Pressure Hatch"
+flip_camera = false
+style = "hatch"
+
+[node name="GateToCity" type="Area2D" parent="."]
+script = ExtResource("8_gate")
+position = Vector2(2304, 1388)
+target_scene = "res://scenes/world/city.tscn"
+target_spawn = "ShaftReturn"
+gate_name = "< Autumn Town — Lift"
+flip_camera = false
+style = "lift"
+
+[node name="Spawn_ShaftReturn" type="Marker2D" parent="."]
+position = Vector2(2240, 1388)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TestUI" type="Control" parent="UI"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("9_ui")
+[node name="ShortcutVent" type="Area2D" parent="."]
+position = Vector2(1256, 1025)
+script = ExtResource("8_gate")
+target_scene = "res://scenes/world/brasswater_city.tscn"
+target_spawn = "ShaftGate"
+gate_name = "< Brasswater - Vent Shortcut"
+flip_camera = false
+style = "hatch"
+require_interact = true

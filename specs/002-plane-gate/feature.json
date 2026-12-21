@@ -1,0 +1,12 @@
+{
+  "feature_id": "002-plane-gate",
+  "branch_name": "002-plane-gate",
+  "created": "2026-09-16",
+  "status": "clarified",
+  "phase": 4,
+  "title": "Plane Gate — Diegetic Transitions",
+  "source_plan": "docs/SLICE_PLAN.md#phase-4",
+  "depends_on": ["001-steam-shaft"],
+  "commands_run": ["speckit.specify", "speckit.clarify"],
+  "pending": ["speckit.plan", "speckit.checklist", "speckit.tasks", "speckit.analyze", "speckit.implement", "speckit.converge"]
+}

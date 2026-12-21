@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/copper_boiler.png" id="1"]
+
+[sub_resource type="RectangleShape2D" id="Foot"]
+size = Vector2(81.69642857142857, 26.785714285714285)
+
+[node name="copper_boiler" type="Node2D"]
+texture_filter = 1
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1")
+centered = false
+position = Vector2(-54.5, -149)
+
+[node name="Footprint" type="StaticBody2D" parent="."]
+
+[node name="Shape" type="CollisionShape2D" parent="Footprint"]
+position = Vector2(0.0, -13.392857142857142)
+shape = SubResource("Foot")

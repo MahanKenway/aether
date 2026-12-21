@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/enemy_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/game/enemies/skel_skeleton.png" id="2_skel"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Skeleton"
+max_hp = 45
+max_mp = 0
+strength = 7
+defense = 1
+speed = 16
+experience_reward = 22
+gold_reward = 10
+attack_power = 7
+resonance_contribution = 8
+crit_chance = 0.1
+crit_multiplier = 1.5
+move_speed = 170.0
+detect_range = 300.0
+attack_range = 40.0
+attack_cooldown_sec = 0.9
+heart_drop_chance = 0.25
+pressure_drop_chance = 0.4
+attack_trauma = 0.15
+attack_hitstop = 0.0
+anim_set = "rtp"
+sprite_sheet = ExtResource("2_skel")
+anim_cell = Vector2(24, 32)
+sprite_rect = Rect2(0, 0, 0, 0)
+visual_scale = 2.0

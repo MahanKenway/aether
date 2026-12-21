@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/enemy_data.gd" id="1"]
+[ext_resource type="Resource" path="res://data/enemy_slime.tres" id="2_slime"]
+[ext_resource type="Texture2D" path="res://assets/game/enemies/skelly.png" id="3_skel"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Foundry Warden"
+max_hp = 420
+max_mp = 0
+strength = 12
+defense = 6
+speed = 7
+experience_reward = 150
+gold_reward = 80
+attack_power = 14
+resonance_contribution = 15
+crit_chance = 0.1
+crit_multiplier = 1.5
+attack_trauma = 0.5
+attack_hitstop = 0.08
+fracture_max = 120.0
+anim_set = "rtp"
+sprite_sheet = ExtResource("3_skel")
+anim_cell = Vector2(32, 32)
+sprite_rect = Rect2(0, 0, 0, 0)
+visual_scale = 2.5
+move_speed = 75.0
+detect_range = 400.0
+attack_range = 230.0
+attack_cooldown_sec = 1.6
+heart_drop_chance = 1.0
+pressure_drop_chance = 0.0
+is_ranged = true
+projectile_speed = 240.0
+preferred_range = 220.0
+volley_count = 3
+can_summon = true
+summon_data = ExtResource("2_slime")
+quest_boss = true
+enrages = true

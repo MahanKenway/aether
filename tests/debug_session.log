@@ -1,0 +1,252 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 391.35 - Compatibility - Using Device: NVIDIA - GeForce GT 720M
+
+WARNING: The local function parameter "schedule_urgency" is shadowing an already-declared function at line 141 in the current class.
+   at: GDScript::reload (res://scripts/ai/ai_brain.gd:113)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/core/sprite_anim_builder.gd:144)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/combat/enemy_controller.gd:328)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/combat/enemy_controller.gd:423)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/combat/enemy_controller.gd:591)
+WARNING: The parameter "delta" is never used in the function "_side_scroll_hover()". If this is intended, prefix it with an underscore: "_delta".
+   at: GDScript::reload (res://scripts/combat/companion_controller.gd:238)
+WARNING: The signal "game_state_changed" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:7)
+WARNING: The signal "interacted" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:10)
+WARNING: The signal "interaction_available" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:11)
+WARNING: The signal "scene_transition_started" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:14)
+WARNING: The signal "scene_transition_finished" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:15)
+WARNING: The signal "save_completed" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:18)
+WARNING: The signal "load_completed" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:19)
+WARNING: The signal "pressure_changed" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:22)
+WARNING: The signal "overheat_triggered" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:23)
+WARNING: The signal "resonance_changed" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:24)
+WARNING: The signal "resonance_burst_available" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:25)
+WARNING: The signal "resonance_burst_used" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:26)
+WARNING: The signal "vent_used" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:28)
+WARNING: The signal "enemy_defeated" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:29)
+WARNING: The signal "combat_area_cleared" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:30)
+WARNING: The signal "companion_hurt" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:34)
+WARNING: The signal "leveled_up" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:37)
+WARNING: The signal "gold_changed" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:38)
+WARNING: The signal "inventory_changed" is declared but never explicitly used in the class.
+   at: GDScript::reload (res://autoloads/event_bus.gd:39)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/systems/encounter_director.gd:38)
+WARNING: Integer used when an enum value is expected. If this is intended, cast the integer to the enum type using the "as" keyword.
+   at: GDScript::reload (res://autoloads/gamepad_map.gd:33)
+WARNING: Integer used when an enum value is expected. If this is intended, cast the integer to the enum type using the "as" keyword.
+   at: GDScript::reload (res://autoloads/gamepad_map.gd:40)
+WARNING: Integer used when an enum value is expected. If this is intended, cast the integer to the enum type using the "as" keyword.
+   at: GDScript::reload (res://autoloads/gamepad_map.gd:48)
+WARNING: The parameter "offset" is never used in the function "_make_btn()". If this is intended, prefix it with an underscore: "_offset".
+   at: GDScript::reload (res://autoloads/touch_controls.gd:40)
+WARNING: The local function parameter "offset" is shadowing an already-declared property in the base class "CanvasLayer".
+   at: GDScript::reload (res://autoloads/touch_controls.gd:40)
+WARNING: Standalone ternary operator (the return value is being discarded).
+   at: GDScript::reload (res://autoloads/touch_controls.gd:105)
+WARNING: Standalone ternary operator (the return value is being discarded).
+   at: GDScript::reload (res://autoloads/touch_controls.gd:106)
+WARNING: Standalone ternary operator (the return value is being discarded).
+   at: GDScript::reload (res://autoloads/touch_controls.gd:107)
+WARNING: Standalone ternary operator (the return value is being discarded).
+   at: GDScript::reload (res://autoloads/touch_controls.gd:108)
+WARNING: The local variable "pan_y" is declared but never used in the block. If this is intended, prefix it with an underscore: "_pan_y".
+   at: GDScript::reload (res://scripts/ui/main_menu.gd:209)
+[GameManager] وضعیت بازی تغییر کرد: MENU
+[Audio] music: ui_menu
+[SceneManager] رفتن به: res://scenes/world/city.tscn
+WARNING: The local variable "chain_window" is declared but never used in the block. If this is intended, prefix it with an underscore: "_chain_window".
+   at: GDScript::reload (res://scripts/characters/player_controller.gd:438)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: Values of the ternary operator are not mutually compatible.
+   at: GDScript::reload (res://scripts/characters/player_controller.gd:533)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: The parameter "hit_pos" is never used in the function "_on_landed_hit()". If this is intended, prefix it with an underscore: "_hit_pos".
+   at: GDScript::reload (res://scripts/characters/player_controller.gd:730)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: The class variable "_plan" is declared but never used in the class.
+   at: GDScript::reload (res://scripts/world/npc_life.gd:104)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: The class variable "_plan_step" is declared but never used in the class.
+   at: GDScript::reload (res://scripts/world/npc_life.gd:105)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: The class variable "_goal_spot" is declared but never used in the class.
+   at: GDScript::reload (res://scripts/world/npc_life.gd:106)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: The class variable "_has_goal_spot" is declared but never used in the class.
+   at: GDScript::reload (res://scripts/world/npc_life.gd:107)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/world/city_ground.gd:164)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/world/city_ground.gd:212)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/world/city_ground.gd:213)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/world/city_ground.gd:231)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: Integer division. Decimal part will be discarded.
+   at: GDScript::reload (res://scripts/world/city_ground.gd:232)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/autumn_farming/Tile Sets 16x16_Soil.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:36)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/autumn_farming/Foliage and clutter.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:37)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/sprout_lands/Tilesets/Grass.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:38)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/sprout_lands/Objects/Paths.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:39)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/sprout_lands/Objects/Basic_Grass_Biom_things.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:40)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/pavement/cobble_16_cc0_SpringySpringo.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:41)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/zelda/overworld.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:42)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/game/tiles/autumn_farming/Tile Sets 16x16_Grass and path.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2766)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scripts/world/city_ground.gd:43)
+[CityGround] path pools: in=60 t=0 b=0 l=0 r=0 tiles=636
+[SceneManager] صحنه فعلی: res://scenes/world/city.tscn
+[Door] Entering: Brasswater Steam Line -> res://scenes/world/brasswater_city.tscn
+[SceneManager] رفتن به: res://scenes/world/brasswater_city.tscn
+[Brasswater] city walker: 393 waypoints, 9 stations
+WARNING: The local variable "layer" is shadowing an already-declared property in the base class "CanvasLayer".
+   at: GDScript::reload (res://scripts/ui/skill_panel.gd:39)
+   GDScript backtrace (most recent call first):
+       [0] _spawn_systems_ui (res://scripts/world/brasswater_city.gd:65)
+       [1] _ready (res://scripts/world/brasswater_city.gd:58)
+[SceneManager] صحنه فعلی: res://scenes/world/brasswater_city.tscn
+[Toast/success] Quest complete: Steam Line
+[Toast/info] Sunken Crypt's open again. Bones don't stay buried.
+[PlaneGate] East Steam Shaft > -> res://scenes/world/steam_shaft.tscn
+[SceneManager] رفتن به: res://scenes/world/steam_shaft.tscn
+WARNING: The variable "visual" is declared below in the parent block.
+   at: GDScript::reload (res://scripts/world/resonance_well.gd:72)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: The variable "mini" has the same name as a built-in function.
+   at: GDScript::reload (res://scripts/world/shaft_painter.gd:187)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+WARNING: The local variable "cols" is declared but never used in the block. If this is intended, prefix it with an underscore: "_cols".
+   at: GDScript::reload (res://scripts/world/shaft_painter.gd:371)
+   GDScript backtrace (most recent call first):
+       [0] change_scene (res://autoloads/scene_manager.gd:91)
+       [1] _fade_out (res://autoloads/scene_manager.gd:110)
+[Shaft][AUDIT] PASS {"corridors":{"R5":4,"R6":4,"R7":3},"floor_rooms":{"R1":0.703,"R2":0.763,"R3":0.753,"R4":0.737},"gap_margin_boost":0.283,"gap_margin_single":0.298,"gap_width":208,"landings":{"x110":[8,7],"x128":[8,6],"x24":[8,7],"x52":[8,6],"x76":[2,8],"x92":[8,7]},"max_ledge_step":48,"notes":[],"ok":true,"route_from_entry":true,"route_noboost_from_mini":true}
+[SceneManager] صحنه فعلی: res://scenes/world/steam_shaft.tscn
+[Pickup] Resonance +25
+[PlaneGate] < Brasswater — Pressure Hatch -> res://scenes/world/brasswater_city.tscn
+[SceneManager] رفتن به: res://scenes/world/brasswater_city.tscn
+[Brasswater] city walker: 393 waypoints, 9 stations
+[SceneManager] صحنه فعلی: res://scenes/world/brasswater_city.tscn
+[PlaneGate] East Steam Shaft > -> res://scenes/world/steam_shaft.tscn
+[SceneManager] رفتن به: res://scenes/world/steam_shaft.tscn
+[Shaft][AUDIT] PASS {"corridors":{"R5":4,"R6":4,"R7":3},"floor_rooms":{"R1":0.703,"R2":0.763,"R3":0.753,"R4":0.737},"gap_margin_boost":0.283,"gap_margin_single":0.298,"gap_width":208,"landings":{"x110":[8,7],"x128":[8,6],"x24":[8,7],"x52":[8,6],"x76":[2,8],"x92":[8,7]},"max_ledge_step":48,"notes":[],"ok":true,"route_from_entry":true,"route_noboost_from_mini":true}
+[SceneManager] صحنه فعلی: res://scenes/world/steam_shaft.tscn
+WARNING: 12 RIDs of type "CanvasItem" were leaked.
+   at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2692)
+ERROR: 16 RID allocations of type 'N5GLES37TextureE' were leaked at exit.
+ERROR: Texture with GL ID of 47: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 48: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 50: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 51: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 40: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 41: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 57: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 58: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 60: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 103: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 35: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 36: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 38: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 39: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 62: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 120: leaked 131072 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: 26 RID allocations of type 'PN18TextServerAdvanced22ShapedTextDataAdvancedE' were leaked at exit.
+ERROR: 1 RID allocations of type 'PN18TextServerAdvanced12FontAdvancedE' were leaked at exit.
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2641)
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:810)

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ability_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Raptor Swipe"
+description = "Very fast light hits: more Pressure, less damage each."
+power = 8
+target_type = 2
+ability_type = 2
+pressure_gain = 16
+hitstop_sec = 0.02
+duration_sec = 0.18
+strike_at_sec = 0.08
+chain_finisher_mult = 1.6
+chain_window_sec = 0.7
+knockback_power = 120.0

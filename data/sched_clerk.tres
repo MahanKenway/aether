@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NpcSchedule" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/npc_schedule.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+stop_names = ["station", "market", "station"]
+stop_hours = [7, 12, 18]
+activities = ["working", "idle", "working"]
+walk_speed = 48.0

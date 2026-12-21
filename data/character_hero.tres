@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/character_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/game/characters/aether_swordsman/level_2/idle.png" id="2_hero_tex"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Hero"
+max_hp = 120
+max_mp = 40
+level = 1
+strength = 12
+defense = 7
+magic = 10
+speed = 8
+luck = 6
+max_pressure = 100
+max_resonance_contribution = 15
+crit_chance = 0.15
+crit_multiplier = 2.0
+overheat_self_damage = 12
+overheat_boost_mult = 1.5
+move_speed = 200.0
+dash_pressure_cost = 20
+dash_distance = 130.0
+dash_cooldown_sec = 0.6
+dash_iframe_sec = 0.3
+overheat_window_sec = 3.0
+light_attack_range = 55.0
+heavy_attack_range = 70.0
+sprite_sheet = ExtResource("2_hero_tex")
+anim_style = "aether_swordsman"
+animation_resource_path = "res://assets/game/characters/aether_swordsman/level_2/swordsman_frames.tres"
+animation_scale = Vector2(2, 2)

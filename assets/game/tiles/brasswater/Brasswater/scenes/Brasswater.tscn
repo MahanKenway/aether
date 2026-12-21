@@ -1,0 +1,5275 @@
+[gd_scene load_steps=333 format=3]
+
+[ext_resource type="Script" path="res://assets/game/tiles/brasswater/Brasswater/scripts/city.gd" id="1"]
+[ext_resource type="Script" path="res://assets/game/tiles/brasswater/Brasswater/scripts/player.gd" id="2"]
+[ext_resource type="Shader" path="res://assets/game/tiles/brasswater/Brasswater/scripts/water.gdshader" id="3"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/00_terrain.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/01_streets.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/01b_ground_details.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/02_water.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/03_canal_banks.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/04_railways.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/05_bridges.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/06_rebuilt_floor_slabs.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/victorian_manor_base.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/victorian_manor_roof.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/stone_townhouse_base.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/stone_townhouse_roof.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/bench.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_row_red_base.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_row_red_roof.png" id="18"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/cargo_cart.png" id="19"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/old_workshop_base.png" id="20"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/old_workshop_roof.png" id="21"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/crates.png" id="22"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_house_base.png" id="23"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_house_roof.png" id="24"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/canal_house_base.png" id="25"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/canal_house_roof.png" id="26"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/merchant_house_base.png" id="27"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/merchant_house_roof.png" id="28"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_row_base.png" id="29"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_row_roof.png" id="30"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/barrels.png" id="31"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_house_green_base.png" id="32"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_house_green_roof.png" id="33"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/foundry_base.png" id="34"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/foundry_roof.png" id="35"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/railway_hall_base.png" id="36"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/railway_hall_roof.png" id="37"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/copper_boiler.png" id="38"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/pump_house_base.png" id="39"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/pump_house_roof.png" id="40"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/engineer_workshop_base.png" id="41"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/engineer_workshop_roof.png" id="42"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/clock_tower_base.png" id="43"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/clock_tower_roof.png" id="44"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/market_burgundy.png" id="45"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/market_teal.png" id="46"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/warehouse_base.png" id="47"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/warehouse_roof.png" id="48"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/pressure_tank.png" id="49"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/glass_workshop_base.png" id="50"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/glass_workshop_roof.png" id="51"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/pipe_elbow.png" id="52"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/courtyard_tree.png" id="53"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/dock_crane.png" id="54"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/dock.png" id="55"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/steam_tug.png" id="56"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/steam_locomotive.png" id="57"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/street_lamp.png" id="58"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/valve.png" id="59"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/layers/10_overhead_pipes.png" id="60"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/steam_sheet.png" id="61"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/furnace_sheet.png" id="62"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/light_falloff.png" id="63"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/sparks_sheet.png" id="64"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/drive_gear_sheet.png" id="65"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/lamp_glow_sheet.png" id="66"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/water_ripple_sheet.png" id="67"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/player/mechanic_sheet.png" id="68"]
+[ext_resource type="AudioStream" path="res://assets/game/tiles/brasswater/Brasswater/assets/animations/industrial_ambience.wav" id="69"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/warehouse_red.png" id="90_wh_red"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/warehouse_red.png" id="91_wh_red_r"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/warehouse_green.png" id="92_wh_gr"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/warehouse_green.png" id="93_wh_gr_r"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/merchant_house_red.png" id="94_mh_red"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/merchant_house_red.png" id="95_mh_red_r"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/merchant_house_green.png" id="96_mh_gr"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/merchant_house_green.png" id="97_mh_gr_r"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_house_red.png" id="98_hs_red"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_house_red.png" id="99_hs_red_r"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_row_green.png" id="100_row_gr"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/worker_row_green.png" id="101_row_gr_r"]
+
+[sub_resource type="ShaderMaterial" id="S1"]
+shader = ExtResource("3")
+shader_parameter/pixel_dimensions = Vector2(3584.000, 2688.000)
+
+[sub_resource type="RectangleShape2D" id="S2"]
+size = Vector2(64.000, 2816.000)
+
+[sub_resource type="RectangleShape2D" id="S3"]
+size = Vector2(64.000, 2816.000)
+
+[sub_resource type="RectangleShape2D" id="S4"]
+size = Vector2(3584.000, 64.000)
+
+[sub_resource type="RectangleShape2D" id="S5"]
+size = Vector2(3584.000, 64.000)
+
+[sub_resource type="RectangleShape2D" id="S6"]
+size = Vector2(205.000, 228.000)
+
+[sub_resource type="RectangleShape2D" id="S7"]
+size = Vector2(205.000, 228.000)
+
+[sub_resource type="RectangleShape2D" id="S8"]
+size = Vector2(162.000, 170.000)
+
+[sub_resource type="RectangleShape2D" id="S9"]
+size = Vector2(162.000, 170.000)
+
+[sub_resource type="RectangleShape2D" id="S10"]
+size = Vector2(205.000, 228.000)
+
+[sub_resource type="RectangleShape2D" id="S11"]
+size = Vector2(36.750, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S12"]
+size = Vector2(36.750, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S13"]
+size = Vector2(36.750, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S14"]
+size = Vector2(36.750, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S15"]
+size = Vector2(36.750, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S16"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S17"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S18"]
+size = Vector2(122.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S19"]
+size = Vector2(20.250, 9.240)
+
+[sub_resource type="RectangleShape2D" id="S20"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S21"]
+size = Vector2(122.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S22"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S23"]
+size = Vector2(122.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S24"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S25"]
+size = Vector2(90.000, 194.000)
+
+[sub_resource type="RectangleShape2D" id="S26"]
+size = Vector2(114.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S27"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S28"]
+size = Vector2(122.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S29"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S30"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S31"]
+size = Vector2(132.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S32"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S33"]
+size = Vector2(122.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S34"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S35"]
+size = Vector2(22.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S36"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S37"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S38"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S39"]
+size = Vector2(132.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S40"]
+size = Vector2(22.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S41"]
+size = Vector2(90.000, 194.000)
+
+[sub_resource type="RectangleShape2D" id="S42"]
+size = Vector2(132.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S43"]
+size = Vector2(20.250, 9.240)
+
+[sub_resource type="RectangleShape2D" id="S44"]
+size = Vector2(90.000, 194.000)
+
+[sub_resource type="RectangleShape2D" id="S45"]
+size = Vector2(34.500, 8.580)
+
+[sub_resource type="RectangleShape2D" id="S46"]
+size = Vector2(114.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S47"]
+size = Vector2(20.250, 9.240)
+
+[sub_resource type="RectangleShape2D" id="S48"]
+size = Vector2(122.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S49"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S50"]
+size = Vector2(22.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S51"]
+size = Vector2(190.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S52"]
+size = Vector2(20.250, 9.240)
+
+[sub_resource type="RectangleShape2D" id="S53"]
+size = Vector2(90.000, 194.000)
+
+[sub_resource type="RectangleShape2D" id="S54"]
+size = Vector2(22.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S55"]
+size = Vector2(265.000, 261.000)
+
+[sub_resource type="RectangleShape2D" id="S56"]
+size = Vector2(265.000, 261.000)
+
+[sub_resource type="RectangleShape2D" id="S57"]
+size = Vector2(342.000, 255.000)
+
+[sub_resource type="RectangleShape2D" id="S58"]
+size = Vector2(91.500, 30.000)
+
+[sub_resource type="RectangleShape2D" id="S59"]
+size = Vector2(91.500, 30.000)
+
+[sub_resource type="RectangleShape2D" id="S60"]
+size = Vector2(91.500, 30.000)
+
+[sub_resource type="RectangleShape2D" id="S61"]
+size = Vector2(158.000, 172.000)
+
+[sub_resource type="RectangleShape2D" id="S62"]
+size = Vector2(241.000, 177.000)
+
+[sub_resource type="RectangleShape2D" id="S63"]
+size = Vector2(99.000, 289.000)
+
+[sub_resource type="RectangleShape2D" id="S64"]
+size = Vector2(58.500, 22.000)
+
+[sub_resource type="RectangleShape2D" id="S65"]
+size = Vector2(16.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S66"]
+size = Vector2(56.250, 22.000)
+
+[sub_resource type="RectangleShape2D" id="S67"]
+size = Vector2(16.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S68"]
+size = Vector2(56.250, 22.000)
+
+[sub_resource type="RectangleShape2D" id="S69"]
+size = Vector2(16.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S70"]
+size = Vector2(58.500, 22.000)
+
+[sub_resource type="RectangleShape2D" id="S71"]
+size = Vector2(16.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S72"]
+size = Vector2(56.250, 22.000)
+
+[sub_resource type="RectangleShape2D" id="S73"]
+size = Vector2(16.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S74"]
+size = Vector2(56.250, 22.000)
+
+[sub_resource type="RectangleShape2D" id="S75"]
+size = Vector2(16.500, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S76"]
+size = Vector2(42.750, 9.900)
+
+[sub_resource type="RectangleShape2D" id="S77"]
+size = Vector2(42.750, 9.900)
+
+[sub_resource type="RectangleShape2D" id="S78"]
+size = Vector2(114.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S79"]
+size = Vector2(114.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S80"]
+size = Vector2(114.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S81"]
+size = Vector2(443.000, 330.000)
+
+[sub_resource type="RectangleShape2D" id="S82"]
+size = Vector2(108.000, 152.000)
+
+[sub_resource type="RectangleShape2D" id="S83"]
+size = Vector2(144.000, 152.000)
+
+[sub_resource type="RectangleShape2D" id="S84"]
+size = Vector2(183.000, 203.000)
+
+[sub_resource type="RectangleShape2D" id="S85"]
+size = Vector2(195.000, 152.000)
+
+[sub_resource type="RectangleShape2D" id="S86"]
+size = Vector2(90.000, 194.000)
+
+[sub_resource type="RectangleShape2D" id="S87"]
+size = Vector2(200.000, 155.000)
+
+[sub_resource type="RectangleShape2D" id="S88"]
+size = Vector2(25.500, 11.440)
+
+[sub_resource type="RectangleShape2D" id="S89"]
+size = Vector2(200.000, 155.000)
+
+[sub_resource type="RectangleShape2D" id="S90"]
+size = Vector2(25.500, 11.440)
+
+[sub_resource type="RectangleShape2D" id="S91"]
+size = Vector2(200.000, 155.000)
+
+[sub_resource type="RectangleShape2D" id="S92"]
+size = Vector2(25.500, 11.440)
+
+[sub_resource type="RectangleShape2D" id="S93"]
+size = Vector2(200.000, 155.000)
+
+[sub_resource type="RectangleShape2D" id="S94"]
+size = Vector2(25.500, 11.440)
+
+[sub_resource type="RectangleShape2D" id="S95"]
+size = Vector2(200.000, 155.000)
+
+[sub_resource type="RectangleShape2D" id="S96"]
+size = Vector2(25.500, 11.440)
+
+[sub_resource type="RectangleShape2D" id="S97"]
+size = Vector2(284.000, 208.000)
+
+[sub_resource type="RectangleShape2D" id="S98"]
+size = Vector2(31.500, 17.160)
+
+[sub_resource type="RectangleShape2D" id="S99"]
+size = Vector2(182.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S100"]
+size = Vector2(27.750, 12.540)
+
+[sub_resource type="RectangleShape2D" id="S101"]
+size = Vector2(186.000, 202.000)
+
+[sub_resource type="RectangleShape2D" id="S102"]
+size = Vector2(27.750, 12.540)
+
+[sub_resource type="RectangleShape2D" id="S103"]
+size = Vector2(238.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S104"]
+size = Vector2(30.750, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S105"]
+size = Vector2(122.000, 185.000)
+
+[sub_resource type="RectangleShape2D" id="S106"]
+size = Vector2(31.500, 17.160)
+
+[sub_resource type="RectangleShape2D" id="S107"]
+size = Vector2(186.000, 202.000)
+
+[sub_resource type="RectangleShape2D" id="S108"]
+size = Vector2(31.500, 17.160)
+
+[sub_resource type="RectangleShape2D" id="S109"]
+size = Vector2(237.000, 233.000)
+
+[sub_resource type="RectangleShape2D" id="S110"]
+size = Vector2(27.750, 12.540)
+
+[sub_resource type="RectangleShape2D" id="S111"]
+size = Vector2(237.000, 233.000)
+
+[sub_resource type="RectangleShape2D" id="S112"]
+size = Vector2(31.500, 17.160)
+
+[sub_resource type="RectangleShape2D" id="S113"]
+size = Vector2(237.000, 233.000)
+
+[sub_resource type="RectangleShape2D" id="S114"]
+size = Vector2(30.750, 8.000)
+
+[sub_resource type="RectangleShape2D" id="S115"]
+size = Vector2(233.000, 181.000)
+
+[sub_resource type="RectangleShape2D" id="S116"]
+size = Vector2(30.750, 13.640)
+
+[sub_resource type="RectangleShape2D" id="S117"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S118"]
+size = Vector2(233.000, 181.000)
+
+[sub_resource type="RectangleShape2D" id="S119"]
+size = Vector2(30.750, 13.640)
+
+[sub_resource type="RectangleShape2D" id="S120"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S121"]
+size = Vector2(233.000, 181.000)
+
+[sub_resource type="RectangleShape2D" id="S122"]
+size = Vector2(30.750, 13.640)
+
+[sub_resource type="RectangleShape2D" id="S123"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S124"]
+size = Vector2(233.000, 181.000)
+
+[sub_resource type="RectangleShape2D" id="S125"]
+size = Vector2(30.750, 13.640)
+
+[sub_resource type="RectangleShape2D" id="S126"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S127"]
+size = Vector2(233.000, 181.000)
+
+[sub_resource type="RectangleShape2D" id="S128"]
+size = Vector2(30.750, 13.640)
+
+[sub_resource type="RectangleShape2D" id="S129"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S130"]
+size = Vector2(167.000, 182.000)
+
+[sub_resource type="RectangleShape2D" id="S131"]
+size = Vector2(45.750, 25.080)
+
+[sub_resource type="RectangleShape2D" id="S132"]
+size = Vector2(28.500, 12.100)
+
+[sub_resource type="RectangleShape2D" id="S133"]
+size = Vector2(186.000, 189.000)
+
+[sub_resource type="RectangleShape2D" id="S134"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S135"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S136"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S137"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S138"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S139"]
+size = Vector2(51.000, 12.760)
+
+[sub_resource type="RectangleShape2D" id="S140"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S141"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S142"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S143"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S144"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S145"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S146"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S147"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S148"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S149"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S150"]
+size = Vector2(48.750, 15.840)
+
+[sub_resource type="RectangleShape2D" id="S151"]
+size = Vector2(126.000, 24.640)
+
+[sub_resource type="RectangleShape2D" id="S152"]
+size = Vector2(126.000, 24.640)
+
+[sub_resource type="RectangleShape2D" id="S153"]
+size = Vector2(126.000, 24.640)
+
+[sub_resource type="RectangleShape2D" id="S154"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S155"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S156"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S157"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S158"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S159"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S160"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S161"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S162"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S163"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S164"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S165"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S166"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S167"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S168"]
+size = Vector2(15.000, 19.140)
+
+[sub_resource type="RectangleShape2D" id="S169"]
+size = Vector2(100.000, 141.000)
+
+[sub_resource type="RectangleShape2D" id="S170"]
+size = Vector2(87.000, 141.000)
+
+[sub_resource type="RectangleShape2D" id="S171"]
+size = Vector2(68.000, 147.000)
+
+[sub_resource type="RectangleShape2D" id="S172"]
+size = Vector2(87.000, 141.000)
+
+[sub_resource type="RectangleShape2D" id="S173"]
+size = Vector2(43.500, 14.080)
+
+[sub_resource type="RectangleShape2D" id="S174"]
+size = Vector2(43.500, 14.080)
+
+[sub_resource type="RectangleShape2D" id="S175"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="RectangleShape2D" id="S176"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="RectangleShape2D" id="S177"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="RectangleShape2D" id="S178"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="RectangleShape2D" id="S179"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="RectangleShape2D" id="S180"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="RectangleShape2D" id="S181"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="RectangleShape2D" id="S182"]
+size = Vector2(24.000, 9.680)
+
+[sub_resource type="AtlasTexture" id="S183"]
+atlas = ExtResource("61")
+region = Rect2(0, 0, 48, 80)
+
+[sub_resource type="AtlasTexture" id="S184"]
+atlas = ExtResource("61")
+region = Rect2(48, 0, 48, 80)
+
+[sub_resource type="AtlasTexture" id="S185"]
+atlas = ExtResource("61")
+region = Rect2(96, 0, 48, 80)
+
+[sub_resource type="AtlasTexture" id="S186"]
+atlas = ExtResource("61")
+region = Rect2(144, 0, 48, 80)
+
+[sub_resource type="AtlasTexture" id="S187"]
+atlas = ExtResource("61")
+region = Rect2(192, 0, 48, 80)
+
+[sub_resource type="AtlasTexture" id="S188"]
+atlas = ExtResource("61")
+region = Rect2(240, 0, 48, 80)
+
+[sub_resource type="AtlasTexture" id="S189"]
+atlas = ExtResource("61")
+region = Rect2(288, 0, 48, 80)
+
+[sub_resource type="AtlasTexture" id="S190"]
+atlas = ExtResource("61")
+region = Rect2(336, 0, 48, 80)
+
+[sub_resource type="SpriteFrames" id="S191"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("S183")}, {"duration": 1.0, "texture": SubResource("S184")}, {"duration": 1.0, "texture": SubResource("S185")}, {"duration": 1.0, "texture": SubResource("S186")}, {"duration": 1.0, "texture": SubResource("S187")}, {"duration": 1.0, "texture": SubResource("S188")}, {"duration": 1.0, "texture": SubResource("S189")}, {"duration": 1.0, "texture": SubResource("S190")}], "loop": true, "name": &"default", "speed": 8.0}]
+
+[sub_resource type="AtlasTexture" id="S192"]
+atlas = ExtResource("62")
+region = Rect2(0, 0, 28, 32)
+
+[sub_resource type="AtlasTexture" id="S193"]
+atlas = ExtResource("62")
+region = Rect2(28, 0, 28, 32)
+
+[sub_resource type="AtlasTexture" id="S194"]
+atlas = ExtResource("62")
+region = Rect2(56, 0, 28, 32)
+
+[sub_resource type="AtlasTexture" id="S195"]
+atlas = ExtResource("62")
+region = Rect2(84, 0, 28, 32)
+
+[sub_resource type="AtlasTexture" id="S196"]
+atlas = ExtResource("62")
+region = Rect2(112, 0, 28, 32)
+
+[sub_resource type="AtlasTexture" id="S197"]
+atlas = ExtResource("62")
+region = Rect2(140, 0, 28, 32)
+
+[sub_resource type="AtlasTexture" id="S198"]
+atlas = ExtResource("62")
+region = Rect2(168, 0, 28, 32)
+
+[sub_resource type="AtlasTexture" id="S199"]
+atlas = ExtResource("62")
+region = Rect2(196, 0, 28, 32)
+
+[sub_resource type="SpriteFrames" id="S200"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("S192")}, {"duration": 1.0, "texture": SubResource("S193")}, {"duration": 1.0, "texture": SubResource("S194")}, {"duration": 1.0, "texture": SubResource("S195")}, {"duration": 1.0, "texture": SubResource("S196")}, {"duration": 1.0, "texture": SubResource("S197")}, {"duration": 1.0, "texture": SubResource("S198")}, {"duration": 1.0, "texture": SubResource("S199")}], "loop": true, "name": &"default", "speed": 9.0}]
+
+[sub_resource type="AtlasTexture" id="S201"]
+atlas = ExtResource("64")
+region = Rect2(0, 0, 32, 40)
+
+[sub_resource type="AtlasTexture" id="S202"]
+atlas = ExtResource("64")
+region = Rect2(32, 0, 32, 40)
+
+[sub_resource type="AtlasTexture" id="S203"]
+atlas = ExtResource("64")
+region = Rect2(64, 0, 32, 40)
+
+[sub_resource type="AtlasTexture" id="S204"]
+atlas = ExtResource("64")
+region = Rect2(96, 0, 32, 40)
+
+[sub_resource type="AtlasTexture" id="S205"]
+atlas = ExtResource("64")
+region = Rect2(128, 0, 32, 40)
+
+[sub_resource type="AtlasTexture" id="S206"]
+atlas = ExtResource("64")
+region = Rect2(160, 0, 32, 40)
+
+[sub_resource type="AtlasTexture" id="S207"]
+atlas = ExtResource("64")
+region = Rect2(192, 0, 32, 40)
+
+[sub_resource type="AtlasTexture" id="S208"]
+atlas = ExtResource("64")
+region = Rect2(224, 0, 32, 40)
+
+[sub_resource type="SpriteFrames" id="S209"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("S201")}, {"duration": 1.0, "texture": SubResource("S202")}, {"duration": 1.0, "texture": SubResource("S203")}, {"duration": 1.0, "texture": SubResource("S204")}, {"duration": 1.0, "texture": SubResource("S205")}, {"duration": 1.0, "texture": SubResource("S206")}, {"duration": 1.0, "texture": SubResource("S207")}, {"duration": 1.0, "texture": SubResource("S208")}], "loop": true, "name": &"default", "speed": 10.0}]
+
+[sub_resource type="AtlasTexture" id="S210"]
+atlas = ExtResource("65")
+region = Rect2(0, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="S211"]
+atlas = ExtResource("65")
+region = Rect2(40, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="S212"]
+atlas = ExtResource("65")
+region = Rect2(80, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="S213"]
+atlas = ExtResource("65")
+region = Rect2(120, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="S214"]
+atlas = ExtResource("65")
+region = Rect2(160, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="S215"]
+atlas = ExtResource("65")
+region = Rect2(200, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="S216"]
+atlas = ExtResource("65")
+region = Rect2(240, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="S217"]
+atlas = ExtResource("65")
+region = Rect2(280, 0, 40, 40)
+
+[sub_resource type="SpriteFrames" id="S218"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("S210")}, {"duration": 1.0, "texture": SubResource("S211")}, {"duration": 1.0, "texture": SubResource("S212")}, {"duration": 1.0, "texture": SubResource("S213")}, {"duration": 1.0, "texture": SubResource("S214")}, {"duration": 1.0, "texture": SubResource("S215")}, {"duration": 1.0, "texture": SubResource("S216")}, {"duration": 1.0, "texture": SubResource("S217")}], "loop": true, "name": &"default", "speed": 8.0}]
+
+[sub_resource type="AtlasTexture" id="S219"]
+atlas = ExtResource("66")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="S220"]
+atlas = ExtResource("66")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="S221"]
+atlas = ExtResource("66")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="S222"]
+atlas = ExtResource("66")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="S223"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("S219")}, {"duration": 1.0, "texture": SubResource("S220")}, {"duration": 1.0, "texture": SubResource("S221")}, {"duration": 1.0, "texture": SubResource("S222")}], "loop": true, "name": &"default", "speed": 5.0}]
+
+[sub_resource type="AtlasTexture" id="S224"]
+atlas = ExtResource("67")
+region = Rect2(0, 0, 48, 20)
+
+[sub_resource type="AtlasTexture" id="S225"]
+atlas = ExtResource("67")
+region = Rect2(48, 0, 48, 20)
+
+[sub_resource type="AtlasTexture" id="S226"]
+atlas = ExtResource("67")
+region = Rect2(96, 0, 48, 20)
+
+[sub_resource type="AtlasTexture" id="S227"]
+atlas = ExtResource("67")
+region = Rect2(144, 0, 48, 20)
+
+[sub_resource type="AtlasTexture" id="S228"]
+atlas = ExtResource("67")
+region = Rect2(192, 0, 48, 20)
+
+[sub_resource type="AtlasTexture" id="S229"]
+atlas = ExtResource("67")
+region = Rect2(240, 0, 48, 20)
+
+[sub_resource type="AtlasTexture" id="S230"]
+atlas = ExtResource("67")
+region = Rect2(288, 0, 48, 20)
+
+[sub_resource type="AtlasTexture" id="S231"]
+atlas = ExtResource("67")
+region = Rect2(336, 0, 48, 20)
+
+[sub_resource type="SpriteFrames" id="S232"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("S224")}, {"duration": 1.0, "texture": SubResource("S225")}, {"duration": 1.0, "texture": SubResource("S226")}, {"duration": 1.0, "texture": SubResource("S227")}, {"duration": 1.0, "texture": SubResource("S228")}, {"duration": 1.0, "texture": SubResource("S229")}, {"duration": 1.0, "texture": SubResource("S230")}, {"duration": 1.0, "texture": SubResource("S231")}], "loop": true, "name": &"default", "speed": 5.0}]
+
+[sub_resource type="AtlasTexture" id="S233"]
+atlas = ExtResource("68")
+region = Rect2(0, 0, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S234"]
+atlas = ExtResource("68")
+region = Rect2(24, 0, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S235"]
+atlas = ExtResource("68")
+region = Rect2(48, 0, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S236"]
+atlas = ExtResource("68")
+region = Rect2(72, 0, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S237"]
+atlas = ExtResource("68")
+region = Rect2(0, 32, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S238"]
+atlas = ExtResource("68")
+region = Rect2(24, 32, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S239"]
+atlas = ExtResource("68")
+region = Rect2(48, 32, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S240"]
+atlas = ExtResource("68")
+region = Rect2(72, 32, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S241"]
+atlas = ExtResource("68")
+region = Rect2(0, 64, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S242"]
+atlas = ExtResource("68")
+region = Rect2(24, 64, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S243"]
+atlas = ExtResource("68")
+region = Rect2(48, 64, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S244"]
+atlas = ExtResource("68")
+region = Rect2(72, 64, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S245"]
+atlas = ExtResource("68")
+region = Rect2(0, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S246"]
+atlas = ExtResource("68")
+region = Rect2(24, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S247"]
+atlas = ExtResource("68")
+region = Rect2(48, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="S248"]
+atlas = ExtResource("68")
+region = Rect2(72, 96, 24, 32)
+
+[sub_resource type="SpriteFrames" id="S249"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("S233")}, {"duration": 1.0, "texture": SubResource("S234")}, {"duration": 1.0, "texture": SubResource("S235")}, {"duration": 1.0, "texture": SubResource("S236")}], "loop": true, "name": &"down", "speed": 8.0}, {"frames": [{"duration": 1.0, "texture": SubResource("S237")}, {"duration": 1.0, "texture": SubResource("S238")}, {"duration": 1.0, "texture": SubResource("S239")}, {"duration": 1.0, "texture": SubResource("S240")}], "loop": true, "name": &"left", "speed": 8.0}, {"frames": [{"duration": 1.0, "texture": SubResource("S241")}, {"duration": 1.0, "texture": SubResource("S242")}, {"duration": 1.0, "texture": SubResource("S243")}, {"duration": 1.0, "texture": SubResource("S244")}], "loop": true, "name": &"right", "speed": 8.0}, {"frames": [{"duration": 1.0, "texture": SubResource("S245")}, {"duration": 1.0, "texture": SubResource("S246")}, {"duration": 1.0, "texture": SubResource("S247")}, {"duration": 1.0, "texture": SubResource("S248")}], "loop": true, "name": &"up", "speed": 8.0}]
+
+[sub_resource type="CircleShape2D" id="S250"]
+radius = 6.0
+
+[sub_resource type="StyleBoxFlat" id="S251"]
+bg_color = Color(0.055, 0.09, 0.10, 0.91)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.60, 0.47, 0.27, 1)
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+
+[node name="Brasswater" type="Node2D"]
+script = ExtResource("1")
+texture_filter = 1
+
+[node name="Ground" type="Node2D" parent="."]
+
+
+[node name="00_terrain" type="Sprite2D" parent="Ground"]
+texture = ExtResource("4")
+centered = false
+
+[node name="01_streets" type="Sprite2D" parent="Ground"]
+texture = ExtResource("5")
+centered = false
+
+[node name="01b_ground_details" type="Sprite2D" parent="Ground"]
+texture = ExtResource("6")
+centered = false
+
+[node name="02_water" type="Sprite2D" parent="Ground"]
+texture = ExtResource("7")
+centered = false
+material = SubResource("S1")
+
+[node name="03_canal_banks" type="Sprite2D" parent="Ground"]
+texture = ExtResource("8")
+centered = false
+
+[node name="04_railways" type="Sprite2D" parent="Ground"]
+texture = ExtResource("9")
+centered = false
+
+[node name="05_bridges" type="Sprite2D" parent="Ground"]
+texture = ExtResource("10")
+centered = false
+
+[node name="06_rebuilt_floor_slabs" type="Sprite2D" parent="Ground"]
+texture = ExtResource("11")
+centered = false
+
+[node name="WaterBoundary" type="StaticBody2D" parent="."]
+
+
+[node name="Canal_0" type="CollisionPolygon2D" parent="WaterBoundary"]
+polygon = PackedVector2Array(1970.00, 530.00, 1970.00, 0.00, 1740.00, 0.00, 1740.00, 560.00, 1790.00, 850.00, 1790.00, 1142.00, 2070.00, 1142.00, 2070.00, 760.00)
+
+[node name="Canal_1" type="CollisionPolygon2D" parent="WaterBoundary"]
+polygon = PackedVector2Array(1850.00, 1690.00, 1850.00, 2398.00, 2329.73, 2398.00, 2370.00, 2320.00, 3180.00, 2320.00, 3180.00, 1600.00, 2340.00, 1600.00, 2070.00, 1410.00, 2070.00, 1232.00, 1790.00, 1232.00, 1790.00, 1400.00)
+
+[node name="Canal_2" type="CollisionPolygon2D" parent="WaterBoundary"]
+polygon = PackedVector2Array(1850.00, 2688.00, 2180.00, 2688.00, 2286.36, 2482.00, 1850.00, 2482.00)
+
+[node name="WorldBoundary" type="StaticBody2D" parent="."]
+
+
+[node name="Edge_0" type="CollisionShape2D" parent="WorldBoundary"]
+position = Vector2(-32.000, 1344.000)
+shape = SubResource("S2")
+
+[node name="Edge_1" type="CollisionShape2D" parent="WorldBoundary"]
+position = Vector2(3616.000, 1344.000)
+shape = SubResource("S3")
+
+[node name="Edge_2" type="CollisionShape2D" parent="WorldBoundary"]
+position = Vector2(1792.000, -32.000)
+shape = SubResource("S4")
+
+[node name="Edge_3" type="CollisionShape2D" parent="WorldBoundary"]
+position = Vector2(1792.000, 2720.000)
+shape = SubResource("S5")
+
+[node name="Actors" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="000_victorian_manor" type="Node2D" parent="Actors"]
+position = Vector2(215.000, 330.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/000_victorian_manor"]
+position = Vector2(-102.580, -228.160)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("12")
+
+[node name="Roof" type="Sprite2D" parent="Actors/000_victorian_manor" groups=["roofs"]]
+position = Vector2(-102.580, -228.160)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("13")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/000_victorian_manor"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/000_victorian_manor/Footprint"]
+position = Vector2(0.000, -114.000)
+shape = SubResource("S6")
+
+[node name="001_victorian_manor" type="Node2D" parent="Actors"]
+position = Vector2(510.000, 330.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/001_victorian_manor"]
+position = Vector2(-102.580, -228.160)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("12")
+
+[node name="Roof" type="Sprite2D" parent="Actors/001_victorian_manor" groups=["roofs"]]
+position = Vector2(-102.580, -228.160)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("13")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/001_victorian_manor"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/001_victorian_manor/Footprint"]
+position = Vector2(0.000, -114.000)
+shape = SubResource("S7")
+
+[node name="002_stone_townhouse" type="Node2D" parent="Actors"]
+position = Vector2(865.000, 330.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/002_stone_townhouse"]
+position = Vector2(-80.960, -170.200)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("14")
+
+[node name="Roof" type="Sprite2D" parent="Actors/002_stone_townhouse" groups=["roofs"]]
+position = Vector2(-80.960, -170.200)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("15")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/002_stone_townhouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/002_stone_townhouse/Footprint"]
+position = Vector2(0.000, -85.000)
+shape = SubResource("S8")
+
+[node name="003_stone_townhouse" type="Node2D" parent="Actors"]
+position = Vector2(1100.000, 335.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/003_stone_townhouse"]
+position = Vector2(-80.960, -170.200)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("14")
+
+[node name="Roof" type="Sprite2D" parent="Actors/003_stone_townhouse" groups=["roofs"]]
+position = Vector2(-80.960, -170.200)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("15")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/003_stone_townhouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/003_stone_townhouse/Footprint"]
+position = Vector2(0.000, -85.000)
+shape = SubResource("S9")
+
+[node name="004_victorian_manor" type="Node2D" parent="Actors"]
+position = Vector2(1420.000, 350.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/004_victorian_manor"]
+position = Vector2(-102.580, -228.160)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("12")
+
+[node name="Roof" type="Sprite2D" parent="Actors/004_victorian_manor" groups=["roofs"]]
+position = Vector2(-102.580, -228.160)
+scale = Vector2(0.920, 0.920)
+centered = false
+texture = ExtResource("13")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/004_victorian_manor"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/004_victorian_manor/Footprint"]
+position = Vector2(0.000, -114.000)
+shape = SubResource("S10")
+
+[node name="005_bench" type="Node2D" parent="Actors"]
+position = Vector2(120.000, 390.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/005_bench"]
+position = Vector2(-24.720, -38.880)
+scale = Vector2(0.480, 0.480)
+centered = false
+texture = ExtResource("16")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/005_bench"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/005_bench/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S11")
+
+[node name="006_bench" type="Node2D" parent="Actors"]
+position = Vector2(500.000, 390.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/006_bench"]
+position = Vector2(-24.720, -38.880)
+scale = Vector2(0.480, 0.480)
+centered = false
+texture = ExtResource("16")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/006_bench"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/006_bench/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S12")
+
+[node name="007_bench" type="Node2D" parent="Actors"]
+position = Vector2(760.000, 390.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/007_bench"]
+position = Vector2(-24.720, -38.880)
+scale = Vector2(0.480, 0.480)
+centered = false
+texture = ExtResource("16")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/007_bench"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/007_bench/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S13")
+
+[node name="008_bench" type="Node2D" parent="Actors"]
+position = Vector2(1140.000, 390.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/008_bench"]
+position = Vector2(-24.720, -38.880)
+scale = Vector2(0.480, 0.480)
+centered = false
+texture = ExtResource("16")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/008_bench"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/008_bench/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S14")
+
+[node name="009_bench" type="Node2D" parent="Actors"]
+position = Vector2(1490.000, 390.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/009_bench"]
+position = Vector2(-24.720, -38.880)
+scale = Vector2(0.480, 0.480)
+centered = false
+texture = ExtResource("16")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/009_bench"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/009_bench/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S15")
+
+[node name="010_worker_row_red" type="Node2D" parent="Actors"]
+position = Vector2(148.000, 742.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/010_worker_row_red"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("17")
+
+[node name="Roof" type="Sprite2D" parent="Actors/010_worker_row_red" groups=["roofs"]]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("18")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/010_worker_row_red"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/010_worker_row_red/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S16")
+
+[node name="011_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(210.000, 766.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/011_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/011_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/011_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S17")
+
+[node name="012_old_workshop" type="Node2D" parent="Actors"]
+position = Vector2(344.000, 731.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/012_old_workshop"]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("20")
+
+[node name="Roof" type="Sprite2D" parent="Actors/012_old_workshop" groups=["roofs"]]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("21")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/012_old_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/012_old_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S18")
+
+[node name="013_crates" type="Node2D" parent="Actors"]
+position = Vector2(415.000, 766.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/013_crates"]
+position = Vector2(-13.600, -41.600)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/013_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/013_crates/Footprint"]
+position = Vector2(0.000, -4.620)
+shape = SubResource("S19")
+
+[node name="014_worker_row_red" type="Node2D" parent="Actors"]
+position = Vector2(637.000, 722.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/014_worker_row_red"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("17")
+
+[node name="Roof" type="Sprite2D" parent="Actors/014_worker_row_red" groups=["roofs"]]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("18")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/014_worker_row_red"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/014_worker_row_red/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S20")
+
+[node name="015_old_workshop" type="Node2D" parent="Actors"]
+position = Vector2(915.000, 722.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/015_old_workshop"]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("20")
+
+[node name="Roof" type="Sprite2D" parent="Actors/015_old_workshop" groups=["roofs"]]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("21")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/015_old_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/015_old_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S21")
+
+[node name="016_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(990.000, 766.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/016_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/016_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/016_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S22")
+
+[node name="017_old_workshop" type="Node2D" parent="Actors"]
+position = Vector2(1179.000, 730.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/017_old_workshop"]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("20")
+
+[node name="Roof" type="Sprite2D" parent="Actors/017_old_workshop" groups=["roofs"]]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("21")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/017_old_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/017_old_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S23")
+
+[node name="018_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(1245.000, 766.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/018_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/018_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/018_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S24")
+
+[node name="019_worker_house" type="Node2D" parent="Actors"]
+position = Vector2(152.000, 1083.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/019_worker_house"]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("23")
+
+[node name="Roof" type="Sprite2D" parent="Actors/019_worker_house" groups=["roofs"]]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("24")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/019_worker_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/019_worker_house/Footprint"]
+position = Vector2(0.000, -97.000)
+shape = SubResource("S25")
+
+[node name="020_canal_house" type="Node2D" parent="Actors"]
+position = Vector2(1167.000, 1068.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/020_canal_house"]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("25")
+
+[node name="Roof" type="Sprite2D" parent="Actors/020_canal_house" groups=["roofs"]]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("26")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/020_canal_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/020_canal_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S26")
+
+[node name="021_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(1245.000, 1106.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/021_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/021_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/021_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S27")
+
+[node name="022_old_workshop" type="Node2D" parent="Actors"]
+position = Vector2(1479.000, 1051.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/022_old_workshop"]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("20")
+
+[node name="Roof" type="Sprite2D" parent="Actors/022_old_workshop" groups=["roofs"]]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("21")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/022_old_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/022_old_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S28")
+
+[node name="023_worker_row_red" type="Node2D" parent="Actors"]
+position = Vector2(129.000, 1453.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/023_worker_row_red"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("17")
+
+[node name="Roof" type="Sprite2D" parent="Actors/023_worker_row_red" groups=["roofs"]]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("18")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/023_worker_row_red"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/023_worker_row_red/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S29")
+
+[node name="024_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(210.000, 1486.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/024_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/024_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/024_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S30")
+
+[node name="025_merchant_house" type="Node2D" parent="Actors"]
+position = Vector2(153.000, 1853.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/025_merchant_house"]
+position = Vector2(-66.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("27")
+
+[node name="Roof" type="Sprite2D" parent="Actors/025_merchant_house" groups=["roofs"]]
+position = Vector2(-66.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("28")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/025_merchant_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/025_merchant_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S31")
+
+[node name="026_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(210.000, 1876.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/026_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/026_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/026_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S32")
+
+[node name="027_old_workshop" type="Node2D" parent="Actors"]
+position = Vector2(337.000, 1845.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/027_old_workshop"]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("20")
+
+[node name="Roof" type="Sprite2D" parent="Actors/027_old_workshop" groups=["roofs"]]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("21")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/027_old_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/027_old_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S33")
+
+[node name="028_worker_row" type="Node2D" parent="Actors"]
+position = Vector2(628.000, 1838.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/028_worker_row"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("29")
+
+[node name="Roof" type="Sprite2D" parent="Actors/028_worker_row" groups=["roofs"]]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("30")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/028_worker_row"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/028_worker_row/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S34")
+
+[node name="029_barrels" type="Node2D" parent="Actors"]
+position = Vector2(705.000, 1876.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/029_barrels"]
+position = Vector2(-15.000, -24.000)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("31")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/029_barrels"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/029_barrels/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S35")
+
+[node name="030_worker_row" type="Node2D" parent="Actors"]
+position = Vector2(923.000, 1832.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/030_worker_row"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("29")
+
+[node name="Roof" type="Sprite2D" parent="Actors/030_worker_row" groups=["roofs"]]
+visible = false
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("30")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/030_worker_row"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/030_worker_row/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S36")
+
+[node name="031_worker_row_red" type="Node2D" parent="Actors"]
+position = Vector2(1175.000, 1833.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/031_worker_row_red"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("17")
+
+[node name="Roof" type="Sprite2D" parent="Actors/031_worker_row_red" groups=["roofs"]]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("18")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/031_worker_row_red"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/031_worker_row_red/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S37")
+
+[node name="032_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(1245.000, 1876.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/032_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/032_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/032_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S38")
+
+[node name="033_merchant_house" type="Node2D" parent="Actors"]
+position = Vector2(1490.000, 1826.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/033_merchant_house"]
+position = Vector2(-66.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("94_mh_red")
+
+[node name="Roof" type="Sprite2D" parent="Actors/033_merchant_house" groups=["roofs"]]
+visible = false
+position = Vector2(-66.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("28")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/033_merchant_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/033_merchant_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S39")
+
+[node name="034_barrels" type="Node2D" parent="Actors"]
+position = Vector2(1545.000, 1876.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/034_barrels"]
+position = Vector2(-15.000, -24.000)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("31")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/034_barrels"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/034_barrels/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S40")
+
+[node name="035_worker_house_green" type="Node2D" parent="Actors"]
+position = Vector2(141.000, 2139.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/035_worker_house_green"]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("32")
+
+[node name="Roof" type="Sprite2D" parent="Actors/035_worker_house_green" groups=["roofs"]]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("33")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/035_worker_house_green"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/035_worker_house_green/Footprint"]
+position = Vector2(0.000, -97.000)
+shape = SubResource("S41")
+
+[node name="036_merchant_house" type="Node2D" parent="Actors"]
+position = Vector2(354.000, 2161.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/036_merchant_house"]
+position = Vector2(-66.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("96_mh_gr")
+
+[node name="Roof" type="Sprite2D" parent="Actors/036_merchant_house" groups=["roofs"]]
+visible = false
+position = Vector2(-66.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("28")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/036_merchant_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/036_merchant_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S42")
+
+[node name="037_crates" type="Node2D" parent="Actors"]
+position = Vector2(415.000, 2186.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/037_crates"]
+position = Vector2(-13.600, -41.600)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/037_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/037_crates/Footprint"]
+position = Vector2(0.000, -4.620)
+shape = SubResource("S43")
+
+[node name="038_worker_house" type="Node2D" parent="Actors"]
+position = Vector2(656.000, 2139.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/038_worker_house"]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("23")
+
+[node name="Roof" type="Sprite2D" parent="Actors/038_worker_house" groups=["roofs"]]
+visible = false
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("24")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/038_worker_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/038_worker_house/Footprint"]
+position = Vector2(0.000, -97.000)
+shape = SubResource("S44")
+
+[node name="039_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(705.000, 2186.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/039_cargo_cart"]
+position = Vector2(-22.800, -38.800)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/039_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/039_cargo_cart/Footprint"]
+position = Vector2(0.000, -4.290)
+shape = SubResource("S45")
+
+[node name="040_canal_house" type="Node2D" parent="Actors"]
+position = Vector2(920.000, 2146.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/040_canal_house"]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("25")
+
+[node name="Roof" type="Sprite2D" parent="Actors/040_canal_house" groups=["roofs"]]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("26")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/040_canal_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/040_canal_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S46")
+
+[node name="041_crates" type="Node2D" parent="Actors"]
+position = Vector2(990.000, 2186.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/041_crates"]
+position = Vector2(-13.600, -41.600)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/041_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/041_crates/Footprint"]
+position = Vector2(0.000, -4.620)
+shape = SubResource("S47")
+
+[node name="042_old_workshop" type="Node2D" parent="Actors"]
+position = Vector2(1163.000, 2155.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/042_old_workshop"]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("20")
+
+[node name="Roof" type="Sprite2D" parent="Actors/042_old_workshop" groups=["roofs"]]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("21")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/042_old_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/042_old_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S48")
+
+[node name="043_worker_row_red" type="Node2D" parent="Actors"]
+position = Vector2(1485.000, 2135.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/043_worker_row_red"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("17")
+
+[node name="Roof" type="Sprite2D" parent="Actors/043_worker_row_red" groups=["roofs"]]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("18")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/043_worker_row_red"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/043_worker_row_red/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S49")
+
+[node name="044_barrels" type="Node2D" parent="Actors"]
+position = Vector2(1545.000, 2186.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/044_barrels"]
+position = Vector2(-15.000, -24.000)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("31")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/044_barrels"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/044_barrels/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S50")
+
+[node name="045_worker_row_red" type="Node2D" parent="Actors"]
+position = Vector2(624.000, 2586.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/045_worker_row_red"]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("17")
+
+[node name="Roof" type="Sprite2D" parent="Actors/045_worker_row_red" groups=["roofs"]]
+position = Vector2(-95.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("18")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/045_worker_row_red"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/045_worker_row_red/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S51")
+
+[node name="046_crates" type="Node2D" parent="Actors"]
+position = Vector2(705.000, 2616.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/046_crates"]
+position = Vector2(-13.600, -41.600)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/046_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/046_crates/Footprint"]
+position = Vector2(0.000, -4.620)
+shape = SubResource("S52")
+
+[node name="047_worker_house_green" type="Node2D" parent="Actors"]
+position = Vector2(921.000, 2577.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/047_worker_house_green"]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("32")
+
+[node name="Roof" type="Sprite2D" parent="Actors/047_worker_house_green" groups=["roofs"]]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("33")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/047_worker_house_green"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/047_worker_house_green/Footprint"]
+position = Vector2(0.000, -97.000)
+shape = SubResource("S53")
+
+[node name="048_barrels" type="Node2D" parent="Actors"]
+position = Vector2(990.000, 2616.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/048_barrels"]
+position = Vector2(-15.000, -24.000)
+scale = Vector2(0.400, 0.400)
+centered = false
+texture = ExtResource("31")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/048_barrels"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/048_barrels/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S54")
+
+[node name="049_foundry" type="Node2D" parent="Actors"]
+position = Vector2(440.000, 1115.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/049_foundry"]
+position = Vector2(-132.720, -260.960)
+scale = Vector2(1.120, 1.120)
+centered = false
+texture = ExtResource("34")
+
+[node name="Roof" type="Sprite2D" parent="Actors/049_foundry" groups=["roofs"]]
+position = Vector2(-132.720, -260.960)
+scale = Vector2(1.120, 1.120)
+centered = false
+texture = ExtResource("35")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/049_foundry"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/049_foundry/Footprint"]
+position = Vector2(0.000, -130.500)
+shape = SubResource("S55")
+
+[node name="050_foundry" type="Node2D" parent="Actors"]
+position = Vector2(690.000, 1115.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/050_foundry"]
+position = Vector2(-132.720, -260.960)
+scale = Vector2(1.120, 1.120)
+centered = false
+texture = ExtResource("34")
+
+[node name="Roof" type="Sprite2D" parent="Actors/050_foundry" groups=["roofs"]]
+position = Vector2(-132.720, -260.960)
+scale = Vector2(1.120, 1.120)
+centered = false
+texture = ExtResource("35")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/050_foundry"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/050_foundry/Footprint"]
+position = Vector2(0.000, -130.500)
+shape = SubResource("S56")
+
+[node name="051_railway_hall" type="Node2D" parent="Actors"]
+position = Vector2(555.000, 1390.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/051_railway_hall"]
+position = Vector2(-170.880, -254.720)
+scale = Vector2(1.280, 1.280)
+centered = false
+texture = ExtResource("36")
+
+[node name="Roof" type="Sprite2D" parent="Actors/051_railway_hall" groups=["roofs"]]
+position = Vector2(-170.880, -254.720)
+scale = Vector2(1.280, 1.280)
+centered = false
+texture = ExtResource("37")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/051_railway_hall"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/051_railway_hall/Footprint"]
+position = Vector2(0.000, -127.500)
+shape = SubResource("S57")
+
+[node name="052_copper_boiler" type="Node2D" parent="Actors"]
+position = Vector2(340.000, 875.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/052_copper_boiler"]
+position = Vector2(-61.040, -166.880)
+scale = Vector2(1.120, 1.120)
+centered = false
+texture = ExtResource("38")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/052_copper_boiler"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/052_copper_boiler/Footprint"]
+position = Vector2(0.000, -15.000)
+shape = SubResource("S58")
+
+[node name="053_copper_boiler" type="Node2D" parent="Actors"]
+position = Vector2(540.000, 875.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/053_copper_boiler"]
+position = Vector2(-61.040, -166.880)
+scale = Vector2(1.120, 1.120)
+centered = false
+texture = ExtResource("38")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/053_copper_boiler"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/053_copper_boiler/Footprint"]
+position = Vector2(0.000, -15.000)
+shape = SubResource("S59")
+
+[node name="054_copper_boiler" type="Node2D" parent="Actors"]
+position = Vector2(750.000, 875.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/054_copper_boiler"]
+position = Vector2(-61.040, -166.880)
+scale = Vector2(1.120, 1.120)
+centered = false
+texture = ExtResource("38")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/054_copper_boiler"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/054_copper_boiler/Footprint"]
+position = Vector2(0.000, -15.000)
+shape = SubResource("S60")
+
+[node name="055_pump_house" type="Node2D" parent="Actors"]
+position = Vector2(928.000, 1115.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/055_pump_house"]
+position = Vector2(-79.050, -171.700)
+scale = Vector2(0.850, 0.850)
+centered = false
+texture = ExtResource("39")
+
+[node name="Roof" type="Sprite2D" parent="Actors/055_pump_house" groups=["roofs"]]
+position = Vector2(-79.050, -171.700)
+scale = Vector2(0.850, 0.850)
+centered = false
+texture = ExtResource("40")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/055_pump_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/055_pump_house/Footprint"]
+position = Vector2(0.000, -86.000)
+shape = SubResource("S61")
+
+[node name="056_engineer_workshop" type="Node2D" parent="Actors"]
+position = Vector2(920.000, 1450.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/056_engineer_workshop"]
+position = Vector2(-120.700, -176.800)
+scale = Vector2(0.850, 0.850)
+centered = false
+texture = ExtResource("41")
+
+[node name="Roof" type="Sprite2D" parent="Actors/056_engineer_workshop" groups=["roofs"]]
+position = Vector2(-120.700, -176.800)
+scale = Vector2(0.850, 0.850)
+centered = false
+texture = ExtResource("42")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/056_engineer_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/056_engineer_workshop/Footprint"]
+position = Vector2(0.000, -88.500)
+shape = SubResource("S62")
+
+[node name="057_clock_tower" type="Node2D" parent="Actors"]
+position = Vector2(1600.000, 1090.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/057_clock_tower"]
+position = Vector2(-49.440, -289.430)
+scale = Vector2(1.030, 1.030)
+centered = false
+texture = ExtResource("43")
+
+[node name="Roof" type="Sprite2D" parent="Actors/057_clock_tower" groups=["roofs"]]
+position = Vector2(-49.440, -289.430)
+scale = Vector2(1.030, 1.030)
+centered = false
+texture = ExtResource("44")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/057_clock_tower"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/057_clock_tower/Footprint"]
+position = Vector2(0.000, -144.500)
+shape = SubResource("S63")
+
+[node name="058_market_burgundy" type="Node2D" parent="Actors"]
+position = Vector2(1210.000, 1400.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/058_market_burgundy"]
+position = Vector2(-39.055, -100.010)
+scale = Vector2(0.730, 0.730)
+centered = false
+texture = ExtResource("45")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/058_market_burgundy"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/058_market_burgundy/Footprint"]
+position = Vector2(0.000, -11.000)
+shape = SubResource("S64")
+
+[node name="059_crates" type="Node2D" parent="Actors"]
+position = Vector2(1157.000, 1414.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/059_crates"]
+position = Vector2(-11.220, -34.320)
+scale = Vector2(0.330, 0.330)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/059_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/059_crates/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S65")
+
+[node name="060_market_teal" type="Node2D" parent="Actors"]
+position = Vector2(1380.000, 1400.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/060_market_teal"]
+position = Vector2(-37.595, -100.010)
+scale = Vector2(0.730, 0.730)
+centered = false
+texture = ExtResource("46")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/060_market_teal"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/060_market_teal/Footprint"]
+position = Vector2(0.000, -11.000)
+shape = SubResource("S66")
+
+[node name="061_crates" type="Node2D" parent="Actors"]
+position = Vector2(1327.000, 1414.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/061_crates"]
+position = Vector2(-11.220, -34.320)
+scale = Vector2(0.330, 0.330)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/061_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/061_crates/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S67")
+
+[node name="062_market_teal" type="Node2D" parent="Actors"]
+position = Vector2(1550.000, 1400.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/062_market_teal"]
+position = Vector2(-37.595, -100.010)
+scale = Vector2(0.730, 0.730)
+centered = false
+texture = ExtResource("46")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/062_market_teal"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/062_market_teal/Footprint"]
+position = Vector2(0.000, -11.000)
+shape = SubResource("S68")
+
+[node name="063_crates" type="Node2D" parent="Actors"]
+position = Vector2(1497.000, 1414.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/063_crates"]
+position = Vector2(-11.220, -34.320)
+scale = Vector2(0.330, 0.330)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/063_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/063_crates/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S69")
+
+[node name="064_market_burgundy" type="Node2D" parent="Actors"]
+position = Vector2(1210.000, 1580.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/064_market_burgundy"]
+position = Vector2(-39.055, -100.010)
+scale = Vector2(0.730, 0.730)
+centered = false
+texture = ExtResource("45")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/064_market_burgundy"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/064_market_burgundy/Footprint"]
+position = Vector2(0.000, -11.000)
+shape = SubResource("S70")
+
+[node name="065_crates" type="Node2D" parent="Actors"]
+position = Vector2(1157.000, 1594.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/065_crates"]
+position = Vector2(-11.220, -34.320)
+scale = Vector2(0.330, 0.330)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/065_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/065_crates/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S71")
+
+[node name="066_market_teal" type="Node2D" parent="Actors"]
+position = Vector2(1380.000, 1580.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/066_market_teal"]
+position = Vector2(-37.595, -100.010)
+scale = Vector2(0.730, 0.730)
+centered = false
+texture = ExtResource("46")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/066_market_teal"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/066_market_teal/Footprint"]
+position = Vector2(0.000, -11.000)
+shape = SubResource("S72")
+
+[node name="067_crates" type="Node2D" parent="Actors"]
+position = Vector2(1327.000, 1594.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/067_crates"]
+position = Vector2(-11.220, -34.320)
+scale = Vector2(0.330, 0.330)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/067_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/067_crates/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S73")
+
+[node name="068_market_teal" type="Node2D" parent="Actors"]
+position = Vector2(1550.000, 1580.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/068_market_teal"]
+position = Vector2(-37.595, -100.010)
+scale = Vector2(0.730, 0.730)
+centered = false
+texture = ExtResource("46")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/068_market_teal"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/068_market_teal/Footprint"]
+position = Vector2(0.000, -11.000)
+shape = SubResource("S74")
+
+[node name="069_crates" type="Node2D" parent="Actors"]
+position = Vector2(1497.000, 1594.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/069_crates"]
+position = Vector2(-11.220, -34.320)
+scale = Vector2(0.330, 0.330)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/069_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/069_crates/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S75")
+
+[node name="070_bench" type="Node2D" parent="Actors"]
+position = Vector2(1130.000, 1170.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/070_bench"]
+position = Vector2(-28.325, -44.550)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("16")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/070_bench"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/070_bench/Footprint"]
+position = Vector2(0.000, -4.950)
+shape = SubResource("S76")
+
+[node name="071_bench" type="Node2D" parent="Actors"]
+position = Vector2(1510.000, 1170.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/071_bench"]
+position = Vector2(-28.325, -44.550)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("16")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/071_bench"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/071_bench/Footprint"]
+position = Vector2(0.000, -4.950)
+shape = SubResource("S77")
+
+[node name="072_canal_house" type="Node2D" parent="Actors"]
+position = Vector2(1660.000, 700.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/072_canal_house"]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("25")
+
+[node name="Roof" type="Sprite2D" parent="Actors/072_canal_house" groups=["roofs"]]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("26")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/072_canal_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/072_canal_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S78")
+
+[node name="073_canal_house" type="Node2D" parent="Actors"]
+position = Vector2(1660.000, 1930.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/073_canal_house"]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("25")
+
+[node name="Roof" type="Sprite2D" parent="Actors/073_canal_house" groups=["roofs"]]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("26")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/073_canal_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/073_canal_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S79")
+
+[node name="074_canal_house" type="Node2D" parent="Actors"]
+position = Vector2(1680.000, 2240.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/074_canal_house"]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("25")
+
+[node name="Roof" type="Sprite2D" parent="Actors/074_canal_house" groups=["roofs"]]
+position = Vector2(-57.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("26")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/074_canal_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/074_canal_house/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S80")
+
+[node name="075_railway_hall" type="Node2D" parent="Actors"]
+position = Vector2(2640.000, 575.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/075_railway_hall"]
+position = Vector2(-221.610, -330.340)
+scale = Vector2(1.660, 1.660)
+centered = false
+texture = ExtResource("36")
+
+[node name="Roof" type="Sprite2D" parent="Actors/075_railway_hall" groups=["roofs"]]
+position = Vector2(-221.610, -330.340)
+scale = Vector2(1.660, 1.660)
+centered = false
+texture = ExtResource("37")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/075_railway_hall"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/075_railway_hall/Footprint"]
+position = Vector2(0.000, -165.000)
+shape = SubResource("S81")
+
+[node name="076_merchant_house" type="Node2D" parent="Actors"]
+position = Vector2(2210.000, 550.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/076_merchant_house"]
+position = Vector2(-54.120, -151.700)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("27")
+
+[node name="Roof" type="Sprite2D" parent="Actors/076_merchant_house" groups=["roofs"]]
+position = Vector2(-54.120, -151.700)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("28")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/076_merchant_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/076_merchant_house/Footprint"]
+position = Vector2(0.000, -76.000)
+shape = SubResource("S82")
+
+[node name="077_stone_townhouse" type="Node2D" parent="Actors"]
+position = Vector2(2350.000, 550.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/077_stone_townhouse"]
+position = Vector2(-72.160, -151.700)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("14")
+
+[node name="Roof" type="Sprite2D" parent="Actors/077_stone_townhouse" groups=["roofs"]]
+position = Vector2(-72.160, -151.700)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("15")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/077_stone_townhouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/077_stone_townhouse/Footprint"]
+position = Vector2(0.000, -76.000)
+shape = SubResource("S83")
+
+[node name="078_victorian_manor" type="Node2D" parent="Actors"]
+position = Vector2(3030.000, 540.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/078_victorian_manor"]
+position = Vector2(-91.430, -203.360)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("12")
+
+[node name="Roof" type="Sprite2D" parent="Actors/078_victorian_manor" groups=["roofs"]]
+position = Vector2(-91.430, -203.360)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("13")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/078_victorian_manor"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/078_victorian_manor/Footprint"]
+position = Vector2(0.000, -101.500)
+shape = SubResource("S84")
+
+[node name="079_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(3310.000, 535.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/079_warehouse"]
+position = Vector2(-97.580, -151.700)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("47")
+
+[node name="Roof" type="Sprite2D" parent="Actors/079_warehouse" groups=["roofs"]]
+position = Vector2(-97.580, -151.700)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/079_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/079_warehouse/Footprint"]
+position = Vector2(0.000, -76.000)
+shape = SubResource("S85")
+
+[node name="080_worker_house" type="Node2D" parent="Actors"]
+position = Vector2(3480.000, 540.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/080_worker_house"]
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("23")
+
+[node name="Roof" type="Sprite2D" parent="Actors/080_worker_house" groups=["roofs"]]
+visible = false
+position = Vector2(-45.100, -194.340)
+scale = Vector2(0.820, 0.820)
+centered = false
+texture = ExtResource("24")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/080_worker_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/080_worker_house/Footprint"]
+position = Vector2(0.000, -97.000)
+shape = SubResource("S86")
+
+[node name="081_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(2210.000, 830.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/081_warehouse"]
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("90_wh_red")
+
+[node name="Roof" type="Sprite2D" parent="Actors/081_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/081_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/081_warehouse/Footprint"]
+position = Vector2(0.000, -77.500)
+shape = SubResource("S87")
+
+[node name="082_crates" type="Node2D" parent="Actors"]
+position = Vector2(2280.000, 852.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/082_crates"]
+position = Vector2(-17.000, -52.000)
+scale = Vector2(0.500, 0.500)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/082_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/082_crates/Footprint"]
+position = Vector2(0.000, -5.720)
+shape = SubResource("S88")
+
+[node name="083_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(2480.000, 830.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/083_warehouse"]
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("92_wh_gr")
+
+[node name="Roof" type="Sprite2D" parent="Actors/083_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/083_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/083_warehouse/Footprint"]
+position = Vector2(0.000, -77.500)
+shape = SubResource("S89")
+
+[node name="084_crates" type="Node2D" parent="Actors"]
+position = Vector2(2550.000, 852.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/084_crates"]
+position = Vector2(-17.000, -52.000)
+scale = Vector2(0.500, 0.500)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/084_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/084_crates/Footprint"]
+position = Vector2(0.000, -5.720)
+shape = SubResource("S90")
+
+[node name="085_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(2770.000, 830.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/085_warehouse"]
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("47")
+
+[node name="Roof" type="Sprite2D" parent="Actors/085_warehouse" groups=["roofs"]]
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/085_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/085_warehouse/Footprint"]
+position = Vector2(0.000, -77.500)
+shape = SubResource("S91")
+
+[node name="086_crates" type="Node2D" parent="Actors"]
+position = Vector2(2840.000, 852.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/086_crates"]
+position = Vector2(-17.000, -52.000)
+scale = Vector2(0.500, 0.500)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/086_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/086_crates/Footprint"]
+position = Vector2(0.000, -5.720)
+shape = SubResource("S92")
+
+[node name="087_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(3090.000, 830.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/087_warehouse"]
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("90_wh_red")
+
+[node name="Roof" type="Sprite2D" parent="Actors/087_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/087_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/087_warehouse/Footprint"]
+position = Vector2(0.000, -77.500)
+shape = SubResource("S93")
+
+[node name="088_crates" type="Node2D" parent="Actors"]
+position = Vector2(3160.000, 852.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/088_crates"]
+position = Vector2(-17.000, -52.000)
+scale = Vector2(0.500, 0.500)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/088_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/088_crates/Footprint"]
+position = Vector2(0.000, -5.720)
+shape = SubResource("S94")
+
+[node name="089_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(3390.000, 830.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/089_warehouse"]
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("92_wh_gr")
+
+[node name="Roof" type="Sprite2D" parent="Actors/089_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-99.960, -155.400)
+scale = Vector2(0.840, 0.840)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/089_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/089_warehouse/Footprint"]
+position = Vector2(0.000, -77.500)
+shape = SubResource("S95")
+
+[node name="090_crates" type="Node2D" parent="Actors"]
+position = Vector2(3460.000, 852.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/090_crates"]
+position = Vector2(-17.000, -52.000)
+scale = Vector2(0.500, 0.500)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/090_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/090_crates/Footprint"]
+position = Vector2(0.000, -5.720)
+shape = SubResource("S96")
+
+[node name="091_engineer_workshop" type="Node2D" parent="Actors"]
+position = Vector2(2280.000, 1110.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/091_engineer_workshop"]
+position = Vector2(-142.000, -208.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("41")
+
+[node name="Roof" type="Sprite2D" parent="Actors/091_engineer_workshop" groups=["roofs"]]
+position = Vector2(-142.000, -208.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("42")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/091_engineer_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/091_engineer_workshop/Footprint"]
+position = Vector2(0.000, -104.000)
+shape = SubResource("S97")
+
+[node name="092_pressure_tank" type="Node2D" parent="Actors"]
+position = Vector2(2398.000, 1146.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/092_pressure_tank"]
+position = Vector2(-20.900, -78.100)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("49")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/092_pressure_tank"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/092_pressure_tank/Footprint"]
+position = Vector2(0.000, -8.580)
+shape = SubResource("S98")
+
+[node name="093_glass_workshop" type="Node2D" parent="Actors"]
+position = Vector2(2610.000, 1090.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/093_glass_workshop"]
+position = Vector2(-91.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("50")
+
+[node name="Roof" type="Sprite2D" parent="Actors/093_glass_workshop" groups=["roofs"]]
+position = Vector2(-91.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("51")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/093_glass_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/093_glass_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S99")
+
+[node name="094_crates" type="Node2D" parent="Actors"]
+position = Vector2(2728.000, 1126.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/094_crates"]
+position = Vector2(-18.700, -57.200)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/094_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/094_crates/Footprint"]
+position = Vector2(0.000, -6.270)
+shape = SubResource("S100")
+
+[node name="095_pump_house" type="Node2D" parent="Actors"]
+position = Vector2(2920.000, 1100.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/095_pump_house"]
+position = Vector2(-93.000, -202.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("39")
+
+[node name="Roof" type="Sprite2D" parent="Actors/095_pump_house" groups=["roofs"]]
+position = Vector2(-93.000, -202.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("40")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/095_pump_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/095_pump_house/Footprint"]
+position = Vector2(0.000, -101.000)
+shape = SubResource("S101")
+
+[node name="096_crates" type="Node2D" parent="Actors"]
+position = Vector2(3038.000, 1136.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/096_crates"]
+position = Vector2(-18.700, -57.200)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/096_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/096_crates/Footprint"]
+position = Vector2(0.000, -6.270)
+shape = SubResource("S102")
+
+[node name="097_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(3290.000, 1120.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/097_warehouse"]
+position = Vector2(-119.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("47")
+
+[node name="Roof" type="Sprite2D" parent="Actors/097_warehouse" groups=["roofs"]]
+position = Vector2(-119.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/097_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/097_warehouse/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S103")
+
+[node name="098_barrels" type="Node2D" parent="Actors"]
+position = Vector2(3408.000, 1156.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/098_barrels"]
+position = Vector2(-20.625, -33.000)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("31")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/098_barrels"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/098_barrels/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S104")
+
+[node name="099_old_workshop" type="Node2D" parent="Actors"]
+position = Vector2(3480.000, 1100.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/099_old_workshop"]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("20")
+
+[node name="Roof" type="Sprite2D" parent="Actors/099_old_workshop" groups=["roofs"]]
+position = Vector2(-61.000, -185.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("21")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/099_old_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/099_old_workshop/Footprint"]
+position = Vector2(0.000, -92.500)
+shape = SubResource("S105")
+
+[node name="100_pressure_tank" type="Node2D" parent="Actors"]
+position = Vector2(3598.000, 1136.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/100_pressure_tank"]
+position = Vector2(-20.900, -78.100)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("49")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/100_pressure_tank"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/100_pressure_tank/Footprint"]
+position = Vector2(0.000, -8.580)
+shape = SubResource("S106")
+
+[node name="101_pump_house" type="Node2D" parent="Actors"]
+position = Vector2(2290.000, 1450.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/101_pump_house"]
+position = Vector2(-93.000, -202.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("39")
+
+[node name="Roof" type="Sprite2D" parent="Actors/101_pump_house" groups=["roofs"]]
+position = Vector2(-93.000, -202.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("40")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/101_pump_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/101_pump_house/Footprint"]
+position = Vector2(0.000, -101.000)
+shape = SubResource("S107")
+
+[node name="102_pressure_tank" type="Node2D" parent="Actors"]
+position = Vector2(2408.000, 1486.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/102_pressure_tank"]
+position = Vector2(-20.900, -78.100)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("49")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/102_pressure_tank"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/102_pressure_tank/Footprint"]
+position = Vector2(0.000, -8.580)
+shape = SubResource("S108")
+
+[node name="103_foundry" type="Node2D" parent="Actors"]
+position = Vector2(2600.000, 1470.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/103_foundry"]
+position = Vector2(-118.500, -233.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("34")
+
+[node name="Roof" type="Sprite2D" parent="Actors/103_foundry" groups=["roofs"]]
+position = Vector2(-118.500, -233.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("35")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/103_foundry"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/103_foundry/Footprint"]
+position = Vector2(0.000, -116.500)
+shape = SubResource("S109")
+
+[node name="104_crates" type="Node2D" parent="Actors"]
+position = Vector2(2718.000, 1506.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/104_crates"]
+position = Vector2(-18.700, -57.200)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/104_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/104_crates/Footprint"]
+position = Vector2(0.000, -6.270)
+shape = SubResource("S110")
+
+[node name="105_foundry" type="Node2D" parent="Actors"]
+position = Vector2(2910.000, 1460.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/105_foundry"]
+position = Vector2(-118.500, -233.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("34")
+
+[node name="Roof" type="Sprite2D" parent="Actors/105_foundry" groups=["roofs"]]
+position = Vector2(-118.500, -233.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("35")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/105_foundry"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/105_foundry/Footprint"]
+position = Vector2(0.000, -116.500)
+shape = SubResource("S111")
+
+[node name="106_pressure_tank" type="Node2D" parent="Actors"]
+position = Vector2(3028.000, 1496.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/106_pressure_tank"]
+position = Vector2(-20.900, -78.100)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("49")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/106_pressure_tank"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/106_pressure_tank/Footprint"]
+position = Vector2(0.000, -8.580)
+shape = SubResource("S112")
+
+[node name="107_foundry" type="Node2D" parent="Actors"]
+position = Vector2(3310.000, 1460.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/107_foundry"]
+position = Vector2(-118.500, -233.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("34")
+
+[node name="Roof" type="Sprite2D" parent="Actors/107_foundry" groups=["roofs"]]
+position = Vector2(-118.500, -233.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("35")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/107_foundry"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/107_foundry/Footprint"]
+position = Vector2(0.000, -116.500)
+shape = SubResource("S113")
+
+[node name="108_barrels" type="Node2D" parent="Actors"]
+position = Vector2(3428.000, 1496.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/108_barrels"]
+position = Vector2(-20.625, -33.000)
+scale = Vector2(0.550, 0.550)
+centered = false
+texture = ExtResource("31")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/108_barrels"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/108_barrels/Footprint"]
+position = Vector2(0.000, -4.000)
+shape = SubResource("S114")
+
+[node name="109_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(3370.000, 1930.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/109_warehouse"]
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("90_wh_red")
+
+[node name="Roof" type="Sprite2D" parent="Actors/109_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/109_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/109_warehouse/Footprint"]
+position = Vector2(0.000, -90.500)
+shape = SubResource("S115")
+
+[node name="110_crates" type="Node2D" parent="Actors"]
+position = Vector2(3466.000, 1954.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/110_crates"]
+position = Vector2(-20.400, -62.400)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/110_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/110_crates/Footprint"]
+position = Vector2(0.000, -6.820)
+shape = SubResource("S116")
+
+[node name="111_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(3270.000, 2000.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/111_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/111_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/111_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S117")
+
+[node name="112_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(3370.000, 2230.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/112_warehouse"]
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("92_wh_gr")
+
+[node name="Roof" type="Sprite2D" parent="Actors/112_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/112_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/112_warehouse/Footprint"]
+position = Vector2(0.000, -90.500)
+shape = SubResource("S118")
+
+[node name="113_crates" type="Node2D" parent="Actors"]
+position = Vector2(3466.000, 2254.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/113_crates"]
+position = Vector2(-20.400, -62.400)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/113_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/113_crates/Footprint"]
+position = Vector2(0.000, -6.820)
+shape = SubResource("S119")
+
+[node name="114_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(3270.000, 2300.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/114_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/114_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/114_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S120")
+
+[node name="115_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(3290.000, 2570.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/115_warehouse"]
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("47")
+
+[node name="Roof" type="Sprite2D" parent="Actors/115_warehouse" groups=["roofs"]]
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/115_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/115_warehouse/Footprint"]
+position = Vector2(0.000, -90.500)
+shape = SubResource("S121")
+
+[node name="116_crates" type="Node2D" parent="Actors"]
+position = Vector2(3386.000, 2594.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/116_crates"]
+position = Vector2(-20.400, -62.400)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/116_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/116_crates/Footprint"]
+position = Vector2(0.000, -6.820)
+shape = SubResource("S122")
+
+[node name="117_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(3190.000, 2640.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/117_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/117_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/117_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S123")
+
+[node name="118_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(2850.000, 2570.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/118_warehouse"]
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("90_wh_red")
+
+[node name="Roof" type="Sprite2D" parent="Actors/118_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/118_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/118_warehouse/Footprint"]
+position = Vector2(0.000, -90.500)
+shape = SubResource("S124")
+
+[node name="119_crates" type="Node2D" parent="Actors"]
+position = Vector2(2946.000, 2594.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/119_crates"]
+position = Vector2(-20.400, -62.400)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/119_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/119_crates/Footprint"]
+position = Vector2(0.000, -6.820)
+shape = SubResource("S125")
+
+[node name="120_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(2750.000, 2640.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/120_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/120_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/120_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S126")
+
+[node name="121_warehouse" type="Node2D" parent="Actors"]
+position = Vector2(2540.000, 2570.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/121_warehouse"]
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("92_wh_gr")
+
+[node name="Roof" type="Sprite2D" parent="Actors/121_warehouse" groups=["roofs"]]
+visible = false
+position = Vector2(-116.620, -181.300)
+scale = Vector2(0.980, 0.980)
+centered = false
+texture = ExtResource("48")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/121_warehouse"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/121_warehouse/Footprint"]
+position = Vector2(0.000, -90.500)
+shape = SubResource("S127")
+
+[node name="122_crates" type="Node2D" parent="Actors"]
+position = Vector2(2636.000, 2594.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/122_crates"]
+position = Vector2(-20.400, -62.400)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("22")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/122_crates"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/122_crates/Footprint"]
+position = Vector2(0.000, -6.820)
+shape = SubResource("S128")
+
+[node name="123_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(2440.000, 2640.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/123_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/123_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/123_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S129")
+
+[node name="124_pump_house" type="Node2D" parent="Actors"]
+position = Vector2(295.000, 2490.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/124_pump_house"]
+position = Vector2(-83.700, -181.800)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("39")
+
+[node name="Roof" type="Sprite2D" parent="Actors/124_pump_house" groups=["roofs"]]
+position = Vector2(-83.700, -181.800)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("40")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/124_pump_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/124_pump_house/Footprint"]
+position = Vector2(0.000, -91.000)
+shape = SubResource("S130")
+
+[node name="125_pressure_tank" type="Node2D" parent="Actors"]
+position = Vector2(110.000, 2520.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/125_pressure_tank"]
+position = Vector2(-30.400, -113.600)
+scale = Vector2(0.800, 0.800)
+centered = false
+texture = ExtResource("49")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/125_pressure_tank"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/125_pressure_tank/Footprint"]
+position = Vector2(0.000, -12.540)
+shape = SubResource("S131")
+
+[node name="126_pipe_elbow" type="Node2D" parent="Actors"]
+position = Vector2(435.000, 2520.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/126_pipe_elbow"]
+position = Vector2(-19.200, -54.600)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("52")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/126_pipe_elbow"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/126_pipe_elbow/Footprint"]
+position = Vector2(0.000, -6.050)
+shape = SubResource("S132")
+
+[node name="127_glass_workshop" type="Node2D" parent="Actors"]
+position = Vector2(1410.000, 2450.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/127_glass_workshop"]
+position = Vector2(-92.820, -188.700)
+scale = Vector2(1.020, 1.020)
+centered = false
+texture = ExtResource("50")
+
+[node name="Roof" type="Sprite2D" parent="Actors/127_glass_workshop" groups=["roofs"]]
+position = Vector2(-92.820, -188.700)
+scale = Vector2(1.020, 1.020)
+centered = false
+texture = ExtResource("51")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/127_glass_workshop"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/127_glass_workshop/Footprint"]
+position = Vector2(0.000, -94.500)
+shape = SubResource("S133")
+
+[node name="128_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(202.000, 1630.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/128_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/128_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/128_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S134")
+
+[node name="129_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(747.000, 1610.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/129_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/129_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/129_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S135")
+
+[node name="130_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(1080.000, 2050.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/130_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/130_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/130_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S136")
+
+[node name="131_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(1520.000, 2070.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/131_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/131_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/131_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S137")
+
+[node name="132_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(2320.000, 1560.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/132_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/132_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/132_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S138")
+
+[node name="133_cargo_cart" type="Node2D" parent="Actors"]
+position = Vector2(3460.000, 2420.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/133_cargo_cart"]
+position = Vector2(-34.200, -58.200)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("19")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/133_cargo_cart"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/133_cargo_cart/Footprint"]
+position = Vector2(0.000, -6.380)
+shape = SubResource("S139")
+
+[node name="134_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(100.000, 180.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/134_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/134_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/134_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S140")
+
+[node name="135_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(650.000, 310.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/135_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/135_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/135_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S141")
+
+[node name="136_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(745.000, 200.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/136_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/136_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/136_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S142")
+
+[node name="137_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(1150.000, 160.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/137_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/137_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/137_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S143")
+
+[node name="138_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(1550.000, 200.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/138_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/138_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/138_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S144")
+
+[node name="139_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(101.000, 2270.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/139_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/139_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/139_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S145")
+
+[node name="140_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(530.000, 2500.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/140_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/140_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/140_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S146")
+
+[node name="141_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(1200.000, 2220.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/141_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/141_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/141_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S147")
+
+[node name="142_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(1570.000, 2420.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/142_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/142_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/142_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S148")
+
+[node name="143_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(1520.000, 1120.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/143_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/143_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/143_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S149")
+
+[node name="144_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(1690.000, 1110.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/144_courtyard_tree"]
+position = Vector2(-32.400, -72.000)
+scale = Vector2(0.900, 0.900)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/144_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/144_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.920)
+shape = SubResource("S150")
+
+[node name="145_dock_crane" type="Node2D" parent="Actors"]
+position = Vector2(2260.000, 1730.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/145_dock_crane"]
+position = Vector2(-84.000, -112.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("54")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/145_dock_crane"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/145_dock_crane/Footprint"]
+position = Vector2(0.000, -12.320)
+shape = SubResource("S151")
+
+[node name="146_dock_crane" type="Node2D" parent="Actors"]
+position = Vector2(3060.000, 1810.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/146_dock_crane"]
+position = Vector2(-84.000, -112.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("54")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/146_dock_crane"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/146_dock_crane/Footprint"]
+position = Vector2(0.000, -12.320)
+shape = SubResource("S152")
+
+[node name="147_dock_crane" type="Node2D" parent="Actors"]
+position = Vector2(3040.000, 2300.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/147_dock_crane"]
+position = Vector2(-84.000, -112.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("54")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/147_dock_crane"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/147_dock_crane/Footprint"]
+position = Vector2(0.000, -12.320)
+shape = SubResource("S153")
+
+[node name="148_dock" type="Node2D" parent="Actors"]
+position = Vector2(2520.000, 1640.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/148_dock"]
+position = Vector2(-74.000, -140.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("55")
+
+[node name="149_dock" type="Node2D" parent="Actors"]
+position = Vector2(2770.000, 1640.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/149_dock"]
+position = Vector2(-74.000, -140.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("55")
+
+[node name="150_dock" type="Node2D" parent="Actors"]
+position = Vector2(3150.000, 2040.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/150_dock"]
+position = Vector2(-74.000, -140.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("55")
+
+[node name="151_steam_tug" type="Node2D" parent="Actors"]
+position = Vector2(2700.000, 1990.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/151_steam_tug"]
+position = Vector2(-90.200, -90.200)
+scale = Vector2(1.100, 1.100)
+centered = false
+texture = ExtResource("56")
+
+[node name="152_steam_tug" type="Node2D" parent="Actors"]
+position = Vector2(2190.000, 2060.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/152_steam_tug"]
+position = Vector2(-65.600, -65.600)
+scale = Vector2(0.800, 0.800)
+centered = false
+texture = ExtResource("56")
+
+[node name="153_steam_locomotive" type="Node2D" parent="Actors"]
+position = Vector2(2860.000, 224.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/153_steam_locomotive"]
+position = Vector2(-92.000, -66.000)
+scale = Vector2(1.000, 1.000)
+centered = false
+texture = ExtResource("57")
+
+[node name="154_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(75.000, 805.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/154_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/154_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/154_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S154")
+
+[node name="155_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(1030.000, 805.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/155_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/155_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/155_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S155")
+
+[node name="156_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(1540.000, 805.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/156_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/156_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/156_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S156")
+
+[node name="157_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(1690.000, 1270.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/157_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/157_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/157_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S157")
+
+[node name="158_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(1100.000, 1620.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/158_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/158_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/158_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S158")
+
+[node name="159_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(1600.000, 1770.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/159_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/159_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/159_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S159")
+
+[node name="160_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(630.000, 2140.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/160_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/160_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/160_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S160")
+
+[node name="161_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(1050.000, 2550.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/161_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/161_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/161_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S161")
+
+[node name="162_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(2180.000, 850.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/162_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/162_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/162_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S162")
+
+[node name="163_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(2770.000, 850.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/163_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/163_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/163_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S163")
+
+[node name="164_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(3480.000, 850.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/164_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/164_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/164_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S164")
+
+[node name="165_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(2140.000, 1240.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/165_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/165_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/165_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S165")
+
+[node name="166_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(3450.000, 1550.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/166_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/166_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/166_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S166")
+
+[node name="167_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(3290.000, 2360.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/167_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/167_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/167_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S167")
+
+[node name="168_street_lamp" type="Node2D" parent="Actors"]
+position = Vector2(2320.000, 2470.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/168_street_lamp"]
+position = Vector2(-10.200, -87.000)
+scale = Vector2(0.600, 0.600)
+centered = false
+texture = ExtResource("58")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/168_street_lamp"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/168_street_lamp/Footprint"]
+position = Vector2(0.000, -9.570)
+shape = SubResource("S168")
+
+[node name="169_merchant_house" type="Node2D" parent="Actors"]
+position = Vector2(1450.000, 730.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/169_merchant_house"]
+position = Vector2(-50.160, -140.600)
+scale = Vector2(0.760, 0.760)
+centered = false
+texture = ExtResource("94_mh_red")
+
+[node name="Roof" type="Sprite2D" parent="Actors/169_merchant_house" groups=["roofs"]]
+visible = false
+position = Vector2(-50.160, -140.600)
+scale = Vector2(0.760, 0.760)
+centered = false
+texture = ExtResource("28")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/169_merchant_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/169_merchant_house/Footprint"]
+position = Vector2(0.000, -70.500)
+shape = SubResource("S169")
+
+[node name="170_canal_house" type="Node2D" parent="Actors"]
+position = Vector2(790.000, 2160.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/170_canal_house"]
+position = Vector2(-43.320, -140.600)
+scale = Vector2(0.760, 0.760)
+centered = false
+texture = ExtResource("25")
+
+[node name="Roof" type="Sprite2D" parent="Actors/170_canal_house" groups=["roofs"]]
+position = Vector2(-43.320, -140.600)
+scale = Vector2(0.760, 0.760)
+centered = false
+texture = ExtResource("26")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/170_canal_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/170_canal_house/Footprint"]
+position = Vector2(0.000, -70.500)
+shape = SubResource("S170")
+
+[node name="171_worker_house_green" type="Node2D" parent="Actors"]
+position = Vector2(1285.000, 2160.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/171_worker_house_green"]
+position = Vector2(-34.100, -146.940)
+scale = Vector2(0.620, 0.620)
+centered = false
+texture = ExtResource("32")
+
+[node name="Roof" type="Sprite2D" parent="Actors/171_worker_house_green" groups=["roofs"]]
+position = Vector2(-34.100, -146.940)
+scale = Vector2(0.620, 0.620)
+centered = false
+texture = ExtResource("33")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/171_worker_house_green"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/171_worker_house_green/Footprint"]
+position = Vector2(0.000, -73.500)
+shape = SubResource("S171")
+
+[node name="172_canal_house" type="Node2D" parent="Actors"]
+position = Vector2(790.000, 2580.000)
+
+[node name="Facade" type="Sprite2D" parent="Actors/172_canal_house"]
+position = Vector2(-43.320, -140.600)
+scale = Vector2(0.760, 0.760)
+centered = false
+texture = ExtResource("25")
+
+[node name="Roof" type="Sprite2D" parent="Actors/172_canal_house" groups=["roofs"]]
+position = Vector2(-43.320, -140.600)
+scale = Vector2(0.760, 0.760)
+centered = false
+texture = ExtResource("26")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/172_canal_house"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/172_canal_house/Footprint"]
+position = Vector2(0.000, -70.500)
+shape = SubResource("S172")
+
+[node name="173_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(1105.000, 2310.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/173_courtyard_tree"]
+position = Vector2(-28.800, -64.000)
+scale = Vector2(0.800, 0.800)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/173_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/173_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.040)
+shape = SubResource("S173")
+
+[node name="174_courtyard_tree" type="Node2D" parent="Actors"]
+position = Vector2(2110.000, 360.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/174_courtyard_tree"]
+position = Vector2(-28.800, -64.000)
+scale = Vector2(0.800, 0.800)
+centered = false
+texture = ExtResource("53")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/174_courtyard_tree"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/174_courtyard_tree/Footprint"]
+position = Vector2(0.000, -7.040)
+shape = SubResource("S174")
+
+[node name="175_valve" type="Node2D" parent="Actors"]
+position = Vector2(300.000, 1182.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/175_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/175_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/175_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S175")
+
+[node name="176_valve" type="Node2D" parent="Actors"]
+position = Vector2(880.000, 1182.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/176_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/176_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/176_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S176")
+
+[node name="177_valve" type="Node2D" parent="Actors"]
+position = Vector2(1020.000, 927.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/177_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/177_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/177_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S177")
+
+[node name="178_valve" type="Node2D" parent="Actors"]
+position = Vector2(1020.000, 582.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/178_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/178_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/178_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S178")
+
+[node name="179_valve" type="Node2D" parent="Actors"]
+position = Vector2(2120.000, 1192.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/179_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/179_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/179_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S179")
+
+[node name="180_valve" type="Node2D" parent="Actors"]
+position = Vector2(2920.000, 1192.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/180_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/180_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/180_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S180")
+
+[node name="181_valve" type="Node2D" parent="Actors"]
+position = Vector2(2300.000, 1542.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/181_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/181_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/181_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S181")
+
+[node name="182_valve" type="Node2D" parent="Actors"]
+position = Vector2(3450.000, 1542.000)
+
+[node name="Sprite" type="Sprite2D" parent="Actors/182_valve"]
+position = Vector2(-15.750, -44.100)
+scale = Vector2(0.450, 0.450)
+centered = false
+texture = ExtResource("59")
+
+[node name="Footprint" type="StaticBody2D" parent="Actors/182_valve"]
+
+
+[node name="Shape" type="CollisionShape2D" parent="Actors/182_valve/Footprint"]
+position = Vector2(0.000, -4.840)
+shape = SubResource("S182")
+
+[node name="OverheadPipes" type="Sprite2D" parent="." groups=["overhead"]]
+texture = ExtResource("60")
+centered = false
+z_index = 3
+
+[node name="AnimatedIndustry" type="Node2D" parent="."]
+
+
+[node name="steam_000" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(545.000, 755.000)
+scale = Vector2(1.400, 1.400)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, -40.000)
+
+[node name="furnace_001" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(487.000, 1093.000)
+scale = Vector2(1.000, 1.000)
+z_index = 5
+sprite_frames = SubResource("S200")
+animation = &"default"
+autoplay = "default"
+frame = 6
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_1" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(487.000, 1093.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="sparks_002" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(505.000, 1082.000)
+scale = Vector2(0.700, 0.700)
+z_index = 5
+sprite_frames = SubResource("S209")
+animation = &"default"
+autoplay = "default"
+frame = 6
+offset = Vector2(0.000, -20.000)
+
+[node name="steam_003" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(795.000, 755.000)
+scale = Vector2(1.400, 1.400)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, -40.000)
+
+[node name="furnace_004" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(737.000, 1093.000)
+scale = Vector2(1.000, 1.000)
+z_index = 5
+sprite_frames = SubResource("S200")
+animation = &"default"
+autoplay = "default"
+frame = 6
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_4" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(737.000, 1093.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="sparks_005" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(755.000, 1082.000)
+scale = Vector2(0.700, 0.700)
+z_index = 5
+sprite_frames = SubResource("S209")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, -20.000)
+
+[node name="steam_006" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(340.000, 750.000)
+scale = Vector2(0.800, 0.800)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 4
+offset = Vector2(0.000, -40.000)
+
+[node name="steam_007" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(540.000, 750.000)
+scale = Vector2(0.800, 0.800)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 6
+offset = Vector2(0.000, -40.000)
+
+[node name="steam_008" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(750.000, 750.000)
+scale = Vector2(0.800, 0.800)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 4
+offset = Vector2(0.000, -40.000)
+
+[node name="drive_gear_009" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(916.000, 1090.000)
+scale = Vector2(0.700, 0.700)
+z_index = 5
+sprite_frames = SubResource("S218")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, 0.000)
+
+[node name="sparks_010" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(976.000, 1418.000)
+scale = Vector2(0.700, 0.700)
+z_index = 5
+sprite_frames = SubResource("S209")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, -20.000)
+
+[node name="drive_gear_011" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2905.000, 1058.000)
+scale = Vector2(0.700, 0.700)
+z_index = 5
+sprite_frames = SubResource("S218")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, 0.000)
+
+[node name="drive_gear_012" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2275.000, 1408.000)
+scale = Vector2(0.700, 0.700)
+z_index = 5
+sprite_frames = SubResource("S218")
+animation = &"default"
+autoplay = "default"
+frame = 6
+offset = Vector2(0.000, 0.000)
+
+[node name="steam_013" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2696.000, 1192.000)
+scale = Vector2(1.300, 1.300)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, -40.000)
+
+[node name="furnace_014" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2644.000, 1449.000)
+scale = Vector2(0.800, 0.800)
+z_index = 5
+sprite_frames = SubResource("S200")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_14" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(2644.000, 1449.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="sparks_015" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2664.000, 1440.000)
+scale = Vector2(0.600, 0.600)
+z_index = 5
+sprite_frames = SubResource("S209")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, -20.000)
+
+[node name="steam_016" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3006.000, 1182.000)
+scale = Vector2(1.300, 1.300)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, -40.000)
+
+[node name="furnace_017" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2954.000, 1439.000)
+scale = Vector2(0.800, 0.800)
+z_index = 5
+sprite_frames = SubResource("S200")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_17" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(2954.000, 1439.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="sparks_018" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2974.000, 1430.000)
+scale = Vector2(0.600, 0.600)
+z_index = 5
+sprite_frames = SubResource("S209")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, -20.000)
+
+[node name="steam_019" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3406.000, 1182.000)
+scale = Vector2(1.300, 1.300)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, -40.000)
+
+[node name="furnace_020" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3354.000, 1439.000)
+scale = Vector2(0.800, 0.800)
+z_index = 5
+sprite_frames = SubResource("S200")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_20" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(3354.000, 1439.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="sparks_021" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3374.000, 1430.000)
+scale = Vector2(0.600, 0.600)
+z_index = 5
+sprite_frames = SubResource("S209")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, -20.000)
+
+[node name="steam_022" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2663.000, 1944.000)
+scale = Vector2(0.800, 0.800)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, -40.000)
+
+[node name="steam_023" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2163.000, 2025.000)
+scale = Vector2(0.600, 0.600)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, -40.000)
+
+[node name="steam_024" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2802.000, 184.000)
+scale = Vector2(1.150, 1.150)
+z_index = 5
+sprite_frames = SubResource("S191")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, -40.000)
+
+[node name="lamp_glow_025" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(75.000, 740.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_25" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(75.000, 740.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_026" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1030.000, 740.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_26" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(1030.000, 740.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_027" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1540.000, 740.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_27" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(1540.000, 740.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_028" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1690.000, 1205.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_28" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(1690.000, 1205.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_029" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1100.000, 1555.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_29" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(1100.000, 1555.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_030" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1600.000, 1705.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_30" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(1600.000, 1705.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_031" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(630.000, 2075.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_31" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(630.000, 2075.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_032" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1050.000, 2485.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_32" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(1050.000, 2485.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_033" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2180.000, 785.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_33" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(2180.000, 785.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_034" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2770.000, 785.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_34" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(2770.000, 785.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_035" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3480.000, 785.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_35" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(3480.000, 785.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_036" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2140.000, 1175.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_36" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(2140.000, 1175.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_037" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3450.000, 1485.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_37" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(3450.000, 1485.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_038" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3290.000, 2295.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_38" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(3290.000, 2295.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="lamp_glow_039" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2320.000, 2405.000)
+scale = Vector2(0.750, 0.750)
+z_index = 5
+sprite_frames = SubResource("S223")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="Light_39" type="PointLight2D" parent="AnimatedIndustry" groups=["night_lights"]]
+position = Vector2(2320.000, 2405.000)
+texture = ExtResource("63")
+color = Color(1, 0.76, 0.39, 1)
+energy = 0.75
+texture_scale = 1.4
+enabled = false
+
+[node name="water_ripple_040" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1794.000, 716.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 4
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_041" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2003.000, 1569.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_042" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1912.000, 1637.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_043" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2037.000, 1345.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_044" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2054.000, 2108.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_045" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1848.000, 334.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_046" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2911.000, 1795.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_047" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2397.000, 1672.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_048" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2611.000, 2299.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_049" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1967.000, 1977.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 4
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_050" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1944.000, 1531.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_051" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1817.000, 1456.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_052" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2629.000, 2291.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_053" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2165.000, 2279.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_054" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2506.000, 2147.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_055" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2211.000, 2372.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_056" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2227.000, 1701.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_057" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2525.000, 2224.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_058" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2580.000, 1667.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 6
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_059" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2893.000, 2267.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_060" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3178.000, 1756.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_061" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2360.000, 2136.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_062" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1916.000, 460.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_063" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2724.000, 1601.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_064" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1924.000, 1275.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 4
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_065" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3046.000, 1776.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_066" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2105.000, 1912.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_067" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1890.000, 95.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_068" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2188.000, 2313.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_069" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2586.000, 1898.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 2
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_070" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(3136.000, 2086.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 6
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_071" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1837.000, 1266.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 0
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_072" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2086.000, 2190.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 3
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_073" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(1849.000, 510.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 1
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_074" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2152.000, 2124.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 5
+offset = Vector2(0.000, 0.000)
+
+[node name="water_ripple_075" type="AnimatedSprite2D" parent="AnimatedIndustry"]
+position = Vector2(2164.000, 2142.000)
+scale = Vector2(1.000, 1.000)
+z_index = 0
+sprite_frames = SubResource("S232")
+animation = &"default"
+autoplay = "default"
+frame = 7
+offset = Vector2(0.000, 0.000)
+
+[node name="Player" type="CharacterBody2D" parent="Actors" groups=["player"]]
+position = Vector2(1530.000, 1265.000)
+script = ExtResource("2")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Actors/Player"]
+position = Vector2(0.000, -14.000)
+sprite_frames = SubResource("S249")
+animation = &"down"
+
+[node name="Collision" type="CollisionShape2D" parent="Actors/Player"]
+shape = SubResource("S250")
+
+[node name="Camera" type="Camera2D" parent="Actors/Player"]
+zoom = Vector2(1.700, 1.700)
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+limit_left = 0
+limit_top = 0
+limit_right = 3584
+limit_bottom = 2688
+
+[node name="RoutePreview" type="Line2D" parent="."]
+z_index = 4
+width = 1.5
+default_color = Color(0.40, 0.80, 0.73, 0.55)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(1, 1, 1, 1)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+
+[node name="Panel" type="PanelContainer" parent="HUD"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 660.0
+offset_bottom = 100.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S251")
+
+[node name="Text" type="Label" parent="HUD/Panel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.89, 0.85, 0.71, 1)
+theme_override_font_sizes/font_size = 16
+text = "BRASSWATER | Meridian Market"
+
+[node name="Notice" type="Label" parent="HUD"]
+offset_left = 22.0
+offset_top = 110.0
+offset_right = 1100.0
+offset_bottom = 155.0
+theme_override_colors/font_color = Color(1, 0.88, 0.60, 1)
+theme_override_font_sizes/font_size = 17
+
+[node name="Ambience" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("69")
+volume_db = -15.0
+autoplay = true

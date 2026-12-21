@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bymft6d5gd2rq"]
+
+[ext_resource type="Script" path="res://tests/pressure_row_shot.gd" id="1_rowshot"]
+
+[node name="PressureRowShot" type="Node2D"]
+script = ExtResource("1_rowshot")

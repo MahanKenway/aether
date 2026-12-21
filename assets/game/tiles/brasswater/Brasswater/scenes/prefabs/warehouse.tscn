@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/warehouse.png" id="1"]
+
+[sub_resource type="RectangleShape2D" id="Foot"]
+size = Vector2(220.7317073170732, 85.26829268292684)
+
+[node name="warehouse" type="Node2D"]
+texture_filter = 1
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1")
+centered = false
+position = Vector2(-119.0, -185)
+
+[node name="Footprint" type="StaticBody2D" parent="."]
+
+[node name="Shape" type="CollisionShape2D" parent="Footprint"]
+position = Vector2(0.0, -42.63414634146342)
+shape = SubResource("Foot")

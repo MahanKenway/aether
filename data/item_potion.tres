@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Potion"
+description = "Restores the drinker's health."
+heal_hp = 50
+heal_mp = 0
+quantity = 3

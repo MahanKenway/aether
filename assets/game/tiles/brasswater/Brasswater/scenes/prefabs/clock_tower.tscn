@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/buildings/clock_tower.png" id="1"]
+
+[sub_resource type="RectangleShape2D" id="Foot"]
+size = Vector2(82.52427184466019, 129.06796116504853)
+
+[node name="clock_tower" type="Node2D"]
+texture_filter = 1
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1")
+centered = false
+position = Vector2(-48.0, -281)
+
+[node name="Footprint" type="StaticBody2D" parent="."]
+
+[node name="Shape" type="CollisionShape2D" parent="Footprint"]
+position = Vector2(0.0, -64.53398058252426)
+shape = SubResource("Foot")

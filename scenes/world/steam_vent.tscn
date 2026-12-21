@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/steam_vent.gd" id="1_vent"]
+[ext_resource type="Texture2D" path="res://assets/game/fx/fire.png" id="2_fire"]
+
+[node name="SteamVent" type="Node2D"]
+script = ExtResource("1_vent")
+
+[node name="Visual" type="Polygon2D" parent="."]
+color = Color(0.45, 0.5, 0.55, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Flames" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(0, -16)

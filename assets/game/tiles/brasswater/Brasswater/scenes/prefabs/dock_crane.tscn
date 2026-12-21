@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/dock_crane.png" id="1"]
+
+[sub_resource type="RectangleShape2D" id="Foot"]
+size = Vector2(126.0, 24.64)
+
+[node name="dock_crane" type="Node2D"]
+texture_filter = 1
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1")
+centered = false
+position = Vector2(-84.0, -112)
+
+[node name="Footprint" type="StaticBody2D" parent="."]
+
+[node name="Shape" type="CollisionShape2D" parent="Footprint"]
+position = Vector2(0.0, -12.32)
+shape = SubResource("Foot")

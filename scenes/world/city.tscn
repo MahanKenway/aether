@@ -1,0 +1,837 @@
+[gd_scene load_steps=58 format=3]
+
+[ext_resource type="Script" path="res://scripts/test_ui.gd" id="1_ui"]
+[ext_resource type="Script" path="res://scripts/world/city_spawn.gd" id="53_spawn"]
+[ext_resource type="PackedScene" path="res://scenes/characters/player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/combat/shake_camera.gd" id="3_shake"]
+[ext_resource type="PackedScene" path="res://scenes/world/npc.tscn" id="4_npc"]
+[ext_resource type="PackedScene" path="res://scenes/world/merchant.tscn" id="5_merch"]
+[ext_resource type="PackedScene" path="res://scenes/world/safe_point.tscn" id="6_safe"]
+[ext_resource type="PackedScene" path="res://scenes/world/exit_door.tscn" id="7_door"]
+[ext_resource type="PackedScene" path="res://scenes/world/dialogue_panel.tscn" id="8_dlg"]
+[ext_resource type="PackedScene" path="res://scenes/world/quest_panel.tscn" id="9_qp"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_panel.tscn" id="10_pause"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_man.png" id="11_man"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_woman.png" id="12_woman"]
+[ext_resource type="Texture2D" path="res://assets/game/props/steam_sprites.png" id="13_steam"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/brasswater/Brasswater/assets/props/steam_locomotive.png" id="52_loco"]
+[ext_resource type="Texture2D" path="res://assets/game/props/bookcase.png" id="14_bookcase"]
+[ext_resource type="Texture2D" path="res://assets/game/props/chair.png" id="15_chair"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/autumn_farming/Buildings.png" id="16_buildings"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/tiny_rpg_forest/environment/sliced-objects/tree-orange.png" id="20_tree"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/tiny_rpg_forest/environment/sliced-objects/bush.png" id="22_bush"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/bloomseed/Static_Barrels.png" id="23_barrels"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/bloomseed/Static_Fences.png" id="24_fences"]
+[ext_resource type="Script" path="res://scripts/world/city_ground.gd" id="25_ground"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/tiny_rpg_forest/environment/sliced-objects/sign.png" id="26_sign"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/bloomseed/Static_Crates.png" id="28_crates"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/sprout_lands/Tilesets/Fences.png" id="29_fences"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/sprout_lands/Objects/Chest.png" id="30_chest"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/sprout_lands/Objects/Free_Chicken_House.png" id="32_coop"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/sprout_lands/Characters/Free Chicken Sprites.png" id="33_chicken"]
+[ext_resource type="Script" path="res://scripts/world/lamp_post.gd" id="32_lamp"]
+[ext_resource type="Script" path="res://scripts/world/model_gallery.gd" id="34_gallery"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/bloomseed/Static_Rocks.png" id="35_rocks"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_rep_orange.png" id="39_orange"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_rep_pink.png" id="40_pink"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_rep_green.png" id="41_green"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_rep_purple.png" id="42_purple"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_rep_bald.png" id="43_bald"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_rep_blonde.png" id="44_blonde"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_rep_knight.png" id="45_knight"]
+[ext_resource type="Texture2D" path="res://assets/game/ui/portrait_f0.png" id="46_pf0"]
+[ext_resource type="Texture2D" path="res://assets/game/ui/portrait_f1.png" id="47_pf1"]
+[ext_resource type="Texture2D" path="res://assets/game/ui/portrait_pink.png" id="48_ppink"]
+[ext_resource type="Texture2D" path="res://assets/game/ui/portrait_m0.png" id="49_pm0"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/autumn_farming/NPCs 40x40_savanna cat (no shadows).png" id="50_kitty"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/autumn_farming/NPCs 40x40_dog (no shadow).png" id="54_dog"]
+[ext_resource type="PackedScene" path="res://scenes/characters/companion.tscn" id="51_comp"]
+[ext_resource type="Resource" path="res://data/character_aether_wisp.tres" id="52_wisp"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/npc_barman.png" id="53_barman"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/pepper_portrait.png" id="55_pport"]
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_h"]
+size = Vector2(1560, 32)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_v"]
+size = Vector2(32, 810)
+
+[sub_resource type="RectangleShape2D" id="Rect_house"]
+size = Vector2(96, 128)
+
+[sub_resource type="RectangleShape2D" id="Rect_tram"]
+size = Vector2(172, 56)
+
+[sub_resource type="RectangleShape2D" id="Rect_tree"]
+size = Vector2(30, 16)
+
+[sub_resource type="RectangleShape2D" id="Rect_coop"]
+size = Vector2(32, 14)
+
+[sub_resource type="RectangleShape2D" id="Rect_prop"]
+size = Vector2(32, 14)
+
+[sub_resource type="RectangleShape2D" id="Rect_pen"]
+size = Vector2(16, 10)
+
+[node name="City" type="Node2D"]
+script = ExtResource("53_spawn")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0.97, 0.92, 0.85, 1)
+
+[node name="Background" type="Node2D" parent="."]
+z_index = -10
+
+[node name="SkyDome" type="Polygon2D" parent="Background"]
+color = Color(0.22, 0.2, 0.18, 1)
+polygon = PackedVector2Array(-1200, -800, 1200, -800, 1200, 800, -1200, 800)
+
+[node name="DistantRoof1" type="Polygon2D" parent="Background"]
+color = Color(0.3, 0.25, 0.22, 0.5)
+polygon = PackedVector2Array(-800, -500, -600, -500, -600, -400, -800, -400)
+
+[node name="DistantRoof2" type="Polygon2D" parent="Background"]
+color = Color(0.28, 0.23, 0.2, 0.4)
+polygon = PackedVector2Array(500, -480, 750, -480, 750, -380, 500, -380)
+
+[node name="Ground" type="Node2D" parent="."]
+z_index = -1
+script = ExtResource("25_ground")
+
+[node name="Entities" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Houses" type="Node2D" parent="Entities"]
+
+[node name="House1" type="Sprite2D" parent="Entities/Houses"]
+texture = ExtResource("16_buildings")
+region_enabled = true
+region_rect = Rect2(16, 16, 96, 112)
+position = Vector2(-550, -220)
+
+[node name="House2" type="Sprite2D" parent="Entities/Houses"]
+texture = ExtResource("16_buildings")
+region_enabled = true
+region_rect = Rect2(128, 16, 96, 112)
+position = Vector2(-250, -220)
+
+[node name="House3" type="Sprite2D" parent="Entities/Houses"]
+texture = ExtResource("16_buildings")
+region_enabled = true
+region_rect = Rect2(240, 16, 96, 112)
+position = Vector2(90, -220)
+
+[node name="House4" type="Sprite2D" parent="Entities/Houses"]
+texture = ExtResource("16_buildings")
+region_enabled = true
+region_rect = Rect2(240, 16, 96, 112)
+position = Vector2(350, -220)
+
+[node name="House5" type="Sprite2D" parent="Entities/Houses"]
+texture = ExtResource("16_buildings")
+region_enabled = true
+region_rect = Rect2(20, 158, 84, 114)
+position = Vector2(-430, 230)
+
+[node name="House6" type="Sprite2D" parent="Entities/Houses"]
+texture = ExtResource("16_buildings")
+region_enabled = true
+region_rect = Rect2(20, 158, 84, 114)
+position = Vector2(460, 230)
+
+[node name="Tree1" type="Sprite2D" parent="Entities" groups=["swayable"]]
+position = Vector2(-620, -260)
+texture = ExtResource("20_tree")
+
+[node name="Trunk" type="CollisionShape2D" parent="Entities/Tree1"]
+position = Vector2(0, 32)
+shape = SubResource("Rect_tree")
+
+[node name="Tree2" type="Sprite2D" parent="Entities" groups=["swayable"]]
+position = Vector2(250, -260)
+texture = ExtResource("20_tree")
+
+[node name="Trunk" type="CollisionShape2D" parent="Entities/Tree2"]
+position = Vector2(0, 32)
+shape = SubResource("Rect_tree")
+
+[node name="Tree3" type="Sprite2D" parent="Entities" groups=["swayable"]]
+position = Vector2(-735, -300)
+texture = ExtResource("20_tree")
+
+[node name="Trunk" type="CollisionShape2D" parent="Entities/Tree3"]
+position = Vector2(0, 32)
+shape = SubResource("Rect_tree")
+
+[node name="Tree4" type="Sprite2D" parent="Entities" groups=["swayable"]]
+position = Vector2(620, -280)
+texture = ExtResource("20_tree")
+
+[node name="Trunk" type="CollisionShape2D" parent="Entities/Tree4"]
+position = Vector2(0, 32)
+shape = SubResource("Rect_tree")
+
+[node name="Bush1" type="Sprite2D" parent="Entities"]
+position = Vector2(-600, -160)
+texture = ExtResource("22_bush")
+
+[node name="Bush2" type="Sprite2D" parent="Entities"]
+position = Vector2(300, -150)
+texture = ExtResource("22_bush")
+
+[node name="Bush3" type="Sprite2D" parent="Entities"]
+position = Vector2(-560, 110)
+texture = ExtResource("22_bush")
+
+[node name="Bush4" type="Sprite2D" parent="Entities"]
+position = Vector2(420, 140)
+texture = ExtResource("22_bush")
+
+[node name="Bush6" type="Sprite2D" parent="Entities"]
+position = Vector2(540, 240)
+texture = ExtResource("22_bush")
+
+[node name="Fence1" type="Sprite2D" parent="Entities"]
+texture = ExtResource("24_fences")
+region_enabled = true
+region_rect = Rect2(32, 0, 32, 32)
+position = Vector2(-620, -80)
+scale = Vector2(1.0, 1.0)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/Fence1"]
+position = Vector2(0, 10)
+shape = SubResource("Rect_prop")
+
+[node name="Fence2" type="Sprite2D" parent="Entities"]
+texture = ExtResource("24_fences")
+region_enabled = true
+region_rect = Rect2(32, 0, 32, 32)
+position = Vector2(-588, -80)
+scale = Vector2(1.0, 1.0)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/Fence2"]
+position = Vector2(0, 10)
+shape = SubResource("Rect_prop")
+
+[node name="Fence3" type="Sprite2D" parent="Entities"]
+texture = ExtResource("24_fences")
+region_enabled = true
+region_rect = Rect2(32, 0, 32, 32)
+position = Vector2(-556, -80)
+scale = Vector2(1.0, 1.0)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/Fence3"]
+position = Vector2(0, 10)
+shape = SubResource("Rect_prop")
+
+[node name="Barrel1" type="Sprite2D" parent="Entities"]
+texture = ExtResource("23_barrels")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 32)
+position = Vector2(-180, -150)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/Barrel1"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="Barrel2" type="Sprite2D" parent="Entities"]
+texture = ExtResource("23_barrels")
+region_enabled = true
+region_rect = Rect2(40, 0, 40, 32)
+position = Vector2(-145, -150)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/Barrel2"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="Barrel3" type="Sprite2D" parent="Entities"]
+texture = ExtResource("23_barrels")
+region_enabled = true
+region_rect = Rect2(0, 32, 40, 32)
+position = Vector2(160, -150)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/Barrel3"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="SignCross" type="Sprite2D" parent="Entities" groups=["swayable"]]
+position = Vector2(48, 48)
+texture = ExtResource("26_sign")
+
+[node name="SignEast" type="Sprite2D" parent="Entities" groups=["swayable"]]
+position = Vector2(480, 40)
+texture = ExtResource("26_sign")
+
+[node name="CrateBeacon1" type="Sprite2D" parent="Entities"]
+position = Vector2(-290, 104)
+texture = ExtResource("28_crates")
+region_enabled = true
+region_rect = Rect2(96, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/CrateBeacon1"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="CrateBeacon2" type="Sprite2D" parent="Entities"]
+position = Vector2(-258, 104)
+texture = ExtResource("28_crates")
+region_enabled = true
+region_rect = Rect2(0, 36, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/CrateBeacon2"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="Bush5" type="Sprite2D" parent="Entities"]
+position = Vector2(-300, 150)
+texture = ExtResource("22_bush")
+
+[node name="Bush7" type="Sprite2D" parent="Entities"]
+position = Vector2(-100, -120)
+texture = ExtResource("22_bush")
+
+[node name="Bush8" type="Sprite2D" parent="Entities"]
+position = Vector2(100, 120)
+texture = ExtResource("22_bush")
+
+[node name="Coop1" type="Sprite2D" parent="Entities"]
+position = Vector2(-350, 275)
+texture = ExtResource("32_coop")
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/Coop1"]
+position = Vector2(0, 20)
+shape = SubResource("Rect_coop")
+
+[node name="Chicken1" type="Sprite2D" parent="Entities"]
+position = Vector2(-322, 296)
+texture = ExtResource("33_chicken")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="Chicken2" type="Sprite2D" parent="Entities"]
+position = Vector2(-306, 308)
+texture = ExtResource("33_chicken")
+region_enabled = true
+region_rect = Rect2(16, 0, 16, 16)
+
+[node name="ChestShop" type="Sprite2D" parent="Entities"]
+position = Vector2(-110, -140)
+texture = ExtResource("30_chest")
+region_enabled = true
+region_rect = Rect2(8, 8, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/ChestShop"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="ChestPond" type="Sprite2D" parent="Entities"]
+position = Vector2(620, 140)
+texture = ExtResource("30_chest")
+region_enabled = true
+region_rect = Rect2(8, 8, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/ChestPond"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="RockPond1" type="Sprite2D" parent="Entities"]
+position = Vector2(560, 180)
+texture = ExtResource("35_rocks")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/RockPond1"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="RockPond2" type="Sprite2D" parent="Entities"]
+position = Vector2(600, 220)
+texture = ExtResource("35_rocks")
+region_enabled = true
+region_rect = Rect2(32, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/RockPond2"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="FencePen1" type="Sprite2D" parent="Entities"]
+position = Vector2(-400, 245)
+texture = ExtResource("29_fences")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/FencePen1"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_pen")
+
+[node name="FencePen2" type="Sprite2D" parent="Entities"]
+position = Vector2(-384, 245)
+texture = ExtResource("29_fences")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/FencePen2"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_pen")
+
+[node name="FencePen3" type="Sprite2D" parent="Entities"]
+position = Vector2(-368, 245)
+texture = ExtResource("29_fences")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/FencePen3"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_pen")
+
+[node name="FencePen4" type="Sprite2D" parent="Entities"]
+position = Vector2(-352, 245)
+texture = ExtResource("29_fences")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/FencePen4"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_pen")
+
+[node name="FencePen5" type="Sprite2D" parent="Entities"]
+position = Vector2(-336, 245)
+texture = ExtResource("29_fences")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/FencePen5"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_pen")
+
+[node name="FencePen6" type="Sprite2D" parent="Entities"]
+position = Vector2(-320, 245)
+texture = ExtResource("29_fences")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/FencePen6"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_pen")
+
+[node name="FencePen7" type="Sprite2D" parent="Entities"]
+position = Vector2(-304, 245)
+texture = ExtResource("29_fences")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/FencePen7"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_pen")
+
+[node name="Player" parent="Entities" instance=ExtResource("2_player")]
+position = Vector2(-500, 0)
+
+[node name="Camera2D" type="Camera2D" parent="Entities/Player"]
+enabled = true
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+limit_smoothing_enabled = true
+limit_left = -780
+limit_top = -405
+limit_right = 780
+limit_bottom = 405
+script = ExtResource("3_shake")
+
+[node name="Pip" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(-80, 120)
+tint = Color(1.0, 0.9, 0.8, 1)
+npc_texture = ExtResource("39_orange")
+portrait = ExtResource("47_pf1")
+breath_rate = 1.3
+breath_depth = 0.025
+wander_radius = 60.0
+speaker_name = "Pip"
+lines = ["Have you seen the foundry floor? It is all clanking east of here!", "Mira says the old tram still runs on Aether. Whatever that means."]
+
+[node name="NameLabel" type="Label" parent="Entities/Pip"]
+text = "Pip"
+
+[node name="OldTam" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(120, -120)
+tint = Color(0.85, 0.85, 0.95, 1)
+npc_texture = ExtResource("42_purple")
+portrait = ExtResource("46_pf0")
+breath_rate = 2.1
+breath_depth = 0.045
+speaker_name = "Old Tam"
+lines = ["Rest at the beacon before the road, dearie. The foundry eats the tired.", "Brass sells good steel. Pippa sells everything else."]
+
+[node name="NameLabel" type="Label" parent="Entities/OldTam"]
+text = "Old Tam"
+
+[node name="Joren" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(560, 60)
+npc_texture = ExtResource("41_green")
+portrait = ExtResource("49_pm0")
+breath_rate = 1.5
+breath_depth = 0.03
+wander_radius = 56.0
+wander_speed = 36.0
+wander_wait = 2.2
+speaker_name = "Joren"
+lines = ["East road leads to the foundry floor. Stay on the path.", "Something big moved into the old crucible. We call it the Warden."]
+
+[node name="NameLabel" type="Label" parent="Entities/Joren"]
+text = "Joren"
+
+[node name="Sella" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(-260, -140)
+tint = Color(0.9, 1.0, 0.9, 1)
+npc_texture = ExtResource("40_pink")
+portrait = ExtResource("48_ppink")
+breath_rate = 1.1
+breath_depth = 0.02
+speaker_name = "Sella"
+lines = ["Pippa's Goods has potions. Ironmonger has the sharp things.", "They say Aether falls like rain in the deep foundry. Pretty and deadly."]
+
+[node name="NameLabel" type="Label" parent="Entities/Sella"]
+text = "Sella"
+
+[node name="ElderMaren" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(-430, 322)
+npc_texture = ExtResource("43_bald")
+breath_rate = 2.3
+breath_depth = 0.05
+speaker_name = "Elder Maren"
+lines = ["Our town runs on steam. The old world ran on Aether.", "If your travels take you far, the beacon will remember you. Rest often."]
+
+[node name="NameLabel" type="Label" parent="Entities/ElderMaren"]
+text = "Elder Maren"
+
+[node name="Barman" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(-40, -140)
+frame_mode = "rtp48"
+npc_texture = ExtResource("53_barman")
+visual_scale = 1.5
+breath_rate = 1.8
+breath_depth = 0.04
+speaker_name = "Barman"
+lines = ["Welcome to the taproom! Nothing but steam and stories here.", "Wisp usually circles the beacon. Kitty owns the coop."]
+
+[node name="NameLabel" type="Label" parent="Entities/Barman"]
+text = "Barman"
+
+[node name="Kitty" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(-300, 330)
+frame_mode = "sheet40"
+npc_texture = ExtResource("50_kitty")
+visual_scale = 2.0
+breath_rate = 0.9
+breath_depth = 0.05
+wander_radius = 70.0
+wander_speed = 44.0
+wander_wait = 1.6
+speaker_name = "Kitty"
+lines = ["Meow.", "Purr..."]
+
+[node name="NameLabel" type="Label" parent="Entities/Kitty"]
+text = "Kitty"
+
+[node name="Bracken" parent="Entities" instance=ExtResource("4_npc")]
+position = Vector2(-440, -140)
+frame_mode = "sheet40"
+npc_texture = ExtResource("54_dog")
+visual_scale = 2.0
+breath_rate = 1.0
+breath_depth = 0.06
+wander_radius = 50.0
+wander_speed = 50.0
+wander_wait = 3.0
+speaker_name = "Bracken"
+lines = ["Woof!", "*pant pant*"]
+
+[node name="NameLabel" type="Label" parent="Entities/Bracken"]
+text = "Bracken"
+
+[node name="Wisp" parent="Entities" instance=ExtResource("51_comp")]
+position = Vector2(-460, 30)
+character_data = ExtResource("52_wisp")
+
+[node name="PippaGoods" parent="Entities" instance=ExtResource("5_merch")]
+position = Vector2(-150, -180)
+merchant_texture = ExtResource("44_blonde")
+sells_potion = true
+sells_sword = false
+sells_claws = false
+
+[node name="NameLabel" type="Label" parent="Entities/PippaGoods"]
+text = "Pippa's Goods"
+
+[node name="IronmongerShop" parent="Entities" instance=ExtResource("5_merch")]
+position = Vector2(150, -180)
+merchant_texture = ExtResource("45_knight")
+sells_potion = false
+sells_sword = true
+sells_claws = true
+
+[node name="NameLabel" type="Label" parent="Entities/IronmongerShop"]
+text = "Ironmonger"
+
+[node name="Beacon" parent="Entities" instance=ExtResource("6_safe")]
+position = Vector2(-330, 60)
+
+[node name="DoorEast" parent="Entities" instance=ExtResource("7_door")]
+position = Vector2(620, 0)
+target_scene = "res://scenes/world/world.tscn"
+target_spawn = "WestEntry"
+door_name = "East Road"
+
+[node name="Label" type="Label" parent="Entities/DoorEast"]
+offset_left = -40.0
+offset_top = -42.0
+offset_right = 60.0
+offset_bottom = -22.0
+text = "East Road >"
+
+[node name="LampWest" parent="Entities" type="Node2D"]
+position = Vector2(-300, -60)
+script = ExtResource("32_lamp")
+
+[node name="LampNorth" parent="Entities" type="Node2D"]
+position = Vector2(0, -220)
+script = ExtResource("32_lamp")
+
+[node name="LampEast" parent="Entities" type="Node2D"]
+position = Vector2(300, -60)
+script = ExtResource("32_lamp")
+
+[node name="LampSpawn" parent="Entities" type="Node2D"]
+position = Vector2(-540, -34)
+script = ExtResource("32_lamp")
+
+[node name="ModelGallery" type="Node2D" parent="Entities"]
+visible = false
+script = ExtResource("34_gallery")
+
+[node name="Tram" type="Sprite2D" parent="Entities"]
+position = Vector2(-80, -330)
+texture = ExtResource("52_loco")
+centered = false
+
+[node name="Spawn_TramStation" type="Node2D" parent="Entities"]
+position = Vector2(-70, -246)
+
+[node name="TramStationDoor" parent="Entities" instance=ExtResource("7_door")]
+position = Vector2(70, -246)
+target_scene = "res://scenes/world/brasswater_city.tscn"
+target_spawn = ""
+door_name = "Brasswater Steam Line"
+
+[node name="Label" type="Label" parent="Entities/TramStationDoor"]
+offset_left = -50.0
+offset_top = -48.0
+offset_right = 90.0
+offset_bottom = -28.0
+text = "Train to Brasswater >"
+
+[node name="CratePippa1" type="Sprite2D" parent="Entities"]
+position = Vector2(-195, -195)
+texture = ExtResource("28_crates")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/CratePippa1"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="CratePippa2" type="Sprite2D" parent="Entities"]
+position = Vector2(-105, -155)
+texture = ExtResource("28_crates")
+region_enabled = true
+region_rect = Rect2(64, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/CratePippa2"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="CrateIron1" type="Sprite2D" parent="Entities"]
+position = Vector2(105, -195)
+texture = ExtResource("28_crates")
+region_enabled = true
+region_rect = Rect2(32, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/CrateIron1"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="CrateIron2" type="Sprite2D" parent="Entities"]
+position = Vector2(195, -195)
+texture = ExtResource("28_crates")
+region_enabled = true
+region_rect = Rect2(64, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/CrateIron2"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="CrateIron3" type="Sprite2D" parent="Entities"]
+position = Vector2(195, -150)
+texture = ExtResource("28_crates")
+region_enabled = true
+region_rect = Rect2(96, 0, 32, 32)
+
+[node name="Solid" type="CollisionShape2D" parent="Entities/CrateIron3"]
+position = Vector2(0, 8)
+shape = SubResource("Rect_prop")
+
+[node name="Dialogue" parent="Entities" instance=ExtResource("8_dlg")]
+
+[node name="QuestLog" parent="Entities" instance=ExtResource("9_qp")]
+
+[node name="PauseMenu" parent="Entities" instance=ExtResource("10_pause")]
+
+[node name="Spawn_City" type="Marker2D" parent="Entities"]
+position = Vector2(-500, 0)
+
+[node name="Spawn_CityEast" type="Marker2D" parent="Entities"]
+position = Vector2(560, 0)
+
+[node name="Spawn_ShaftReturn" type="Marker2D" parent="Entities"]
+position = Vector2(490, 0)
+
+[node name="TramBody" type="StaticBody2D" parent="."]
+position = Vector2(12, -318)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TramBody"]
+shape = SubResource("Rect_tram")
+
+[node name="HouseCol1" type="StaticBody2D" parent="."]
+position = Vector2(-550, -220)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseCol1"]
+shape = SubResource("Rect_house")
+
+[node name="HouseCol2" type="StaticBody2D" parent="."]
+position = Vector2(-250, -220)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseCol2"]
+shape = SubResource("Rect_house")
+
+[node name="HouseCol3" type="StaticBody2D" parent="."]
+position = Vector2(90, -220)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseCol3"]
+shape = SubResource("Rect_house")
+
+[node name="HouseCol4" type="StaticBody2D" parent="."]
+position = Vector2(350, -220)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseCol4"]
+shape = SubResource("Rect_house")
+
+[node name="HouseCol5" type="StaticBody2D" parent="."]
+position = Vector2(-430, 230)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseCol5"]
+shape = SubResource("Rect_house")
+
+[node name="HouseCol6" type="StaticBody2D" parent="."]
+position = Vector2(460, 230)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseCol6"]
+shape = SubResource("Rect_house")
+
+[node name="WallTop" type="StaticBody2D" parent="."]
+position = Vector2(0, -391)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallTop"]
+shape = SubResource("Rect_wall_h")
+
+[node name="WallBottom" type="StaticBody2D" parent="."]
+position = Vector2(0, 391)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallBottom"]
+shape = SubResource("Rect_wall_h")
+
+[node name="WallLeft" type="StaticBody2D" parent="."]
+position = Vector2(-766, 0)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallLeft"]
+shape = SubResource("Rect_wall_v")
+
+[node name="WallRight" type="StaticBody2D" parent="."]
+position = Vector2(766, 0)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallRight"]
+shape = SubResource("Rect_wall_v")
+
+[node name="Above" type="Node2D" parent="."]
+z_index = 10
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TestUI" type="Control" parent="UI"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1_ui")
+
+[node name="SaveButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 150.0
+offset_bottom = 45.0
+text = "Save Position"
+
+[node name="LoadButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 160.0
+offset_top = 10.0
+offset_right = 300.0
+offset_bottom = 45.0
+text = "Load Position"
+
+[node name="SavePositionButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 310.0
+offset_top = 10.0
+offset_right = 500.0
+offset_bottom = 45.0
+text = "Save (dict)"
+
+[node name="SceneButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 510.0
+offset_top = 10.0
+offset_right = 680.0
+offset_bottom = 45.0
+text = "To Foundry"
+
+[node name="Hint" type="Label" parent="UI/TestUI"]
+offset_left = 10.0
+offset_top = 55.0
+offset_right = 1000.0
+offset_bottom = 90.0
+text = "F3=Toggle UI | F5=Run | F6=Reload | WASD=Move | Space=Dash | J=Light | K=Heavy | I=Interact"

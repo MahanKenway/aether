@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local engine binary used for headless probe runs (do not commit); only the TileSet builder is tracked
+/tools/*
+!/tools/make_dungeon_tileset.gd
+
+# Local radio state (contains a token)
+.radio_state/
+

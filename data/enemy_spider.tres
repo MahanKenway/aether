@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/enemy_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/game/enemies/skel_red.png" id="2_red"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Red-Eyes Skeleton"
+max_hp = 130
+max_mp = 0
+strength = 11
+defense = 6
+speed = 5
+experience_reward = 38
+gold_reward = 16
+attack_power = 11
+resonance_contribution = 10
+crit_chance = 0.05
+crit_multiplier = 1.5
+move_speed = 70.0
+detect_range = 240.0
+attack_range = 44.0
+attack_cooldown_sec = 1.5
+heart_drop_chance = 0.4
+pressure_drop_chance = 0.4
+attack_trauma = 0.3
+attack_hitstop = 0.04
+anim_set = "rtp"
+sprite_sheet = ExtResource("2_red")
+anim_cell = Vector2(24, 32)
+sprite_rect = Rect2(0, 0, 0, 0)
+visual_scale = 2.0

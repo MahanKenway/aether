@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ResonanceLinkData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/resonance_link_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+link_name = "Twin Strike"
+description = "Combined Leader and ally attack, dealing area damage."
+power = 40
+required_resonance = 50
+resonance_cost = 80
+max_resonance = 100
+effect_radius = 130.0

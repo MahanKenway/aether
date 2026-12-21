@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ghost_step"
+display_name = "Ghost Step"
+description = "Dash with longer invulnerability."
+slot = 2
+unlock_level = 2
+power_mult = 1.0
+extra_iframes = 0.15

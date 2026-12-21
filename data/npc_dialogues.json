@@ -1,0 +1,238 @@
+{
+  "_meta": {
+    "comment": "دیالوگ‌های داستانی NPCها — ۴ ایستگاه داستانی منطبق بر GameManager.quest_stage (0/1/2/3+) + barks موقعیتی. خواننده: npc_dialogues.gd / مغز IAUS.",
+    "stage_map": {
+      "0": "شروع ماجرا — قدم روی جاده شرقی",
+      "1": "براس‌واتر رسیده/قطار باز شده (quest_stage>=1)",
+      "2": "Warden شکست خورده (quest_stage>=2)",
+      "3": "پس از پایان زنجیره — بازتاب‌ها"
+    }
+  },
+  "Elder Maren": {
+    "npc_id": "elder_maren",
+    "stages": {
+      "0": [
+        "So you're the one the Aether whispers about. Good. The rails still run east — Brasswater is where your road starts, child.",
+        "Listen well: the dead below Ironreach are not resting. The Rot seeps upward, and it wears at the living like rust wears iron.",
+        "Take this road, and when the steam thins, look for the crypt mouth. Prove yourself, then come back to me."
+      ],
+      "1": [
+        "Brasswater accepted you, then. The pipes sing differently when a Warden stirs — the whole city hears it in its teeth.",
+        "The Sunken Crypt is the wound. Clean it, and the Rot slows. Fail, and Autumn City learns what rust tastes like.",
+        "Old Tam marched on the foundry once. Talk to him before you go — he remembers what I have only read."
+      ],
+      "2": [
+        "The Warden is down. I felt the Aether exhale — the Rot's grip loosens even now.",
+        "You've given this city a season of breath. Use it. Strength fades, memory doesn't.",
+        "Rest. Eat. The road will still be there tomorrow, and so will I."
+      ],
+      "3": [
+        "It's strange, isn't it? The quiet. I had almost forgotten what an unhaunted night sounds like.",
+        "Whatever stirs next will find this city awake — because you woke it.",
+        "Go on. Heroes make poor porch-sitters."
+      ]
+    },
+    "barks": {
+      "near": [
+        "The Aether hums louder when you're near.",
+        "Stay sharp out there, child."
+      ],
+      "night": ["The dark hours belong to the careful."],
+      "fear": ["Get behind me— no. Get to the safehouse, child!"]
+    }
+  },
+  "Joren": {
+    "npc_id": "joren",
+    "stages": {
+      "0": [
+        "Gate duty again. You're the sword-slinger everyone's muttering about? Hmph. The east road leads to the foundry floor — that's Warden country.",
+        "Rules of the road: dash THROUGH danger, don't dance with it. And if you see something kneel — it's surrendering or it's lying. Either way, finish it.",
+        "The Warden guards the furnaces. Steam pressure beats armor; your parry beats pressure. Figure the rest out."
+      ],
+      "1": [
+        "You've been to Brasswater? The whole city smells of oil and ambition. Careful — the pipes talk to each other down there.",
+        "Foundry security thickens as the Warden weakens. It knows it's dying. Cornered boilers bite hardest."
+      ],
+      "2": [
+        "The Warden's furnaces are cold. Cold! I've waited twelve years to write that in the gate log.",
+        "Door's open, hero. East road, no toll. First round's on the Barman — tell him Joren sent you, he'll charge you anyway."
+      ],
+      "3": [
+        "Gate's quiet. Too quiet for my taste — quiet is just the sound before something.",
+        "Whatever comes next comes through MY gate. And it'll regret the paperwork."
+      ]
+    },
+    "barks": {
+      "near": [
+        "East road's open. Watch the boiler vents.",
+        "Keep your blade up and your blood in."
+      ],
+      "night": ["Night shift. Nothing personal, hero — just procedure."],
+      "fear": ["Civilians to the safehouse! You — hold the line with me!"]
+    }
+  },
+  "Pip": {
+    "npc_id": "pip",
+    "stages": {
+      "0": [
+        "Are you REALLY going to the foundry? Wow. Wow! I saw a snake the size of a TRAIN down the well once. Honest!",
+        "Old Tam says the dead in the crypt click their teeth when the Rot's hungry. I heard it. From my window. Probably.",
+        "If you beat the Warden can I hold your sword? Just for a second. Just the handle."
+      ],
+      "1": [
+        "Mira says the wisp glows brighter when it's happy. Does it like me? It blinked at me. That's a wisp thing, probably.",
+        "The train went WHOOSH and everyone complained and I thought it was the best day ever."
+      ],
+      "2": [
+        "YOU BEAT THE WARDEN! Everybody's talking about it! Barman made a toast and Old Tam almost smiled!",
+        "Did it have eyes? Bracken says it didn't. I think it had TOO many. That's my official report."
+      ],
+      "3": [
+        "Nothing exploded for THREE WHOLE DAYS. New record.",
+        "When I grow up I'm going to be exactly like you, except with a bigger sword. And a hat."
+      ]
+    },
+    "barks": {
+      "near": [
+        "Bet you can't dash across the whole square!",
+        "I'm not supposed to talk to strangers. But you're FAMOUS, so that's fine."
+      ],
+      "night": ["I'm not sleepy. You can't prove anything."],
+      "fear": ["MOM! The clicking! The teeth-clicking is BACK!"]
+    }
+  },
+  "Sella": {
+    "npc_id": "sella",
+    "stages": {
+      "0": [
+        "Mind the racks, fresh sap bleeds everywhere. You'll want potions — pressure is a currency out there, and the crypt charges interest.",
+        "The Rot isn't poison, it's APPETITE. It eats pressure, courage, memory. My antitoxin buys you time, nothing more.",
+        "Sunken Crypt, under Ironreach. The bones there rearrange. Don't ask how I know."
+      ],
+      "1": [
+        "Brasswater's alchemists water down their tonics. Mine you can strip-paint a boiler with. You're welcome.",
+        "The deeper you go, the more your parry will matter. Deflected blows feed pressure back — the Rot HATES that."
+      ],
+      "2": [
+        "With the Warden cold, the Rot's fever breaks. My antidotes will finally outpace the blight — the city owes you more than it knows.",
+        "Bring me something from the crypt someday. A clean bone. For science, not sentiment."
+      ],
+      "3": [
+        "Peace is chemically interesting too, I suppose. Slower.",
+        "Next season I'm cultivating glowcaps by the pond. Even apocalypses deserve a garden."
+      ]
+    },
+    "barks": {
+      "near": [
+        "Potions restocked. Try not to test them all at once.",
+        "Pressure high? Sip, don't gulp."
+      ],
+      "night": ["Night-blooming herbs only. And me, apparently."],
+      "fear": ["Inside! Now! The last batch bites anything with teeth!"]
+    }
+  },
+  "Old Tam": {
+    "npc_id": "old_tam",
+    "stages": {
+      "0": [
+        "Sit, if your legs allow it. I marched on the foundry thirty years back. Twelve of us went in. The Warden sent one home.",
+        "It isn't clever, the Warden. It's PATIENT. It learns your rhythm, then breaks it — so break your own rhythm first.",
+        "Courage fails every soldier in that dark. The trick isn't holding it. It's fighting one swing longer than the failing."
+      ],
+      "1": [
+        "So you've seen the steam city. Then you've seen what industry builds when nobody's watching the watchmen.",
+        "The Warden has phases. It gets faster as it dies. Everyone learns that lesson once."
+      ],
+      "2": [
+        "You killed it. Twelve went in, thirty years ago — and you went in alone, and you walked out.",
+        "I'd stand and salute, but my knees left the service before I did. Take the respect anyway. All of it."
+      ],
+      "3": [
+        "The young ones ask me about the war again. I tell them about you instead. Shorter story. Better ending.",
+        "When my time comes, prop my bench facing the east road. I want to watch it stay quiet."
+      ]
+    },
+    "barks": {
+      "near": [
+        "Shoulders loose. Jaw tight. That's the whole doctrine.",
+        "One swing longer. Remember it."
+      ],
+      "night": ["Old men sleep light. Enemies sleep last."],
+      "fear": ["Behind the bench, whelp. This bench has survived worse."]
+    }
+  },
+  "Barman": {
+    "npc_id": "barman",
+    "stages": {
+      "0": [
+        "One chair, one cloth, one city full of rumors — that's the whole business. Word is YOU'VE been giving the rumors material.",
+        "Brasswater runs on steam and secrets. The train's the artery; the Warden's the ulcer. Everybody toasts to whoever fixes the second one.",
+        "First rumor's free: the crypt dead don't scatter when beaten. They RECRUIT. Watch your flanks down there."
+      ],
+      "1": [
+        "Brasswater correspondent writes: the pipes sing at night and the foremen pretend not to hear. You're heading INTO that? Another pour, on the house.",
+        "Word from the deep: the Warden's been repairing itself. Slowly. Like a grudge."
+      ],
+      "2": [
+        "THE WARDEN IS DOWN! Drinks all — wait, no, drinks HALF-PRICE, I'm a businessman first!",
+        "The toast was 'to the one who out-sat the patient thing.' Old Tam wrote it. It stuck."
+      ],
+      "3": [
+        "Quiet nights are bad for rumor traffic but I'll allow it. Just this once.",
+        "Whatever you do next, do it loudly. Silence is terrible for the bar business."
+      ]
+    },
+    "barks": {
+      "near": [
+        "Rumors are free, refills aren't.",
+        "You look like a man who needs tomorrow's news tonight."
+      ],
+      "night": ["Last call's when the dead go to bed. So: no last call."],
+      "fear": ["Everybody DOWN — and nobody touches my bottles!"]
+    }
+  },
+  "Bracken": {
+    "npc_id": "bracken",
+    "stages": {
+      "0": [
+        "Watch schedule's posted and the gate counts are clean. Doesn't stop the walls from humming at night, but the COUNTS are clean.",
+        "You want the honest read? The crypt's a lung, and something below breathes OUT every few weeks. The Rot rides the exhale.",
+        "Walls hold as long as someone stands on them. Right now that someone's me. Soon it might need to be you."
+      ],
+      "1": [
+        "Brasswater's wall-guard traded letters with us. Their advice: 'count the pipes, not the men.' Grim arithmetic.",
+        "Night patrols doubled since the crypt stirred. The rats left first. Rats always leave first."
+      ],
+      "2": [
+        "With the Warden cold, the wall hum stopped. First silent night in months — the guards don't know whether to celebrate or sleep.",
+        "I'm reassigning half the night watch to days. Whatever comes next won't come through walls. It'll come through people."
+      ],
+      "3": [
+        "Clean counts, quiet walls, full roster. I keep waiting for the catch.",
+        "If you ever need a garrison, hero, mine signs up twice."
+      ]
+    },
+    "barks": {
+      "near": [
+        "Walls hold. Counts clean. Move along, hero.",
+        "Eyes up — the roofs see more than gates do."
+      ],
+      "night": ["Night watch, night thoughts. Walk loud so I know it's you."],
+      "fear": ["To the safehouse, all of you! Walls are MY job!"]
+    }
+  },
+  "Kitty": {
+    "npc_id": "kitty",
+    "stages": {
+      "0": ["Mrrp."],
+      "1": ["Prrrb?"],
+      "2": ["Purrrrrrrrr."],
+      "3": ["Mrow. (Affectionate, allegedly.)"]
+    },
+    "barks": {
+      "near": ["...?", "Mrow."],
+      "night": ["(eyes gleam in the dark)"],
+      "fear": ["Hisssss!"]
+    }
+  }
+}

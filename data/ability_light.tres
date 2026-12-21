@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ability_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Quick Slash"
+description = "Fast light attack that builds Steam Pressure on hit."
+power = 12
+target_type = 2
+ability_type = 2
+pressure_gain = 12
+hitstop_sec = 0.03
+duration_sec = 0.32
+strike_at_sec = 0.14
+chain_finisher_mult = 1.6
+chain_window_sec = 0.7
+knockback_power = 160.0

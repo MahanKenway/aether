@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/equipment_data.gd" id="1"]
+[ext_resource type="Resource" path="res://data/ability_claws_light.tres" id="2_light"]
+[ext_resource type="Resource" path="res://data/ability_claws_heavy.tres" id="3_heavy"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Raptor Claws"
+slot = 0
+attack_bonus = 3
+defense_bonus = 0
+magic_bonus = 0
+light_ability = ExtResource("2_light")
+heavy_ability = ExtResource("3_heavy")

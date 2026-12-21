@@ -1,0 +1,76 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/safe_point.gd" id="1_safe"]
+[ext_resource type="Font" path="res://assets/game/fonts/Rye-Regular.ttf" id="2_rye"]
+
+[sub_resource type="CircleShape2D" id="Circle_safe"]
+radius = 30.0
+
+[node name="SafePoint" type="Area2D"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_safe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Circle_safe")
+
+[node name="Visual" type="Polygon2D" parent="."]
+color = Color(0.3, 0.95, 1, 1)
+polygon = PackedVector2Array(0, -14, 10, 0, 0, 14, -10, 0)
+
+[node name="Label" type="Label" parent="."]
+offset_left = -50.0
+offset_top = 18.0
+offset_right = 60.0
+offset_bottom = 38.0
+text = "Aether Beacon"
+
+[node name="SafePanel" type="CanvasLayer" parent="."]
+unique_name_in_owner = true
+
+[node name="Panel" type="Panel" parent="SafePanel"]
+offset_left = 376.0
+offset_top = 180.0
+offset_right = 776.0
+offset_bottom = 470.0
+
+[node name="Title" type="Label" parent="SafePanel/Panel"]
+theme_override_font_sizes/font_size = 24
+theme_override_fonts/font = ExtResource("2_rye")
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 380.0
+offset_bottom = 40.0
+text = "Aether Beacon"
+
+[node name="LeadHeroButton" type="Button" parent="SafePanel/Panel"]
+unique_name_in_owner = true
+offset_left = 16.0
+offset_top = 48.0
+offset_right = 368.0
+offset_bottom = 88.0
+text = "Lead: Hero"
+
+[node name="LeadMiraButton" type="Button" parent="SafePanel/Panel"]
+unique_name_in_owner = true
+offset_left = 16.0
+offset_top = 100.0
+offset_right = 368.0
+offset_bottom = 140.0
+text = "Lead: Companion"
+
+[node name="SaveButton2" type="Button" parent="SafePanel/Panel"]
+unique_name_in_owner = true
+offset_left = 16.0
+offset_top = 152.0
+offset_right = 368.0
+offset_bottom = 192.0
+text = "Save Game"
+
+[node name="LeaveButton" type="Button" parent="SafePanel/Panel"]
+unique_name_in_owner = true
+offset_left = 16.0
+offset_top = 204.0
+offset_right = 368.0
+offset_bottom = 244.0
+text = "Leave"

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/character_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/mira.png" id="2_mira_tex"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Mira"
+max_hp = 90
+max_mp = 50
+level = 1
+strength = 8
+defense = 6
+magic = 14
+speed = 10
+luck = 7
+max_pressure = 100
+max_resonance_contribution = 20
+crit_chance = 0.1
+crit_multiplier = 2.0
+overheat_self_damage = 10
+overheat_boost_mult = 1.5
+move_speed = 190.0
+dash_pressure_cost = 20
+dash_distance = 120.0
+dash_cooldown_sec = 0.6
+dash_iframe_sec = 0.3
+overheat_window_sec = 3.0
+light_attack_range = 55.0
+heavy_attack_range = 70.0
+sprite_sheet = ExtResource("2_mira_tex")

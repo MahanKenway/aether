@@ -1,0 +1,361 @@
+[gd_scene load_steps=24 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/interactable.gd" id="1_int"]
+[ext_resource type="PackedScene" path="res://scenes/characters/player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/test_ui.gd" id="3_ui"]
+[ext_resource type="Script" path="res://scripts/combat/combat_area.gd" id="4_area"]
+[ext_resource type="PackedScene" path="res://scenes/characters/companion.tscn" id="5_comp"]
+[ext_resource type="PackedScene" path="res://scenes/characters/enemy.tscn" id="6_foe"]
+[ext_resource type="Resource" path="res://data/enemy_slime.tres" id="7_slime"]
+[ext_resource type="Resource" path="res://data/enemy_bat.tres" id="8_bat"]
+[ext_resource type="Resource" path="res://data/link_twin_strike.tres" id="9_link"]
+[ext_resource type="Script" path="res://scripts/combat/shake_camera.gd" id="10_shake"]
+[ext_resource type="PackedScene" path="res://scenes/world/exit_door.tscn" id="11_door"]
+[ext_resource type="PackedScene" path="res://scenes/world/npc.tscn" id="12_npc"]
+[ext_resource type="PackedScene" path="res://scenes/world/dialogue_panel.tscn" id="13_dlg"]
+[ext_resource type="PackedScene" path="res://scenes/world/safe_point.tscn" id="14_safe"]
+[ext_resource type="Script" path="res://scripts/world/enemy_spawner.gd" id="15_spawner"]
+[ext_resource type="Resource" path="res://data/item_heart.tres" id="16_heart"]
+[ext_resource type="Resource" path="res://data/enemy_spitter.tres" id="17_spitter"]
+[ext_resource type="PackedScene" path="res://scenes/world/quest_panel.tscn" id="18_qp"]
+[ext_resource type="PackedScene" path="res://scenes/world/merchant.tscn" id="19_merch"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_panel.tscn" id="20_pause"]
+
+[sub_resource type="RectangleShape2D" id="Rect_marker"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_h"]
+size = Vector2(1000, 32)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_v"]
+size = Vector2(32, 600)
+
+[node name="TestRoom2" type="Node2D"]
+
+[node name="Ground" type="Node2D" parent="."]
+
+[node name="Visual" type="Polygon2D" parent="Ground"]
+color = Color(0.5, 0.35, 0.55, 1)
+polygon = PackedVector2Array(-480, -270, 480, -270, 480, 270, -480, 270)
+
+[node name="WallTop" type="StaticBody2D" parent="."]
+position = Vector2(0, -286)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallTop"]
+shape = SubResource("Rect_wall_h")
+
+[node name="WallBottom" type="StaticBody2D" parent="."]
+position = Vector2(0, 286)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallBottom"]
+shape = SubResource("Rect_wall_h")
+
+[node name="WallLeft" type="StaticBody2D" parent="."]
+position = Vector2(-496, 0)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallLeft"]
+shape = SubResource("Rect_wall_v")
+
+[node name="WallRight" type="StaticBody2D" parent="."]
+position = Vector2(496, 0)
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallRight"]
+shape = SubResource("Rect_wall_v")
+
+[node name="CombatArea" type="Node2D" parent="."]
+script = ExtResource("4_area")
+burst_link = ExtResource("9_link")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(0, 0)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+enabled = true
+script = ExtResource("10_shake")
+
+[node name="Companion" parent="." instance=ExtResource("5_comp")]
+position = Vector2(-80, 80)
+
+[node name="Spawn_R2Entry" type="Marker2D" parent="."]
+position = Vector2(-380, 0)
+
+[node name="DoorWest" parent="." instance=ExtResource("11_door")]
+position = Vector2(-440, 0)
+target_scene = "res://scenes/world/test_room.tscn"
+target_spawn = "R1Entry"
+door_name = "West Gate"
+
+[node name="Label" type="Label" parent="DoorWest"]
+text = "< West Gate"
+
+[node name="BatScout" parent="." instance=ExtResource("6_foe")]
+position = Vector2(200, -120)
+enemy_data = ExtResource("8_bat")
+
+[node name="Ambush" type="Node2D" parent="."]
+position = Vector2(150, 120)
+script = ExtResource("15_spawner")
+enemies = Array[Resource("res://resources/enemy_data.gd")]([ExtResource("7_slime"), ExtResource("17_spitter")])
+
+[node name="Spawn_R2East" type="Marker2D" parent="."]
+position = Vector2(380, 0)
+
+[node name="DoorEast" parent="." instance=ExtResource("11_door")]
+position = Vector2(440, 0)
+target_scene = "res://scenes/world/test_room_3.tscn"
+target_spawn = "R3Entry"
+door_name = "Foundry Gate"
+
+[node name="Label" type="Label" parent="DoorEast"]
+text = "Foundry Gate >"
+
+[node name="Vesper" parent="." instance=ExtResource("12_npc")]
+position = Vector2(-200, 140)
+speaker_name = "Vesper"
+lines = ["This ruin predates the Steam Guilds.", "Resonance links two souls. Spend it well, or it will rot you.", "Rest at the beacon. Choose who leads."]
+
+[node name="NameLabel" type="Label" parent="Vesper"]
+text = "Vesper"
+
+[node name="Beacon" parent="." instance=ExtResource("14_safe")]
+position = Vector2(-300, -100)
+
+[node name="Dialogue" parent="." instance=ExtResource("13_dlg")]
+
+[node name="QuestLog" parent="." instance=ExtResource("18_qp")]
+
+[node name="PauseMenu" parent="." instance=ExtResource("20_pause")]
+
+[node name="Patch1" type="Polygon2D" parent="."]
+color = Color(0.44, 0.3, 0.48, 1)
+polygon = PackedVector2Array(-320, 60, -200, 60, -200, 140, -320, 140)
+
+[node name="Patch2" type="Polygon2D" parent="."]
+color = Color(0.44, 0.3, 0.48, 1)
+polygon = PackedVector2Array(100, -200, 240, -200, 240, -120, 100, -120)
+
+[node name="Brass" parent="." instance=ExtResource("19_merch")]
+position = Vector2(-220, -40)
+
+[node name="RelicChest" type="Area2D" parent="."]
+position = Vector2(300, 100)
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_int")
+interaction_label = "Relic Chest"
+gift = ExtResource("16_heart")
+gift_count = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RelicChest"]
+shape = SubResource("Rect_marker")
+
+[node name="Visual" type="Polygon2D" parent="RelicChest"]
+color = Color(0.9, 0.8, 0.1, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Label" type="Label" parent="RelicChest"]
+offset_left = -30.0
+offset_top = -32.0
+offset_right = 120.0
+offset_bottom = -12.0
+text = "An old relic chest"
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TestUI" type="Control" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("3_ui")
+
+[node name="SaveButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 150.0
+offset_bottom = 45.0
+text = "Save Position"
+
+[node name="LoadButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 160.0
+offset_top = 10.0
+offset_right = 300.0
+offset_bottom = 45.0
+text = "Load Position"
+
+[node name="SavePositionButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 310.0
+offset_top = 10.0
+offset_right = 500.0
+offset_bottom = 45.0
+text = "Save (dict)"
+
+[node name="SceneButton" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 510.0
+offset_top = 10.0
+offset_right = 680.0
+offset_bottom = 45.0
+text = "Back to Room 1"
+
+[node name="Hint" type="Label" parent="UI/TestUI"]
+offset_left = 10.0
+offset_top = 55.0
+offset_right = 900.0
+offset_bottom = 90.0
+text = "Move: WASD/Arrows | Interact: Enter | Light: LMB/J Heavy: RMB/K Dash: Shift Burst: L Ally: E"
+
+[node name="HUD_HP" type="ProgressBar" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 100.0
+offset_right = 220.0
+offset_bottom = 120.0
+show_percentage = false
+
+[node name="HUD_HPText" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 225.0
+offset_top = 100.0
+offset_right = 320.0
+offset_bottom = 120.0
+text = "HP"
+
+[node name="HUD_Pressure" type="ProgressBar" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 125.0
+offset_right = 220.0
+offset_bottom = 145.0
+show_percentage = false
+
+[node name="HUD_PressureText" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 225.0
+offset_top = 125.0
+offset_right = 400.0
+offset_bottom = 145.0
+text = "Pressure"
+
+[node name="HUD_ResonanceLabel" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 150.0
+offset_right = 400.0
+offset_bottom = 170.0
+text = "Resonance"
+
+[node name="HUD_Resonance" type="ProgressBar" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 175.0
+offset_right = 220.0
+offset_bottom = 195.0
+show_percentage = false
+
+[node name="HUD_Burst" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 200.0
+offset_right = 320.0
+offset_bottom = 220.0
+text = "Burst"
+
+[node name="CombatMessage" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 370.0
+offset_top = 100.0
+offset_right = 900.0
+offset_bottom = 130.0
+text = "..."
+
+[node name="GoldLabel" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 230.0
+offset_right = 200.0
+offset_bottom = 250.0
+text = "Gold: 0"
+
+[node name="QuestLabel" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 370.0
+offset_top = 140.0
+offset_right = 900.0
+offset_bottom = 170.0
+text = "Quest"
+
+[node name="AbilityMark" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 320.0
+offset_right = 1130.0
+offset_bottom = 355.0
+text = "Mark (V)"
+
+[node name="AbilityParry" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 360.0
+offset_right = 1130.0
+offset_bottom = 395.0
+text = "Parry (Space)"
+
+[node name="AbilityPotion" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 400.0
+offset_right = 1130.0
+offset_bottom = 435.0
+text = "Potion (Q)"
+
+[node name="AbilityLight" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 440.0
+offset_right = 1130.0
+offset_bottom = 475.0
+text = "Light (LMB)"
+
+[node name="AbilityHeavy" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 480.0
+offset_right = 1130.0
+offset_bottom = 515.0
+text = "Heavy (RMB)"
+
+[node name="AbilityDash" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 520.0
+offset_right = 1130.0
+offset_bottom = 555.0
+text = "Dash (Shift)"
+
+[node name="AbilityBurst" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 560.0
+offset_right = 1130.0
+offset_bottom = 595.0
+text = "Burst (L)"
+
+[node name="AbilityAlly" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 600.0
+offset_right = 1130.0
+offset_bottom = 635.0
+text = "Ally (E)"

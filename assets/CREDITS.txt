@@ -1,0 +1,143 @@
+AETHER - Asset Credits
+=======================
+This file lists third-party art/font assets used by the project.
+Keep this file updated whenever a new pack is added.
+
+1. Kenney game assets (CC0 1.0 Universal - free, no attribution required)
+   Folders: kenney_tiny-dungeon, kenney_roguelike-rpg-pack, kenney_mini-dungeon,
+			kenney_roguelike-caves-dungeons, kenney_1-bit-pack
+   Source: https://kenney.nl/assets
+   License: CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+
+2. Rye + Press Start 2P fonts (SIL Open Font License 1.1 - free)
+   Files: game/fonts/
+   Source: https://github.com/google/fonts
+   License: OFL - https://openfontlicense.org/
+
+KENNEY BULK PACKS (all CC0 1.0 Universal - free, no attribution required)
+   Source: https://kenney.nl/assets
+   - kenney_furniture-kit (211 files: indoor furniture - shops/houses)
+   - kenney_nature-kit (3618 files: trees/rocks/outdoor)
+   - kenney_particle-pack (55 PNG: fire/smoke/spark sprites - VFX!)
+   - kenney_train-kit (527 files: trains/trams - city lore!)
+   - kenney_medieval-rts (265 files)
+   - kenney_fantasy-town-kit (847 files: town alt)
+   - kenney_ui-pack (870 PNG: full UI kit)
+   - kenney_pixel-ui-pack (36 PNG)
+   - kenney_graveyard-kit (96 PNG: spooky grounds/props)
+   - kenney_castle-kit (88 PNG: walls/towers - city walls!)
+   - kenney_tower-defense-kit (tower-defense tiles/enemies)
+   - kenney_factory-kit (150 PNG: industrial - foundry alt)
+   - kenney_city-kit-industrial (48 PNG: industrial city)
+   - kenney_modular-cave-kit (49 PNG: caves - future dungeon!)
+   - kenney_tiny-farm (136 PNG)
+   - kenney_input-prompts (4667 files: keyboard/mouse/gamepad icons - tutorials!)
+   - kenney_crosshair-pack (mouse crosshairs)
+   - kenney_music-jingles (86 OGG tracks!)
+   - kenney_game-icons (443 PNG+SVG: UI/action icons)
+	 USED: game/ui/audio_on.png + game/ui/audio_off.png (50x50, White/1x)
+	 -> menu music mute button (scripts/ui/main_menu.gd, MusicToggle)
+
+3. RosaceaeArt Steampunk/Victorian City 16x16 (free, commercial OK, editable, no resale)
+   Folder: rosaceae_steampunk (10 PNG: buildings, ground, cogs, pipes, cars, smoke anims)
+   Source: https://rosaceaeart.itch.io/steampunkvictorian-city-pixelart-tileset-and-objects
+
+4. Serial - RPG Top Down Character Asset Pack, FREE version (commercial OK, editable)
+   Folder: serial_characters (blonde_man 128x256, blue_haired_woman 128x256, 32px frames)
+   Source: https://pixelserial.itch.io/rpg-top-down-character-asset-pack
+   NOTE: free version = 2 sample characters only (NPC use).
+
+5. Dotmancer - Diamond Top-Down Pixel Art Pack (free incl. commercial, no resell-as-is, credit appreciated)
+   Folder: dotmancer_diamond (male/female base+adventurer 32px sheets, boar mob, fire spritesheet, tileset, icons)
+   Source: https://dotmancer.itch.io/diamond-top-down-pixel-art
+
+6. Biggie Studios - Demonic Steampunk (free, credit appreciated)
+   Folder: biggie_demonic_steampunk (Heavy Automaton frames + more)
+   Source: https://biggie-studios.itch.io/demonic-steampunk
+
+7. CraftPix - Basic Pixel Art UI for RPG (free; custom license, see craftpix.net/file-licenses - attribute!)
+   Folder: craftpix_ui (buttons, panels, inventory, main menu art)
+   Source: https://craftpix.net/freebies/
+
+8. Reference & inspiration (code studied, NOT copied into the game)
+   - xogot-projects/TopdownStarter by ForlornU (MIT)
+	 https://github.com/xogot-projects/TopdownStarter
+	 Takeaways applied: Y-sort depth sorting, NPC quest-giver reward pattern.
+   - gaoyuan-taka/godot-action-adventure-skills (patterns reference)
+	 https://github.com/gaoyuan-taka/godot-action-adventure-skills
+   - gdquest-demos/godot-4-hitbox-hurtbox (hitbox pattern reference)
+	 https://github.com/gdquest-demos/godot-4-hitbox-hurtbox
+   - Emberfield by HauTranCong (component/layer-map reference)
+   - Moonlit Jianghu by AmethystineAlpaca (reference only, NO LICENSE - do not reuse)
+   - Crystal Hollows demo by LewallenAE (dialogue-callback pattern reference)
+
+9. AntumDeluge - Skeletons Rework v1.4 (CC0 1.0 Universal - free, no attribution required)
+   Files: game/enemies/skel_skeleton.png, skel_red.png, skel_warrior.png, skel_demon.png (24x32 SWEN, 3x4 RTP)
+   Source: https://opengameart.org/content/skeletons-rework
+   License: CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+   Credit (optional): artisticdude, LordNeo, Jordan Irwin (AntumDeluge)
+
+10. nudelchef (a.k.a. Dragon) via AntumDeluge - Slimes (CC0 1.0 Universal)
+	Files: game/enemies/slime_green.png, slime_blue.png, slime_violet.png (48x64 thin-outline, 3x4 RTP)
+	Source: https://opengameart.org/content/slimes-0
+	License: CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+
+11. AntumDeluge - Electricity Overlay Effect + Ice Sparkles Overlay Effect (CC-BY 3.0 / OGA-BY - ATTRIBUTION REQUIRED)
+	Files: game/fx/overlay_electric.png (+_blue/_red/_violet, 33-frame 48x64 strip),
+		   game/fx/overlay_ice.png (5-frame 48x64 strip)
+	Source: https://opengameart.org/content/electricity-overlay-effect
+			https://opengameart.org/content/ice-sparkles-overlay-effect
+	License: CC-BY 3.0+ - https://creativecommons.org/licenses/by/3.0/
+	Credit: Jordan Irwin (AntumDeluge)
+
+NOTE: Fox (Wolf Pack Rework) was SKIPPED - it is CC-BY-SA 3.0+ which needs
+explicit approval per project rules (see RULES below). Original Wolf Pack
+by patvanmackelberg is CC0, but bleutailfly's fox rework is ShareAlike.
+
+12. REMOVED: assets/game/chars/oga_kitty.png (deleted 2026-09-07)
+    Reason: file was corrupt (only pixel fragments, no coherent sprite) and
+    had NO license entry (suspected CC-BY/GPL per old notes - GPL is banned
+    by project rules). Replaced by in-project autumn_farming animal sheets.
+    Kitty NPC now uses "NPCs 40x40_savanna cat" (sheet40 mode); new NPC
+    Bracken uses "NPCs 40x40_dog". Both sheets were already in the repo
+    under assets/game/tiles/autumn_farming/ (pack source/license still
+    unaudited - see gap note below).
+
+13. Pepper&Carrot - Pepper character (CC-BY; dialogue portrait extracted)
+    Files: game/chars/pepper.png (in-project), game/chars/pepper_portrait.png
+    (extracted x96-180 dialogue portrait, same license)
+    Grid note (corrected): sprite block is 72x128 = 3 cols of 24x32,
+    rows down/left/right/up - see character_pepper.tres anim_cell (24, 32).
+
+14. Aether Swordsman (Hero) + Aether Wisp (companion) - user-supplied pack
+    "Aether_Hero_Wisp_Integrated_Project" (2026-09-08).
+    Files: game/characters/aether_swordsman/ (level_1/2/3, game uses level_2),
+    game/characters/companion_aether_wisp*.png + companion_wisp_frames.tres,
+    data/character_aether_wisp.tres. Hero keeps in-project stats/display_name.
+    LICENSE UNAUDITED - do not ship commercially until source + license
+    are recorded here.
+
+15. Condenser Row skin - Warped City by Luis Zuno (@ansimuz) - public domain
+    Folder: game/tiles/condenser_row/ (see PROVENANCE.md for the full file-by-file table)
+    One single pack for the whole skin, so surface + sky + props share one palette:
+    - tiles_warped.png (384x256, 16px grid) - level surface tileset AND machine-wall window
+    - parallax/w1_sky.png, w2_far.png, w3_near.png - the three depth layers (bg-1/2/3)
+    - props/ (control boxes, antenna, monitor face, neon banners) - room + frame dressing
+    Source: https://ansimuz.itch.io/warped-city (zip warped_city.zip)
+    License text shipped in LICENSE-warpedcity.txt: "Public domain and free to use on
+    whatever you want, personal or commercial. Credit is not required but appreciated."
+    Equivalent to CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+    Note: earlier CC0 fallbacks (OGA industrial tilesets + Industrial Parallax by ansimuz)
+    were replaced because the packs mixed palettes; the posted itch.io 0x72 / Industrial
+    Punk downloads stayed unreachable (CSRF-guarded flow, repeated 522/525).
+
+GAP (pre-existing, needs audit): autumn_farming tiles, zelda overworld,
+repack chars, pepper.png, serial/dotmancer/etc. packs were added before
+this file's rules and have NO entries above. Do not ship commercially
+until every folder under assets/game is recorded with source + license.
+
+RULES FOR FUTURE ADDITIONS:- Only use packs with an explicit license (CC0 preferred).
+- NEVER use CC-BY-NC (non-commercial) or GPL-licensed art.
+- CC-BY-SA (e.g. Liberated Pixel Cup) only after explicit approval.
+- Reference-only repos (no license) must NEVER contribute code or art.
+- Record every new pack in this file with source + license.

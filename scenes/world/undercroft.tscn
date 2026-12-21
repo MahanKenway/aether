@@ -1,0 +1,61 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/dungeon_room.gd" id="1_room"]
+[ext_resource type="PackedScene" path="res://scenes/characters/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/characters/companion.tscn" id="3_comp"]
+[ext_resource type="Script" path="res://scripts/combat/combat_area.gd" id="4_area"]
+[ext_resource type="Resource" path="res://data/link_twin_strike.tres" id="5_link"]
+[ext_resource type="Script" path="res://scripts/combat/shake_camera.gd" id="6_shake"]
+[ext_resource type="PackedScene" path="res://scenes/world/exit_door.tscn" id="7_door"]
+
+[node name="Undercroft" type="Node2D"]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0.9, 0.92, 0.98, 1)
+
+[node name="Room" type="Node2D" parent="."]
+script = ExtResource("1_room")
+map = "##########################
+#......T....T....T.......#
+#..B..............C......#
+#........................#
+#..T..................T..#
+#####..##########..#######
+#........................#
+#..C....########....K....#
+#........D...D...........#
+#..T....########....T....#
+#........................#
+#####..##########..#######
+#........................#
+#..B..............B......#
+#......T...W...T.........#
+#...........W............#
+#......T...W...T.........#
+#........................#
+##########################"
+
+[node name="Entities" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Player" parent="Entities" instance=ExtResource("2_player")]
+position = Vector2(0, -40)
+
+[node name="Camera2D" type="Camera2D" parent="Entities/Player"]
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+script = ExtResource("6_shake")
+
+[node name="Wisp" parent="Entities" instance=ExtResource("3_comp")]
+position = Vector2(40, -40)
+
+[node name="CombatArea" type="Node2D" parent="Entities"]
+script = ExtResource("4_area")
+burst_link = ExtResource("5_link")
+
+[node name="DoorExit" parent="Entities" instance=ExtResource("7_door")]
+position = Vector2(0, -200)
+target_scene = "res://scenes/world/world.tscn"
+target_spawn = "WestEntry"
+return_to_last = true
+door_name = "Leave Undercroft"

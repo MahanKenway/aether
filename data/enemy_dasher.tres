@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/enemy_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/game/chars/boar.png" id="2_boar_tex"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Dasher"
+max_hp = 75
+max_mp = 0
+strength = 9
+defense = 2
+speed = 14
+experience_reward = 32
+gold_reward = 16
+attack_power = 9
+resonance_contribution = 10
+crit_chance = 0.1
+crit_multiplier = 1.5
+attack_trauma = 0.25
+attack_hitstop = 0.03
+move_speed = 150.0
+detect_range = 280.0
+attack_range = 40.0
+attack_cooldown_sec = 1.0
+heart_drop_chance = 0.3
+pressure_drop_chance = 0.4
+has_lunge = true
+lunge_speed = 430.0
+lunge_cooldown_sec = 2.2
+anim_set = "boar"
+sprite_sheet = ExtResource("2_boar_tex")

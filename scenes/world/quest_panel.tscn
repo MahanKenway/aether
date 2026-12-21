@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/quest_panel.gd" id="1_qp"]
+[ext_resource type="Font" path="res://assets/game/fonts/Rye-Regular.ttf" id="2_rye"]
+[ext_resource type="Theme" path="res://assets/game/ui/steam/theme.tres" id="3_theme"]
+[ext_resource type="StyleBox" path="res://assets/game/ui/steam/panel_tex.tres" id="3_pnl"]
+
+[node name="QuestPanel" type="CanvasLayer"]
+script = ExtResource("1_qp")
+
+[node name="Panel" type="Panel" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -110.0
+offset_right = 240.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_theme")
+theme_override_styles/panel = ExtResource("3_pnl")
+
+[node name="QuestTitle" type="Label" parent="Panel"]
+unique_name_in_owner = true
+theme_override_colors/font_color = Color(0.85, 0.55, 0.2, 1)
+theme_override_colors/font_shadow_color = Color(0.24, 0.12, 0.05, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 22
+theme_override_fonts/font = ExtResource("2_rye")
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 464.0
+offset_bottom = 42.0
+text = "QUEST"
+
+[node name="QuestObjective" type="Label" parent="Panel"]
+unique_name_in_owner = true
+theme_override_colors/font_color = Color(0.22, 0.14, 0.08, 1)
+theme_override_font_sizes/font_size = 15
+offset_left = 16.0
+offset_top = 48.0
+offset_right = 464.0
+offset_bottom = 200.0
+autowrap_mode = 2
+text = "..."

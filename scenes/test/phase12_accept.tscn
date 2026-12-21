@@ -1,0 +1,88 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/player.tscn" id="1_player"]
+[ext_resource type="PackedScene" path="res://scenes/characters/companion.tscn" id="2_comp"]
+[ext_resource type="Resource" path="res://data/character_aether_wisp.tres" id="3_wisp"]
+[ext_resource type="Script" path="res://scripts/world/camera_profile_node.gd" id="4_profn"]
+[ext_resource type="Script" path="res://resources/scene_camera_profile.gd" id="5_prof"]
+
+[sub_resource type="Resource" id="ProfileSide"]
+script = ExtResource("5_prof")
+camera_mode = 1
+gravity_scale = 1.0
+jump_velocity = -323.0
+air_dash = true
+coyote_sec = 0.1
+variable_jump_sec = 0.2
+apex_hang = true
+jump_buffer_sec = 0.15
+
+[sub_resource type="RectangleShape2D" id="Rect_ground"]
+size = Vector2(900, 32)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall"]
+size = Vector2(32, 1200)
+
+[sub_resource type="RectangleShape2D" id="Rect_gate"]
+size = Vector2(32, 120)
+
+[node name="Phase12Accept" type="Node2D"]
+
+[node name="CameraProfile" type="Node" parent="."]
+script = ExtResource("4_profn")
+profile = SubResource("ProfileSide")
+
+[node name="Player" parent="." instance=ExtResource("1_player")]
+position = Vector2(200, 530)
+
+[node name="Wisp" parent="." instance=ExtResource("2_comp")]
+position = Vector2(230, 550)
+character_data = ExtResource("3_wisp")
+
+[node name="Seg1" type="StaticBody2D" parent="."]
+position = Vector2(450, 560)
+
+[node name="Shape" type="CollisionShape2D" parent="Seg1"]
+shape = SubResource("Rect_ground")
+
+[node name="Seg2" type="StaticBody2D" parent="."]
+position = Vector2(1400, 560)
+
+[node name="Shape" type="CollisionShape2D" parent="Seg2"]
+shape = SubResource("Rect_ground")
+
+[node name="Seg3" type="StaticBody2D" parent="."]
+position = Vector2(2350, 560)
+
+[node name="Shape" type="CollisionShape2D" parent="Seg3"]
+shape = SubResource("Rect_ground")
+
+[node name="WallL" type="StaticBody2D" parent="."]
+position = Vector2(-60, 100)
+
+[node name="Shape" type="CollisionShape2D" parent="WallL"]
+shape = SubResource("Rect_wall")
+
+[node name="WallR" type="StaticBody2D" parent="."]
+position = Vector2(2900, 100)
+
+[node name="Shape" type="CollisionShape2D" parent="WallR"]
+shape = SubResource("Rect_wall")
+
+[node name="Pit1" type="StaticBody2D" parent="."]
+position = Vector2(910, 720)
+
+[node name="Shape" type="CollisionShape2D" parent="Pit1"]
+shape = SubResource("Rect_wall")
+
+[node name="Pit2" type="StaticBody2D" parent="."]
+position = Vector2(1870, 720)
+
+[node name="Shape" type="CollisionShape2D" parent="Pit2"]
+shape = SubResource("Rect_wall")
+
+[node name="Gate" type="StaticBody2D" parent="."]
+position = Vector2(2350, 514)
+
+[node name="Shape" type="CollisionShape2D" parent="Gate"]
+shape = SubResource("Rect_gate")

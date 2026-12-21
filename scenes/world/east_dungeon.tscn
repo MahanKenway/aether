@@ -1,0 +1,3909 @@
+[gd_scene load_steps=47 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/player.tscn" id="1_player"]
+[ext_resource type="Script" path="res://scripts/combat/combat_area.gd" id="3_area"]
+[ext_resource type="PackedScene" path="res://scenes/characters/companion.tscn" id="4_comp"]
+[ext_resource type="PackedScene" path="res://scenes/characters/enemy.tscn" id="5_foe"]
+[ext_resource type="Resource" path="res://data/enemy_bone_soldier.tres" id="6_soldier"]
+[ext_resource type="Resource" path="res://data/enemy_bone_archer.tres" id="7_archer"]
+[ext_resource type="Resource" path="res://data/enemy_ghost.tres" id="8_ghost"]
+[ext_resource type="Resource" path="res://data/enemy_spider.tres" id="9_red"]
+[ext_resource type="Resource" path="res://data/enemy_warrior_skeleton.tres" id="10_warrior"]
+[ext_resource type="Resource" path="res://data/enemy_demon_skeleton.tres" id="11_demon"]
+[ext_resource type="Resource" path="res://data/enemy_crypt_mummy.tres" id="12_mummy"]
+[ext_resource type="Resource" path="res://data/enemy_brute.tres" id="13_brute"]
+[ext_resource type="Resource" path="res://data/enemy_bat.tres" id="14_obs"]
+[ext_resource type="Resource" path="res://data/enemy_dasher.tres" id="15_dasher"]
+[ext_resource type="Resource" path="res://data/link_twin_strike.tres" id="17_link"]
+[ext_resource type="Script" path="res://scripts/combat/shake_camera.gd" id="18_shake"]
+[ext_resource type="PackedScene" path="res://scenes/world/exit_door.tscn" id="19_door"]
+[ext_resource type="PackedScene" path="res://scenes/world/safe_point.tscn" id="20_safe"]
+[ext_resource type="PackedScene" path="res://scenes/world/dialogue_panel.tscn" id="21_dlg"]
+[ext_resource type="PackedScene" path="res://scenes/world/quest_panel.tscn" id="22_qp"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_panel.tscn" id="23_pause"]
+[ext_resource type="Script" path="res://scripts/world/enemy_spawner.gd" id="26_spawn"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/undead_tileset/PNG/Objects_separately/Lich_shadow1.png" id="27_lich"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/floor.png" id="30_floor"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/floor_alt.png" id="31_floor2"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/wall_top.png" id="32_wtop"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/wall_face.png" id="33_wface"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/wall_brick.png" id="34_wbrick"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/door_top.png" id="35_door"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/arch_top.png" id="36_arch"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/water_open.png" id="37_water"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/tiles/barrel0.png" id="38_barrel"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/v2/fire_a.png" id="39_torch"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/tiles/chest0.png" id="40_chest"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/tiles/crate0.png" id="41_crate"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/tiles/gold0.png" id="42_gold"]
+[ext_resource type="Texture2D" path="res://assets/game/tiles/pixel_dungeon/tiles/pot0.png" id="43_pot"]
+[ext_resource type="Script" path="res://scripts/world/ability_gate.gd" id="44_agate"]
+[ext_resource type="Script" path="res://scripts/world/matriarch_gate.gd" id="45_mgate"]
+[ext_resource type="PackedScene" path="res://scenes/world/pickup.tscn" id="46_pickup"]
+[ext_resource type="Resource" path="res://data/skill_ghost_step.tres" id="47_gskill"]
+[ext_resource type="Resource" path="res://data/item_resonance_shard.tres" id="48_shard"]
+[ext_resource type="Script" path="res://scripts/world/heat_zone.gd" id="49_heat"]
+[ext_resource type="Script" path="res://scripts/world/vent_gate.gd" id="50_vgate"]
+
+[sub_resource type="RectangleShape2D" id="Rect"]
+size = Vector2(48, 48)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gate"]
+font_size = 12
+font_color = Color(0.55, 0.95, 1, 1)
+outline_size = 3
+outline_color = Color(0.05, 0.1, 0.15, 1)
+
+[sub_resource type="RectangleShape2D" id="HotBox"]
+size = Vector2(96, 400)
+
+[node name="WestGateDungeon" type="Node2D"]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0.92, 0.93, 0.98, 1)
+
+[node name="Ground" type="Node2D" parent="."]
+
+[node name="F0" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F1" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F2" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F3" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F4" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F5" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F6" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F7" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F8" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F9" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F10" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F11" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F12" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F13" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F14" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F15" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F16" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F17" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F18" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F19" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F20" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F21" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F22" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F23" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F24" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F25" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F26" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F27" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F28" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F29" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F30" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F31" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F32" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F33" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F34" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F35" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F36" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F37" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F38" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F39" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F40" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F41" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F42" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F43" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F44" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F45" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F46" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F47" type="Sprite2D" parent="Ground"]
+position = Vector2(68, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F48" type="Sprite2D" parent="Ground"]
+position = Vector2(116, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F49" type="Sprite2D" parent="Ground"]
+position = Vector2(164, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F50" type="Sprite2D" parent="Ground"]
+position = Vector2(212, -240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F51" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F52" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F53" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F54" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F55" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F56" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F57" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F58" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F59" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F60" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F61" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F62" type="Sprite2D" parent="Ground"]
+position = Vector2(68, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F63" type="Sprite2D" parent="Ground"]
+position = Vector2(116, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F64" type="Sprite2D" parent="Ground"]
+position = Vector2(164, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F65" type="Sprite2D" parent="Ground"]
+position = Vector2(212, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F66" type="Sprite2D" parent="Ground"]
+position = Vector2(596, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F67" type="Sprite2D" parent="Ground"]
+position = Vector2(644, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F68" type="Sprite2D" parent="Ground"]
+position = Vector2(692, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F69" type="Sprite2D" parent="Ground"]
+position = Vector2(740, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F70" type="Sprite2D" parent="Ground"]
+position = Vector2(788, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F71" type="Sprite2D" parent="Ground"]
+position = Vector2(836, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F72" type="Sprite2D" parent="Ground"]
+position = Vector2(884, -192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F73" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F74" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F75" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F76" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F77" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F78" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F79" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F80" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F81" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F82" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F83" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F84" type="Sprite2D" parent="Ground"]
+position = Vector2(68, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F85" type="Sprite2D" parent="Ground"]
+position = Vector2(116, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F86" type="Sprite2D" parent="Ground"]
+position = Vector2(164, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F87" type="Sprite2D" parent="Ground"]
+position = Vector2(212, -144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F88" type="Sprite2D" parent="Ground"]
+position = Vector2(260, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F89" type="Sprite2D" parent="Ground"]
+position = Vector2(308, -144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F90" type="Sprite2D" parent="Ground"]
+position = Vector2(356, -144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F91" type="Sprite2D" parent="Ground"]
+position = Vector2(404, -144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F92" type="Sprite2D" parent="Ground"]
+position = Vector2(452, -144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F93" type="Sprite2D" parent="Ground"]
+position = Vector2(500, -144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F94" type="Sprite2D" parent="Ground"]
+position = Vector2(548, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F95" type="Sprite2D" parent="Ground"]
+position = Vector2(596, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F96" type="Sprite2D" parent="Ground"]
+position = Vector2(644, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F97" type="Sprite2D" parent="Ground"]
+position = Vector2(692, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F98" type="Sprite2D" parent="Ground"]
+position = Vector2(740, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F99" type="Sprite2D" parent="Ground"]
+position = Vector2(788, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F100" type="Sprite2D" parent="Ground"]
+position = Vector2(836, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F101" type="Sprite2D" parent="Ground"]
+position = Vector2(884, -144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F102" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F103" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F104" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F105" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F106" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F107" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F108" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F109" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F110" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F111" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F112" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F113" type="Sprite2D" parent="Ground"]
+position = Vector2(68, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F114" type="Sprite2D" parent="Ground"]
+position = Vector2(116, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F115" type="Sprite2D" parent="Ground"]
+position = Vector2(164, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F116" type="Sprite2D" parent="Ground"]
+position = Vector2(212, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F117" type="Sprite2D" parent="Ground"]
+position = Vector2(260, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F118" type="Sprite2D" parent="Ground"]
+position = Vector2(308, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F119" type="Sprite2D" parent="Ground"]
+position = Vector2(356, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F120" type="Sprite2D" parent="Ground"]
+position = Vector2(404, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F121" type="Sprite2D" parent="Ground"]
+position = Vector2(452, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F122" type="Sprite2D" parent="Ground"]
+position = Vector2(500, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F123" type="Sprite2D" parent="Ground"]
+position = Vector2(548, -96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F124" type="Sprite2D" parent="Ground"]
+position = Vector2(596, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F125" type="Sprite2D" parent="Ground"]
+position = Vector2(644, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F126" type="Sprite2D" parent="Ground"]
+position = Vector2(692, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F127" type="Sprite2D" parent="Ground"]
+position = Vector2(740, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F128" type="Sprite2D" parent="Ground"]
+position = Vector2(788, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F129" type="Sprite2D" parent="Ground"]
+position = Vector2(836, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F130" type="Sprite2D" parent="Ground"]
+position = Vector2(884, -96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F131" type="Sprite2D" parent="Ground"]
+position = Vector2(-844, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F132" type="Sprite2D" parent="Ground"]
+position = Vector2(-796, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F133" type="Sprite2D" parent="Ground"]
+position = Vector2(-748, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F134" type="Sprite2D" parent="Ground"]
+position = Vector2(-700, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F135" type="Sprite2D" parent="Ground"]
+position = Vector2(-652, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F136" type="Sprite2D" parent="Ground"]
+position = Vector2(-604, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F137" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F138" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F139" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F140" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F141" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F142" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F143" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F144" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F145" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F146" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F147" type="Sprite2D" parent="Ground"]
+position = Vector2(20, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F148" type="Sprite2D" parent="Ground"]
+position = Vector2(68, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F149" type="Sprite2D" parent="Ground"]
+position = Vector2(116, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F150" type="Sprite2D" parent="Ground"]
+position = Vector2(164, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F151" type="Sprite2D" parent="Ground"]
+position = Vector2(212, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F152" type="Sprite2D" parent="Ground"]
+position = Vector2(260, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F153" type="Sprite2D" parent="Ground"]
+position = Vector2(308, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F154" type="Sprite2D" parent="Ground"]
+position = Vector2(356, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F155" type="Sprite2D" parent="Ground"]
+position = Vector2(404, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F156" type="Sprite2D" parent="Ground"]
+position = Vector2(452, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F157" type="Sprite2D" parent="Ground"]
+position = Vector2(500, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F158" type="Sprite2D" parent="Ground"]
+position = Vector2(548, -48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F159" type="Sprite2D" parent="Ground"]
+position = Vector2(596, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F160" type="Sprite2D" parent="Ground"]
+position = Vector2(644, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F161" type="Sprite2D" parent="Ground"]
+position = Vector2(692, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F162" type="Sprite2D" parent="Ground"]
+position = Vector2(740, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F163" type="Sprite2D" parent="Ground"]
+position = Vector2(788, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F164" type="Sprite2D" parent="Ground"]
+position = Vector2(836, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F165" type="Sprite2D" parent="Ground"]
+position = Vector2(884, -48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F166" type="Sprite2D" parent="Ground"]
+position = Vector2(-844, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F167" type="Sprite2D" parent="Ground"]
+position = Vector2(-796, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F168" type="Sprite2D" parent="Ground"]
+position = Vector2(-748, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F169" type="Sprite2D" parent="Ground"]
+position = Vector2(-700, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F170" type="Sprite2D" parent="Ground"]
+position = Vector2(-652, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F171" type="Sprite2D" parent="Ground"]
+position = Vector2(-604, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F172" type="Sprite2D" parent="Ground"]
+position = Vector2(-556, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F173" type="Sprite2D" parent="Ground"]
+position = Vector2(-508, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F174" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F175" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F176" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F177" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F178" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F179" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F180" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F181" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F182" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F183" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F184" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F185" type="Sprite2D" parent="Ground"]
+position = Vector2(68, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F186" type="Sprite2D" parent="Ground"]
+position = Vector2(116, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F187" type="Sprite2D" parent="Ground"]
+position = Vector2(164, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F188" type="Sprite2D" parent="Ground"]
+position = Vector2(212, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F189" type="Sprite2D" parent="Ground"]
+position = Vector2(260, 0)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F190" type="Sprite2D" parent="Ground"]
+position = Vector2(308, 0)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F191" type="Sprite2D" parent="Ground"]
+position = Vector2(356, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F192" type="Sprite2D" parent="Ground"]
+position = Vector2(404, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F193" type="Sprite2D" parent="Ground"]
+position = Vector2(452, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F194" type="Sprite2D" parent="Ground"]
+position = Vector2(500, 0)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F195" type="Sprite2D" parent="Ground"]
+position = Vector2(548, 0)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F196" type="Sprite2D" parent="Ground"]
+position = Vector2(596, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F197" type="Sprite2D" parent="Ground"]
+position = Vector2(644, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F198" type="Sprite2D" parent="Ground"]
+position = Vector2(692, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F199" type="Sprite2D" parent="Ground"]
+position = Vector2(740, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F200" type="Sprite2D" parent="Ground"]
+position = Vector2(788, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F201" type="Sprite2D" parent="Ground"]
+position = Vector2(836, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F202" type="Sprite2D" parent="Ground"]
+position = Vector2(884, 0)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F203" type="Sprite2D" parent="Ground"]
+position = Vector2(-844, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F204" type="Sprite2D" parent="Ground"]
+position = Vector2(-796, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F205" type="Sprite2D" parent="Ground"]
+position = Vector2(-748, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F206" type="Sprite2D" parent="Ground"]
+position = Vector2(-700, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F207" type="Sprite2D" parent="Ground"]
+position = Vector2(-652, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F208" type="Sprite2D" parent="Ground"]
+position = Vector2(-604, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F209" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F210" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F211" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F212" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F213" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F214" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F215" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F216" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F217" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F218" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F219" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F220" type="Sprite2D" parent="Ground"]
+position = Vector2(68, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F221" type="Sprite2D" parent="Ground"]
+position = Vector2(116, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F222" type="Sprite2D" parent="Ground"]
+position = Vector2(164, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F223" type="Sprite2D" parent="Ground"]
+position = Vector2(212, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F224" type="Sprite2D" parent="Ground"]
+position = Vector2(260, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F225" type="Sprite2D" parent="Ground"]
+position = Vector2(308, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F226" type="Sprite2D" parent="Ground"]
+position = Vector2(356, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F227" type="Sprite2D" parent="Ground"]
+position = Vector2(404, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F228" type="Sprite2D" parent="Ground"]
+position = Vector2(452, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F229" type="Sprite2D" parent="Ground"]
+position = Vector2(500, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F230" type="Sprite2D" parent="Ground"]
+position = Vector2(548, 48)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F231" type="Sprite2D" parent="Ground"]
+position = Vector2(596, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F232" type="Sprite2D" parent="Ground"]
+position = Vector2(644, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F233" type="Sprite2D" parent="Ground"]
+position = Vector2(692, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F234" type="Sprite2D" parent="Ground"]
+position = Vector2(740, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F235" type="Sprite2D" parent="Ground"]
+position = Vector2(788, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F236" type="Sprite2D" parent="Ground"]
+position = Vector2(836, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F237" type="Sprite2D" parent="Ground"]
+position = Vector2(884, 48)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F238" type="Sprite2D" parent="Ground"]
+position = Vector2(-844, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F239" type="Sprite2D" parent="Ground"]
+position = Vector2(-796, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F240" type="Sprite2D" parent="Ground"]
+position = Vector2(-748, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F241" type="Sprite2D" parent="Ground"]
+position = Vector2(-700, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F242" type="Sprite2D" parent="Ground"]
+position = Vector2(-652, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F243" type="Sprite2D" parent="Ground"]
+position = Vector2(-604, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F244" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F245" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F246" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F247" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F248" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F249" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F250" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F251" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F252" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F253" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F254" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F255" type="Sprite2D" parent="Ground"]
+position = Vector2(68, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F256" type="Sprite2D" parent="Ground"]
+position = Vector2(116, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F257" type="Sprite2D" parent="Ground"]
+position = Vector2(164, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F258" type="Sprite2D" parent="Ground"]
+position = Vector2(212, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F259" type="Sprite2D" parent="Ground"]
+position = Vector2(260, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F260" type="Sprite2D" parent="Ground"]
+position = Vector2(308, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F261" type="Sprite2D" parent="Ground"]
+position = Vector2(356, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F262" type="Sprite2D" parent="Ground"]
+position = Vector2(404, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F263" type="Sprite2D" parent="Ground"]
+position = Vector2(452, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F264" type="Sprite2D" parent="Ground"]
+position = Vector2(500, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F265" type="Sprite2D" parent="Ground"]
+position = Vector2(548, 96)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F266" type="Sprite2D" parent="Ground"]
+position = Vector2(596, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F267" type="Sprite2D" parent="Ground"]
+position = Vector2(644, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F268" type="Sprite2D" parent="Ground"]
+position = Vector2(692, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F269" type="Sprite2D" parent="Ground"]
+position = Vector2(740, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F270" type="Sprite2D" parent="Ground"]
+position = Vector2(788, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F271" type="Sprite2D" parent="Ground"]
+position = Vector2(836, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F272" type="Sprite2D" parent="Ground"]
+position = Vector2(884, 96)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F273" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F274" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F275" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F276" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F277" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F278" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F279" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F280" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F281" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F282" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F283" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F284" type="Sprite2D" parent="Ground"]
+position = Vector2(68, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F285" type="Sprite2D" parent="Ground"]
+position = Vector2(116, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F286" type="Sprite2D" parent="Ground"]
+position = Vector2(164, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F287" type="Sprite2D" parent="Ground"]
+position = Vector2(212, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F288" type="Sprite2D" parent="Ground"]
+position = Vector2(260, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F289" type="Sprite2D" parent="Ground"]
+position = Vector2(308, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F290" type="Sprite2D" parent="Ground"]
+position = Vector2(356, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F291" type="Sprite2D" parent="Ground"]
+position = Vector2(404, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F292" type="Sprite2D" parent="Ground"]
+position = Vector2(452, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F293" type="Sprite2D" parent="Ground"]
+position = Vector2(500, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F294" type="Sprite2D" parent="Ground"]
+position = Vector2(548, 144)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F295" type="Sprite2D" parent="Ground"]
+position = Vector2(596, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F296" type="Sprite2D" parent="Ground"]
+position = Vector2(644, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F297" type="Sprite2D" parent="Ground"]
+position = Vector2(692, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F298" type="Sprite2D" parent="Ground"]
+position = Vector2(740, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F299" type="Sprite2D" parent="Ground"]
+position = Vector2(788, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F300" type="Sprite2D" parent="Ground"]
+position = Vector2(836, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F301" type="Sprite2D" parent="Ground"]
+position = Vector2(884, 144)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F302" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F303" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F304" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F305" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F306" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F307" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F308" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F309" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F310" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F311" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F312" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F313" type="Sprite2D" parent="Ground"]
+position = Vector2(68, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F314" type="Sprite2D" parent="Ground"]
+position = Vector2(116, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F315" type="Sprite2D" parent="Ground"]
+position = Vector2(164, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F316" type="Sprite2D" parent="Ground"]
+position = Vector2(212, 192)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F317" type="Sprite2D" parent="Ground"]
+position = Vector2(260, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F318" type="Sprite2D" parent="Ground"]
+position = Vector2(308, 192)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F319" type="Sprite2D" parent="Ground"]
+position = Vector2(356, 192)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F320" type="Sprite2D" parent="Ground"]
+position = Vector2(404, 192)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F321" type="Sprite2D" parent="Ground"]
+position = Vector2(452, 192)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F322" type="Sprite2D" parent="Ground"]
+position = Vector2(500, 192)
+texture = ExtResource("37_water")
+scale = Vector2(3, 3)
+
+[node name="F323" type="Sprite2D" parent="Ground"]
+position = Vector2(548, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F324" type="Sprite2D" parent="Ground"]
+position = Vector2(596, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F325" type="Sprite2D" parent="Ground"]
+position = Vector2(644, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F326" type="Sprite2D" parent="Ground"]
+position = Vector2(692, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F327" type="Sprite2D" parent="Ground"]
+position = Vector2(740, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F328" type="Sprite2D" parent="Ground"]
+position = Vector2(788, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F329" type="Sprite2D" parent="Ground"]
+position = Vector2(836, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F330" type="Sprite2D" parent="Ground"]
+position = Vector2(884, 192)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F331" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F332" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F333" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F334" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F335" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F336" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F337" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F338" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F339" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F340" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F341" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F342" type="Sprite2D" parent="Ground"]
+position = Vector2(68, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F343" type="Sprite2D" parent="Ground"]
+position = Vector2(116, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F344" type="Sprite2D" parent="Ground"]
+position = Vector2(164, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F345" type="Sprite2D" parent="Ground"]
+position = Vector2(212, 240)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F346" type="Sprite2D" parent="Ground"]
+position = Vector2(-460, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F347" type="Sprite2D" parent="Ground"]
+position = Vector2(-412, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F348" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F349" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F350" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F351" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F352" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F353" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F354" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F355" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F356" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F357" type="Sprite2D" parent="Ground"]
+position = Vector2(68, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F358" type="Sprite2D" parent="Ground"]
+position = Vector2(116, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F359" type="Sprite2D" parent="Ground"]
+position = Vector2(164, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F360" type="Sprite2D" parent="Ground"]
+position = Vector2(212, 288)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F361" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F362" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F363" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F364" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F365" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F366" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F367" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F368" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F369" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 336)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F370" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F371" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F372" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F373" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F374" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F375" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F376" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F377" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F378" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 384)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F379" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F380" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F381" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F382" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F383" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F384" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F385" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F386" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F387" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 432)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F388" type="Sprite2D" parent="Ground"]
+position = Vector2(-364, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F389" type="Sprite2D" parent="Ground"]
+position = Vector2(-316, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F390" type="Sprite2D" parent="Ground"]
+position = Vector2(-268, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F391" type="Sprite2D" parent="Ground"]
+position = Vector2(-220, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F392" type="Sprite2D" parent="Ground"]
+position = Vector2(-172, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F393" type="Sprite2D" parent="Ground"]
+position = Vector2(-124, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F394" type="Sprite2D" parent="Ground"]
+position = Vector2(-76, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F395" type="Sprite2D" parent="Ground"]
+position = Vector2(-28, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="F396" type="Sprite2D" parent="Ground"]
+position = Vector2(20, 480)
+texture = ExtResource("30_floor")
+scale = Vector2(3, 3)
+
+[node name="Walls" type="Node2D" parent="."]
+
+[node name="W0" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W0"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W0"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W1" type="StaticBody2D" parent="Walls"]
+position = Vector2(-364, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W1"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W1"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W2" type="StaticBody2D" parent="Walls"]
+position = Vector2(-316, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W2"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W2"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W3" type="StaticBody2D" parent="Walls"]
+position = Vector2(-268, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W3"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W3"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W4" type="StaticBody2D" parent="Walls"]
+position = Vector2(-220, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W4"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W4"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W5" type="StaticBody2D" parent="Walls"]
+position = Vector2(-172, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W5"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W5"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W6" type="StaticBody2D" parent="Walls"]
+position = Vector2(-124, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W6"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W6"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W7" type="StaticBody2D" parent="Walls"]
+position = Vector2(-76, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W7"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W7"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W8" type="StaticBody2D" parent="Walls"]
+position = Vector2(-28, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W8"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W8"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W9" type="StaticBody2D" parent="Walls"]
+position = Vector2(20, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W9"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W9"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W10" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, -480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W10"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W10"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W11" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, -432)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W11"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W11"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W12" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, -432)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W12"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W12"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W13" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, -384)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W13"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W13"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W14" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, -384)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W14"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W14"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W15" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, -336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W15"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W15"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W16" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, -336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W16"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W16"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W17" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W17"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W17"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W18" type="StaticBody2D" parent="Walls"]
+position = Vector2(-460, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W18"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W18"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W19" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W19"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W19"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W20" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W20"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W20"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W21" type="StaticBody2D" parent="Walls"]
+position = Vector2(116, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W21"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W21"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W22" type="StaticBody2D" parent="Walls"]
+position = Vector2(164, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W22"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W22"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W23" type="StaticBody2D" parent="Walls"]
+position = Vector2(212, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W23"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W23"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W24" type="StaticBody2D" parent="Walls"]
+position = Vector2(260, -288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W24"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W24"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W25" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W25"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W25"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W26" type="StaticBody2D" parent="Walls"]
+position = Vector2(260, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W26"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W26"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W27" type="StaticBody2D" parent="Walls"]
+position = Vector2(548, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W27"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W27"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W28" type="StaticBody2D" parent="Walls"]
+position = Vector2(596, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W28"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W28"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W29" type="StaticBody2D" parent="Walls"]
+position = Vector2(644, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W29"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W29"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W30" type="StaticBody2D" parent="Walls"]
+position = Vector2(692, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W30"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W30"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W31" type="StaticBody2D" parent="Walls"]
+position = Vector2(740, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W31"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W31"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W32" type="StaticBody2D" parent="Walls"]
+position = Vector2(788, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W32"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W32"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W33" type="StaticBody2D" parent="Walls"]
+position = Vector2(836, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W33"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W33"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W34" type="StaticBody2D" parent="Walls"]
+position = Vector2(884, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W34"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W34"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W35" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, -240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W35"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W35"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W36" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W36"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W36"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W37" type="StaticBody2D" parent="Walls"]
+position = Vector2(260, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W37"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W37"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W38" type="StaticBody2D" parent="Walls"]
+position = Vector2(308, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W38"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W38"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W39" type="StaticBody2D" parent="Walls"]
+position = Vector2(356, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W39"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W39"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W40" type="StaticBody2D" parent="Walls"]
+position = Vector2(404, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W40"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W40"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W41" type="StaticBody2D" parent="Walls"]
+position = Vector2(452, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W41"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W41"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W42" type="StaticBody2D" parent="Walls"]
+position = Vector2(500, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W42"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W42"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W43" type="StaticBody2D" parent="Walls"]
+position = Vector2(548, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W43"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W43"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W44" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, -192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W44"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W44"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W45" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, -144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W45"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W45"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W46" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, -144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W46"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W46"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W47" type="StaticBody2D" parent="Walls"]
+position = Vector2(-892, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W47"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W47"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W48" type="StaticBody2D" parent="Walls"]
+position = Vector2(-844, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W48"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W48"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W49" type="StaticBody2D" parent="Walls"]
+position = Vector2(-796, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W49"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W49"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W50" type="StaticBody2D" parent="Walls"]
+position = Vector2(-748, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W50"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W50"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W51" type="StaticBody2D" parent="Walls"]
+position = Vector2(-700, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W51"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W51"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W52" type="StaticBody2D" parent="Walls"]
+position = Vector2(-652, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W52"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W52"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W53" type="StaticBody2D" parent="Walls"]
+position = Vector2(-604, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W53"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W53"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W54" type="StaticBody2D" parent="Walls"]
+position = Vector2(-556, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W54"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W54"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W55" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W55"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W55"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W56" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, -96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W56"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W56"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W57" type="StaticBody2D" parent="Walls"]
+position = Vector2(-892, -48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W57"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W57"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W58" type="StaticBody2D" parent="Walls"]
+position = Vector2(-556, -48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W58"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W58"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W59" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, -48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W59"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W59"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W60" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, -48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W60"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W60"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W61" type="StaticBody2D" parent="Walls"]
+position = Vector2(-892, 0)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W61"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W61"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W62" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, 0)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W62"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W62"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W63" type="StaticBody2D" parent="Walls"]
+position = Vector2(-892, 48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W63"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W63"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W64" type="StaticBody2D" parent="Walls"]
+position = Vector2(-556, 48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W64"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W64"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W65" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, 48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W65"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W65"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W66" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, 48)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W66"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W66"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W67" type="StaticBody2D" parent="Walls"]
+position = Vector2(-892, 96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W67"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W67"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W68" type="StaticBody2D" parent="Walls"]
+position = Vector2(-556, 96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W68"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W68"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W69" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, 96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W69"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W69"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W70" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, 96)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W70"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W70"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W71" type="StaticBody2D" parent="Walls"]
+position = Vector2(-892, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W71"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W71"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W72" type="StaticBody2D" parent="Walls"]
+position = Vector2(-844, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W72"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W72"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W73" type="StaticBody2D" parent="Walls"]
+position = Vector2(-796, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W73"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W73"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W74" type="StaticBody2D" parent="Walls"]
+position = Vector2(-748, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W74"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W74"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W75" type="StaticBody2D" parent="Walls"]
+position = Vector2(-700, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W75"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W75"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W76" type="StaticBody2D" parent="Walls"]
+position = Vector2(-652, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W76"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W76"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W77" type="StaticBody2D" parent="Walls"]
+position = Vector2(-604, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W77"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W77"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W78" type="StaticBody2D" parent="Walls"]
+position = Vector2(-556, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W78"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W78"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W79" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W79"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W79"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W80" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, 144)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W80"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W80"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W81" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, 192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W81"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W81"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W82" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, 192)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W82"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W82"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W83" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W83"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W83"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W84" type="StaticBody2D" parent="Walls"]
+position = Vector2(260, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W84"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W84"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W85" type="StaticBody2D" parent="Walls"]
+position = Vector2(308, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W85"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W85"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W86" type="StaticBody2D" parent="Walls"]
+position = Vector2(356, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W86"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W86"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W87" type="StaticBody2D" parent="Walls"]
+position = Vector2(404, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W87"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W87"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W88" type="StaticBody2D" parent="Walls"]
+position = Vector2(452, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W88"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W88"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W89" type="StaticBody2D" parent="Walls"]
+position = Vector2(500, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W89"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W89"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W90" type="StaticBody2D" parent="Walls"]
+position = Vector2(548, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W90"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W90"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W91" type="StaticBody2D" parent="Walls"]
+position = Vector2(596, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W91"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W91"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W92" type="StaticBody2D" parent="Walls"]
+position = Vector2(644, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W92"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W92"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W93" type="StaticBody2D" parent="Walls"]
+position = Vector2(692, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W93"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W93"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W94" type="StaticBody2D" parent="Walls"]
+position = Vector2(740, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W94"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W94"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W95" type="StaticBody2D" parent="Walls"]
+position = Vector2(788, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W95"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W95"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W96" type="StaticBody2D" parent="Walls"]
+position = Vector2(836, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W96"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W96"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W97" type="StaticBody2D" parent="Walls"]
+position = Vector2(884, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W97"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W97"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W98" type="StaticBody2D" parent="Walls"]
+position = Vector2(932, 240)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W98"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W98"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W99" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, 288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W99"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W99"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W100" type="StaticBody2D" parent="Walls"]
+position = Vector2(260, 288)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W100"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W100"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W101" type="StaticBody2D" parent="Walls"]
+position = Vector2(-508, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W101"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W101"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W102" type="StaticBody2D" parent="Walls"]
+position = Vector2(-460, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W102"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W102"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W103" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W103"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W103"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W104" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W104"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W104"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W105" type="StaticBody2D" parent="Walls"]
+position = Vector2(116, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W105"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W105"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W106" type="StaticBody2D" parent="Walls"]
+position = Vector2(164, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W106"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W106"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W107" type="StaticBody2D" parent="Walls"]
+position = Vector2(212, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W107"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W107"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W108" type="StaticBody2D" parent="Walls"]
+position = Vector2(260, 336)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W108"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W108"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W109" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, 384)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W109"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W109"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W110" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, 384)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W110"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W110"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W111" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, 432)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W111"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W111"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W112" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, 432)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W112"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W112"]
+texture = ExtResource("33_wface")
+scale = Vector2(3, 3)
+
+[node name="W113" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, 480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W113"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W113"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W114" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, 480)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W114"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W114"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W115" type="StaticBody2D" parent="Walls"]
+position = Vector2(-412, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W115"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W115"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W116" type="StaticBody2D" parent="Walls"]
+position = Vector2(-364, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W116"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W116"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W117" type="StaticBody2D" parent="Walls"]
+position = Vector2(-316, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W117"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W117"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W118" type="StaticBody2D" parent="Walls"]
+position = Vector2(-268, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W118"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W118"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W119" type="StaticBody2D" parent="Walls"]
+position = Vector2(-220, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W119"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W119"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W120" type="StaticBody2D" parent="Walls"]
+position = Vector2(-172, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W120"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W120"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W121" type="StaticBody2D" parent="Walls"]
+position = Vector2(-124, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W121"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W121"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W122" type="StaticBody2D" parent="Walls"]
+position = Vector2(-76, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W122"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W122"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W123" type="StaticBody2D" parent="Walls"]
+position = Vector2(-28, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W123"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W123"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W124" type="StaticBody2D" parent="Walls"]
+position = Vector2(20, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W124"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W124"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="W125" type="StaticBody2D" parent="Walls"]
+position = Vector2(68, 528)
+
+[node name="Col" type="CollisionShape2D" parent="Walls/W125"]
+shape = SubResource("Rect")
+
+[node name="Vis" type="Sprite2D" parent="Walls/W125"]
+texture = ExtResource("32_wtop")
+scale = Vector2(3, 3)
+
+[node name="Decor" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="D0" type="Sprite2D" parent="Decor"]
+position = Vector2(-316, -442)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D1" type="Sprite2D" parent="Decor"]
+position = Vector2(-28, -442)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D2" type="Sprite2D" parent="Decor"]
+position = Vector2(-268, -298)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D3" type="Sprite2D" parent="Decor"]
+position = Vector2(-172, -298)
+texture = ExtResource("35_door")
+scale = Vector2(3, 3)
+
+[node name="D4" type="Sprite2D" parent="Decor"]
+position = Vector2(-76, -298)
+texture = ExtResource("40_chest")
+scale = Vector2(3, 3)
+
+[node name="D5" type="Sprite2D" parent="Decor"]
+position = Vector2(-412, -250)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D6" type="Sprite2D" parent="Decor"]
+position = Vector2(-268, -250)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D7" type="Sprite2D" parent="Decor"]
+position = Vector2(-124, -250)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D8" type="Sprite2D" parent="Decor"]
+position = Vector2(20, -250)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D9" type="Sprite2D" parent="Decor"]
+position = Vector2(164, -250)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D10" type="Sprite2D" parent="Decor"]
+position = Vector2(-124, -202)
+texture = ExtResource("40_chest")
+scale = Vector2(3, 3)
+
+[node name="D11" type="Sprite2D" parent="Decor"]
+position = Vector2(644, -202)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D12" type="Sprite2D" parent="Decor"]
+position = Vector2(836, -202)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D13" type="Sprite2D" parent="Decor"]
+position = Vector2(-412, -154)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D14" type="Sprite2D" parent="Decor"]
+position = Vector2(164, -154)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D15" type="Sprite2D" parent="Decor"]
+position = Vector2(260, -154)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D16" type="Sprite2D" parent="Decor"]
+position = Vector2(548, -154)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D17" type="Sprite2D" parent="Decor"]
+position = Vector2(740, -154)
+texture = ExtResource("40_chest")
+scale = Vector2(3, 3)
+
+[node name="D18" type="Sprite2D" parent="Decor"]
+position = Vector2(-316, -106)
+texture = ExtResource("41_crate")
+scale = Vector2(3, 3)
+
+[node name="D19" type="Sprite2D" parent="Decor"]
+position = Vector2(-796, -58)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D20" type="Sprite2D" parent="Decor"]
+position = Vector2(-700, -58)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D21" type="Sprite2D" parent="Decor"]
+position = Vector2(-748, -10)
+texture = ExtResource("42_gold")
+scale = Vector2(3, 3)
+
+[node name="D22" type="Sprite2D" parent="Decor"]
+position = Vector2(-604, -10)
+texture = ExtResource("35_door")
+scale = Vector2(3, 3)
+
+[node name="D23" type="Sprite2D" parent="Decor"]
+position = Vector2(-460, -10)
+texture = ExtResource("35_door")
+scale = Vector2(3, 3)
+
+[node name="D24" type="Sprite2D" parent="Decor"]
+position = Vector2(212, -10)
+texture = ExtResource("35_door")
+scale = Vector2(3, 3)
+
+[node name="D25" type="Sprite2D" parent="Decor"]
+position = Vector2(596, -10)
+texture = ExtResource("35_door")
+scale = Vector2(3, 3)
+
+[node name="D26" type="Sprite2D" parent="Decor"]
+position = Vector2(692, -10)
+texture = ExtResource("43_pot")
+scale = Vector2(3, 3)
+
+[node name="D27" type="Sprite2D" parent="Decor"]
+position = Vector2(788, -10)
+texture = ExtResource("42_gold")
+scale = Vector2(3, 3)
+
+[node name="D28" type="Sprite2D" parent="Decor"]
+position = Vector2(-796, 86)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D29" type="Sprite2D" parent="Decor"]
+position = Vector2(-652, 86)
+texture = ExtResource("40_chest")
+scale = Vector2(3, 3)
+
+[node name="D30" type="Sprite2D" parent="Decor"]
+position = Vector2(68, 134)
+texture = ExtResource("41_crate")
+scale = Vector2(3, 3)
+
+[node name="D31" type="Sprite2D" parent="Decor"]
+position = Vector2(740, 134)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D32" type="Sprite2D" parent="Decor"]
+position = Vector2(-412, 182)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D33" type="Sprite2D" parent="Decor"]
+position = Vector2(164, 182)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D34" type="Sprite2D" parent="Decor"]
+position = Vector2(260, 182)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D35" type="Sprite2D" parent="Decor"]
+position = Vector2(548, 182)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D36" type="Sprite2D" parent="Decor"]
+position = Vector2(644, 182)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D37" type="Sprite2D" parent="Decor"]
+position = Vector2(836, 182)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D38" type="Sprite2D" parent="Decor"]
+position = Vector2(-28, 230)
+texture = ExtResource("43_pot")
+scale = Vector2(3, 3)
+
+[node name="D39" type="Sprite2D" parent="Decor"]
+position = Vector2(-412, 278)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D40" type="Sprite2D" parent="Decor"]
+position = Vector2(-268, 278)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D41" type="Sprite2D" parent="Decor"]
+position = Vector2(-172, 278)
+texture = ExtResource("35_door")
+scale = Vector2(3, 3)
+
+[node name="D42" type="Sprite2D" parent="Decor"]
+position = Vector2(-124, 278)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D43" type="Sprite2D" parent="Decor"]
+position = Vector2(20, 278)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D44" type="Sprite2D" parent="Decor"]
+position = Vector2(164, 278)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D45" type="Sprite2D" parent="Decor"]
+position = Vector2(-268, 374)
+texture = ExtResource("40_chest")
+scale = Vector2(3, 3)
+
+[node name="D46" type="Sprite2D" parent="Decor"]
+position = Vector2(-76, 374)
+texture = ExtResource("38_barrel")
+scale = Vector2(3, 3)
+
+[node name="D47" type="Sprite2D" parent="Decor"]
+position = Vector2(-316, 470)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="D48" type="Sprite2D" parent="Decor"]
+position = Vector2(-28, 470)
+texture = ExtResource("39_torch")
+scale = Vector2(3, 3)
+
+[node name="Lich" type="Sprite2D" parent="Decor"]
+position = Vector2(740, -30)
+texture = ExtResource("27_lich")
+scale = Vector2(1.4, 1.4)
+z_index = 2
+
+[node name="Entities" type="Node2D" parent="."]
+
+[node name="SkillGate" type="StaticBody2D" parent="Entities"]
+position = Vector2(-64, 0)
+script = ExtResource("44_agate")
+required_skill_id = "ghost_step"
+rune_label = "sealed: only a step between worlds opens this"
+
+[node name="RuneWall" type="Node2D" parent="Entities/SkillGate"]
+
+[node name="Col" type="ColorRect" parent="Entities/SkillGate/RuneWall"]
+offset_left = -8.0
+offset_top = -216.0
+offset_right = 8.0
+offset_bottom = 216.0
+color = Color(0.13, 0.22, 0.3, 0.92)
+
+[node name="RuneLabel" type="Label" parent="Entities/SkillGate"]
+offset_left = -70.0
+offset_top = -38.0
+offset_right = 70.0
+offset_bottom = -10.0
+label_settings = SubResource("LabelSettings_gate")
+horizontal_alignment = 1
+
+[node name="HotRoom" type="Node2D" parent="Entities"]
+position = Vector2(16, 0)
+
+[node name="Heat" type="Area2D" parent="Entities/HotRoom"]
+position = Vector2(-16, 0)
+script = ExtResource("49_heat")
+pressure_per_sec = 120.0
+
+[node name="HeatShape" type="CollisionShape2D" parent="Entities/HotRoom/Heat"]
+shape = SubResource("HotBox")
+
+[node name="Tint" type="ColorRect" parent="Entities/HotRoom"]
+offset_left = -64.0
+offset_top = -216.0
+offset_right = 32.0
+offset_bottom = 216.0
+color = Color(0.35, 0.08, 0.05, 0.25)
+
+[node name="ShardH1" parent="Entities" instance=ExtResource("46_pickup")]
+position = Vector2(48, -120)
+item_data = ExtResource("48_shard")
+
+[node name="ShardH2" parent="Entities" instance=ExtResource("46_pickup")]
+position = Vector2(112, 120)
+position = Vector2(-112, -192)
+item_data = null
+grant_skill = ExtResource("47_gskill")
+
+[node name="ShardA" parent="Entities" instance=ExtResource("46_pickup")]
+position = Vector2(-16, 96)
+item_data = ExtResource("48_shard")
+
+[node name="ShardB" parent="Entities" instance=ExtResource("46_pickup")]
+position = Vector2(148, -96)
+item_data = ExtResource("48_shard")
+
+[node name="ShardC" parent="Entities" instance=ExtResource("46_pickup")]
+position = Vector2(68, 192)
+item_data = ExtResource("48_shard")
+
+[node name="SteamGate" type="StaticBody2D" parent="Entities"]
+position = Vector2(160, 0)
+script = ExtResource("50_vgate")
+
+[node name="WarnLabel" type="Label" parent="Entities/SteamGate"]
+offset_left = -120.0
+offset_top = -38.0
+offset_right = 120.0
+offset_bottom = -10.0
+label_settings = SubResource("LabelSettings_gate")
+horizontal_alignment = 1
+
+[node name="MatriarchGate" type="StaticBody2D" parent="Entities"]
+position = Vector2(212, 0)
+script = ExtResource("45_mgate")
+
+[node name="SealWall" type="Node2D" parent="Entities/MatriarchGate"]
+
+[node name="Col" type="ColorRect" parent="Entities/MatriarchGate/SealWall"]
+offset_left = -8.0
+offset_top = -216.0
+offset_right = 8.0
+offset_bottom = 216.0
+color = Color(0.28, 0.12, 0.34, 0.92)
+
+[node name="HintLabel" type="Label" parent="Entities/MatriarchGate"]
+offset_left = -140.0
+offset_top = -38.0
+offset_right = 140.0
+offset_bottom = -10.0
+label_settings = SubResource("LabelSettings_gate")
+horizontal_alignment = 1
+y_sort_enabled = true
+
+[node name="Player" parent="Entities" instance=ExtResource("1_player")]
+position = Vector2(-748, 0)
+
+[node name="Camera2D" type="Camera2D" parent="Entities/Player"]
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+script = ExtResource("18_shake")
+
+[node name="Wisp" parent="Entities" instance=ExtResource("4_comp")]
+position = Vector2(-700, 48)
+
+[node name="CombatArea" type="Node2D" parent="Entities"]
+script = ExtResource("3_area")
+burst_link = ExtResource("17_link")
+
+[node name="Beacon" parent="Entities" instance=ExtResource("20_safe")]
+position = Vector2(-844, 0)
+
+[node name="Dialogue" parent="Entities" instance=ExtResource("21_dlg")]
+
+[node name="QuestLog" parent="Entities" instance=ExtResource("22_qp")]
+
+[node name="PauseMenu" parent="Entities" instance=ExtResource("23_pause")]
+
+[node name="DoorExit" parent="Entities" instance=ExtResource("19_door")]
+position = Vector2(-844, 0)
+target_scene = "res://scenes/world/world.tscn"
+target_spawn = "WestEntry"
+return_to_last = true
+door_name = "Leave"
+
+[node name="L" type="Label" parent="Entities/DoorExit"]
+text = "< Exit"
+offset_top = -50.0
+offset_right = 80.0
+offset_bottom = -30.0
+
+[node name="S1" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(-268, -96)
+enemy_data = ExtResource("6_soldier")
+
+[node name="S2" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(20, 96)
+enemy_data = ExtResource("6_soldier")
+
+[node name="S3" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(-76, -144)
+enemy_data = ExtResource("9_red")
+
+[node name="G1" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(-364, 144)
+enemy_data = ExtResource("8_ghost")
+
+[node name="A1" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(-172, -384)
+enemy_data = ExtResource("7_archer")
+
+[node name="M1" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(-172, 432)
+enemy_data = ExtResource("12_mummy")
+
+[node name="D1" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(404, 0)
+enemy_data = ExtResource("15_dasher")
+
+[node name="Boss" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(740, 0)
+enemy_data = ExtResource("10_warrior")
+
+[node name="Dem" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(692, -96)
+enemy_data = ExtResource("11_demon")
+
+[node name="A2" parent="Entities" instance=ExtResource("5_foe")]
+position = Vector2(788, 96)
+enemy_data = ExtResource("7_archer")
+
+[node name="Spawner" parent="Entities" type="Node2D"]
+position = Vector2(-124, 0)
+script = ExtResource("26_spawn")
+trigger_radius = 200.0
+enemies = Array[Resource("res://resources/enemy_data.gd")]([ExtResource("6_soldier"), ExtResource("8_ghost")])
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TestUI" type="Control" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="HUD_HP" type="ProgressBar" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 100.0
+offset_right = 220.0
+offset_bottom = 122.0
+show_percentage = false
+
+[node name="HUD_HPText" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 225.0
+offset_top = 100.0
+offset_right = 340.0
+offset_bottom = 122.0
+
+[node name="HUD_Pressure" type="ProgressBar" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 128.0
+offset_right = 220.0
+offset_bottom = 150.0
+show_percentage = false
+
+[node name="HUD_PressureText" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 225.0
+offset_top = 128.0
+offset_right = 420.0
+offset_bottom = 150.0
+
+[node name="HUD_Resonance" type="ProgressBar" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 156.0
+offset_right = 220.0
+offset_bottom = 178.0
+show_percentage = false
+
+[node name="HUD_ResonanceLabel" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 182.0
+offset_right = 400.0
+offset_bottom = 204.0
+
+[node name="HUD_Burst" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 208.0
+offset_right = 320.0
+offset_bottom = 230.0
+
+[node name="GoldLabel" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 236.0
+offset_right = 200.0
+offset_bottom = 258.0
+
+[node name="QuestLabel" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 360.0
+offset_top = 100.0
+offset_right = 900.0
+offset_bottom = 130.0
+
+[node name="BossBar" type="ProgressBar" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 400.0
+offset_top = 20.0
+offset_right = 900.0
+offset_bottom = 48.0
+show_percentage = false
+
+[node name="BossName" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 400.0
+offset_top = 50.0
+offset_right = 900.0
+offset_bottom = 72.0
+
+[node name="CombatMessage" type="Label" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 360.0
+offset_top = 76.0
+offset_right = 900.0
+offset_bottom = 100.0
+
+[node name="AbilityLight" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 100.0
+offset_right = 1130.0
+offset_bottom = 132.0
+text = "Light"
+
+[node name="AbilityHeavy" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 140.0
+offset_right = 1130.0
+offset_bottom = 172.0
+text = "Heavy"
+
+[node name="AbilityDash" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 180.0
+offset_right = 1130.0
+offset_bottom = 212.0
+text = "Dash"
+
+[node name="AbilityBurst" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 220.0
+offset_right = 1130.0
+offset_bottom = 252.0
+text = "Burst"
+
+[node name="AbilityAlly" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 260.0
+offset_right = 1130.0
+offset_bottom = 292.0
+text = "Ally"
+
+[node name="AbilityPotion" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 300.0
+offset_right = 1130.0
+offset_bottom = 332.0
+text = "Potion"
+
+[node name="AbilityParry" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 340.0
+offset_right = 1130.0
+offset_bottom = 372.0
+text = "Parry"
+
+[node name="AbilityMark" type="Button" parent="UI/TestUI"]
+unique_name_in_owner = true
+offset_left = 880.0
+offset_top = 380.0
+offset_right = 1130.0
+offset_bottom = 412.0
+text = "Mark"
+

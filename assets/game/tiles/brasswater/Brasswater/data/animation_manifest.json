@@ -1,0 +1,44 @@
+{
+  "steam": {
+    "path": "assets/animations/steam_sheet.png",
+    "frame_width": 48,
+    "frame_height": 80,
+    "frames": 8,
+    "fps": 8
+  },
+  "sparks": {
+    "path": "assets/animations/sparks_sheet.png",
+    "frame_width": 32,
+    "frame_height": 40,
+    "frames": 8,
+    "fps": 10
+  },
+  "furnace": {
+    "path": "assets/animations/furnace_sheet.png",
+    "frame_width": 28,
+    "frame_height": 32,
+    "frames": 8,
+    "fps": 9
+  },
+  "water_ripple": {
+    "path": "assets/animations/water_ripple_sheet.png",
+    "frame_width": 48,
+    "frame_height": 20,
+    "frames": 8,
+    "fps": 5
+  },
+  "lamp_glow": {
+    "path": "assets/animations/lamp_glow_sheet.png",
+    "frame_width": 32,
+    "frame_height": 32,
+    "frames": 4,
+    "fps": 5
+  },
+  "drive_gear": {
+    "path": "assets/animations/drive_gear_sheet.png",
+    "frame_width": 40,
+    "frame_height": 40,
+    "frames": 8,
+    "fps": 8
+  }
+}

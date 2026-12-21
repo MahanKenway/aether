@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/enemy_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/game/enemies/slime_violet.png" id="2_vio"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Violet Slime"
+max_hp = 130
+max_mp = 0
+strength = 8
+defense = 5
+speed = 3
+experience_reward = 40
+gold_reward = 20
+attack_power = 10
+resonance_contribution = 10
+crit_chance = 0.05
+crit_multiplier = 1.5
+attack_trauma = 0.25
+attack_hitstop = 0.03
+fracture_max = 40.0
+anim_set = "rtp"
+sprite_sheet = ExtResource("2_vio")
+anim_cell = Vector2(48, 64)
+sprite_rect = Rect2(0, 0, 0, 0)
+visual_scale = 1.5
+move_speed = 60.0
+detect_range = 240.0
+attack_range = 44.0
+attack_cooldown_sec = 1.5
+heart_drop_chance = 0.4
+pressure_drop_chance = 0.4

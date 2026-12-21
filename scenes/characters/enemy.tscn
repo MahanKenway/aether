@@ -1,0 +1,62 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/enemy_controller.gd" id="1_enemy"]
+[ext_resource type="Script" path="res://scripts/core/state_machine.gd" id="2_sm"]
+[ext_resource type="Script" path="res://scripts/combat/enemy_idle_state.gd" id="3_idle"]
+[ext_resource type="Script" path="res://scripts/combat/enemy_chase_state.gd" id="4_chase"]
+[ext_resource type="Script" path="res://scripts/combat/enemy_attack_state.gd" id="5_attack"]
+[ext_resource type="Script" path="res://scripts/combat/enemy_lunge_state.gd" id="6_lunge"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_col"]
+size = Vector2(16, 16)
+
+[node name="Enemy" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1_enemy")
+
+[node name="StateMachine" type="Node" parent="."]
+script = ExtResource("2_sm")
+initial_state = "Idle"
+
+[node name="Idle" type="Node" parent="StateMachine"]
+script = ExtResource("3_idle")
+
+[node name="Chase" type="Node" parent="StateMachine"]
+script = ExtResource("4_chase")
+
+[node name="Attack" type="Node" parent="StateMachine"]
+script = ExtResource("5_attack")
+
+[node name="Lunge" type="Node" parent="StateMachine"]
+script = ExtResource("6_lunge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_col")
+
+[node name="Visual" type="Sprite2D" parent="."]
+position = Vector2(0, -4)
+
+[node name="HPBar" type="ProgressBar" parent="."]
+offset_left = -20.0
+offset_top = -28.0
+offset_right = 20.0
+offset_bottom = -21.0
+show_percentage = false
+
+[node name="FractureBar" type="ProgressBar" parent="."]
+offset_left = -20.0
+offset_top = -36.0
+offset_right = 20.0
+offset_bottom = -30.0
+show_percentage = false
+
+[node name="FractureGlow" type="Polygon2D" parent="."]
+visible = false
+color = Color(0.3, 0.95, 1, 0.6)
+polygon = PackedVector2Array(-13, -13, 13, -13, 13, 13, -13, 13)
+
+[node name="MarkVisual" type="Polygon2D" parent="."]
+visible = false
+color = Color(1, 0.2, 0.2, 1)
+polygon = PackedVector2Array(-6, -38, 6, -38, 0, -30)

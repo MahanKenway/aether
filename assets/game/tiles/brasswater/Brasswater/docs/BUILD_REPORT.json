@@ -1,0 +1,57 @@
+{
+  "engine_runtime_tested": false,
+  "engine_reason": "Godot executable is not installed in the build environment.",
+  "world_size": [
+    3584,
+    2688
+  ],
+  "buildings": 68,
+  "placed_objects": 183,
+  "animated_emitters": 76,
+  "scene_nodes": 917,
+  "walkable_grid_cells": 25507,
+  "reachable_cells_from_spawn": 25507,
+  "district_accessibility_checks": [
+    {
+      "district": "Copper Heights",
+      "reachable_from_spawn": true
+    },
+    {
+      "district": "Pressure Cathedral",
+      "reachable_from_spawn": true
+    },
+    {
+      "district": "Meridian Market",
+      "reachable_from_spawn": true
+    },
+    {
+      "district": "Old Ward",
+      "reachable_from_spawn": true
+    },
+    {
+      "district": "Workers Crescent",
+      "reachable_from_spawn": true
+    },
+    {
+      "district": "Grand Terminal",
+      "reachable_from_spawn": true
+    },
+    {
+      "district": "Ironreach",
+      "reachable_from_spawn": true
+    },
+    {
+      "district": "Brasswater Harbor",
+      "reachable_from_spawn": true
+    }
+  ],
+  "spawn_clear": true,
+  "navigation_cell_size": 16,
+  "missing_resource_paths": [],
+  "png_files_verified": 184,
+  "scene_and_tileset_files_checked": 66,
+  "prefab_scenes": 64,
+  "full_resolution_layers": 13,
+  "engine_smoke_test": "NOT RUN; Godot is not installed",
+  "gdscript_validation": "Delimiter/static reference checks only, not engine parsing"
+}

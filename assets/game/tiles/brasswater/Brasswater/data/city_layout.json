@@ -1,0 +1,4311 @@
+{
+  "size": [
+    3584,
+    2688
+  ],
+  "spawn": [
+    1530,
+    1265
+  ],
+  "placements": [
+    {
+      "asset": "victorian_manor",
+      "path": "assets/buildings/victorian_manor.png",
+      "x": 215,
+      "y": 330,
+      "scale": 0.92,
+      "kind": "building",
+      "width": 205,
+      "height": 228,
+      "source_width": 223,
+      "source_height": 248,
+      "label": "Copper Heights residence",
+      "base_path": "assets/buildings/victorian_manor_base.png",
+      "roof_path": "assets/buildings/victorian_manor_roof.png",
+      "collision": [
+        205.0,
+        228.0,
+        0.0,
+        -114.0
+      ]
+    },
+    {
+      "asset": "victorian_manor",
+      "path": "assets/buildings/victorian_manor.png",
+      "x": 510,
+      "y": 330,
+      "scale": 0.92,
+      "kind": "building",
+      "width": 205,
+      "height": 228,
+      "source_width": 223,
+      "source_height": 248,
+      "label": "Copper Heights residence",
+      "base_path": "assets/buildings/victorian_manor_base.png",
+      "roof_path": "assets/buildings/victorian_manor_roof.png",
+      "collision": [
+        205.0,
+        228.0,
+        0.0,
+        -114.0
+      ]
+    },
+    {
+      "asset": "stone_townhouse",
+      "path": "assets/buildings/stone_townhouse.png",
+      "x": 865,
+      "y": 330,
+      "scale": 0.92,
+      "kind": "building",
+      "width": 162,
+      "height": 170,
+      "source_width": 176,
+      "source_height": 185,
+      "label": "Copper Heights residence",
+      "base_path": "assets/buildings/stone_townhouse_base.png",
+      "roof_path": "assets/buildings/stone_townhouse_roof.png",
+      "collision": [
+        162.0,
+        170.0,
+        0.0,
+        -85.0
+      ]
+    },
+    {
+      "asset": "stone_townhouse",
+      "path": "assets/buildings/stone_townhouse.png",
+      "x": 1100,
+      "y": 335,
+      "scale": 0.92,
+      "kind": "building",
+      "width": 162,
+      "height": 170,
+      "source_width": 176,
+      "source_height": 185,
+      "label": "Copper Heights residence",
+      "base_path": "assets/buildings/stone_townhouse_base.png",
+      "roof_path": "assets/buildings/stone_townhouse_roof.png",
+      "collision": [
+        162.0,
+        170.0,
+        0.0,
+        -85.0
+      ]
+    },
+    {
+      "asset": "victorian_manor",
+      "path": "assets/buildings/victorian_manor.png",
+      "x": 1420,
+      "y": 350,
+      "scale": 0.92,
+      "kind": "building",
+      "width": 205,
+      "height": 228,
+      "source_width": 223,
+      "source_height": 248,
+      "label": "Copper Heights residence",
+      "base_path": "assets/buildings/victorian_manor_base.png",
+      "roof_path": "assets/buildings/victorian_manor_roof.png",
+      "collision": [
+        205.0,
+        228.0,
+        0.0,
+        -114.0
+      ]
+    },
+    {
+      "asset": "bench",
+      "path": "assets/props/bench.png",
+      "x": 120,
+      "y": 390,
+      "scale": 0.48,
+      "kind": "prop",
+      "width": 49,
+      "height": 39,
+      "source_width": 103,
+      "source_height": 81,
+      "label": "bench",
+      "collision": [
+        36.75,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "bench",
+      "path": "assets/props/bench.png",
+      "x": 500,
+      "y": 390,
+      "scale": 0.48,
+      "kind": "prop",
+      "width": 49,
+      "height": 39,
+      "source_width": 103,
+      "source_height": 81,
+      "label": "bench",
+      "collision": [
+        36.75,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "bench",
+      "path": "assets/props/bench.png",
+      "x": 760,
+      "y": 390,
+      "scale": 0.48,
+      "kind": "prop",
+      "width": 49,
+      "height": 39,
+      "source_width": 103,
+      "source_height": 81,
+      "label": "bench",
+      "collision": [
+        36.75,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "bench",
+      "path": "assets/props/bench.png",
+      "x": 1140,
+      "y": 390,
+      "scale": 0.48,
+      "kind": "prop",
+      "width": 49,
+      "height": 39,
+      "source_width": 103,
+      "source_height": 81,
+      "label": "bench",
+      "collision": [
+        36.75,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "bench",
+      "path": "assets/props/bench.png",
+      "x": 1490,
+      "y": 390,
+      "scale": 0.48,
+      "kind": "prop",
+      "width": 49,
+      "height": 39,
+      "source_width": 103,
+      "source_height": 81,
+      "label": "bench",
+      "collision": [
+        36.75,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "worker_row_red",
+      "path": "assets/buildings/worker_row_red.png",
+      "x": 148,
+      "y": 742,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_red_base.png",
+      "roof_path": "assets/buildings/worker_row_red_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 210,
+      "y": 766,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "old_workshop",
+      "path": "assets/buildings/old_workshop.png",
+      "x": 344,
+      "y": 731,
+      "scale": 1,
+      "kind": "building",
+      "width": 122,
+      "height": 185,
+      "source_width": 122,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/old_workshop_base.png",
+      "roof_path": "assets/buildings/old_workshop_roof.png",
+      "collision": [
+        122.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 415,
+      "y": 766,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 27,
+      "height": 42,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        20.25,
+        9.24,
+        0,
+        -4.62
+      ]
+    },
+    {
+      "asset": "worker_row_red",
+      "path": "assets/buildings/worker_row_red.png",
+      "x": 637,
+      "y": 722,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_red_base.png",
+      "roof_path": "assets/buildings/worker_row_red_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "old_workshop",
+      "path": "assets/buildings/old_workshop.png",
+      "x": 915,
+      "y": 722,
+      "scale": 1,
+      "kind": "building",
+      "width": 122,
+      "height": 185,
+      "source_width": 122,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/old_workshop_base.png",
+      "roof_path": "assets/buildings/old_workshop_roof.png",
+      "collision": [
+        122.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 990,
+      "y": 766,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "old_workshop",
+      "path": "assets/buildings/old_workshop.png",
+      "x": 1179,
+      "y": 730,
+      "scale": 1,
+      "kind": "building",
+      "width": 122,
+      "height": 185,
+      "source_width": 122,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/old_workshop_base.png",
+      "roof_path": "assets/buildings/old_workshop_roof.png",
+      "collision": [
+        122.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 1245,
+      "y": 766,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "worker_house",
+      "path": "assets/buildings/worker_house.png",
+      "x": 152,
+      "y": 1083,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 90,
+      "height": 194,
+      "source_width": 110,
+      "source_height": 237,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_house_base.png",
+      "roof_path": "assets/buildings/worker_house_roof.png",
+      "collision": [
+        90.0,
+        194.0,
+        0.0,
+        -97.0
+      ]
+    },
+    {
+      "asset": "canal_house",
+      "path": "assets/buildings/canal_house.png",
+      "x": 1167,
+      "y": 1068,
+      "scale": 1,
+      "kind": "building",
+      "width": 114,
+      "height": 185,
+      "source_width": 114,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/canal_house_base.png",
+      "roof_path": "assets/buildings/canal_house_roof.png",
+      "collision": [
+        114.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 1245,
+      "y": 1106,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "old_workshop",
+      "path": "assets/buildings/old_workshop.png",
+      "x": 1479,
+      "y": 1051,
+      "scale": 1,
+      "kind": "building",
+      "width": 122,
+      "height": 185,
+      "source_width": 122,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/old_workshop_base.png",
+      "roof_path": "assets/buildings/old_workshop_roof.png",
+      "collision": [
+        122.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "worker_row_red",
+      "path": "assets/buildings/worker_row_red.png",
+      "x": 129,
+      "y": 1453,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_red_base.png",
+      "roof_path": "assets/buildings/worker_row_red_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 210,
+      "y": 1486,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "merchant_house",
+      "path": "assets/buildings/merchant_house.png",
+      "x": 153,
+      "y": 1853,
+      "scale": 1,
+      "kind": "building",
+      "width": 132,
+      "height": 185,
+      "source_width": 132,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/merchant_house_base.png",
+      "roof_path": "assets/buildings/merchant_house_roof.png",
+      "collision": [
+        132.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 210,
+      "y": 1876,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "old_workshop",
+      "path": "assets/buildings/old_workshop.png",
+      "x": 337,
+      "y": 1845,
+      "scale": 1,
+      "kind": "building",
+      "width": 122,
+      "height": 185,
+      "source_width": 122,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/old_workshop_base.png",
+      "roof_path": "assets/buildings/old_workshop_roof.png",
+      "collision": [
+        122.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "worker_row",
+      "path": "assets/buildings/worker_row.png",
+      "x": 628,
+      "y": 1838,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_base.png",
+      "roof_path": "assets/buildings/worker_row_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "barrels",
+      "path": "assets/props/barrels.png",
+      "x": 705,
+      "y": 1876,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 30,
+      "height": 24,
+      "source_width": 75,
+      "source_height": 60,
+      "label": "barrels",
+      "collision": [
+        22.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "worker_row",
+      "path": "assets/buildings/worker_row.png",
+      "x": 923,
+      "y": 1832,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_base.png",
+      "roof_path": "assets/buildings/worker_row_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "worker_row_red",
+      "path": "assets/buildings/worker_row_red.png",
+      "x": 1175,
+      "y": 1833,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_red_base.png",
+      "roof_path": "assets/buildings/worker_row_red_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 1245,
+      "y": 1876,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "merchant_house",
+      "path": "assets/buildings/merchant_house.png",
+      "x": 1490,
+      "y": 1826,
+      "scale": 1,
+      "kind": "building",
+      "width": 132,
+      "height": 185,
+      "source_width": 132,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/merchant_house_base.png",
+      "roof_path": "assets/buildings/merchant_house_roof.png",
+      "collision": [
+        132.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "barrels",
+      "path": "assets/props/barrels.png",
+      "x": 1545,
+      "y": 1876,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 30,
+      "height": 24,
+      "source_width": 75,
+      "source_height": 60,
+      "label": "barrels",
+      "collision": [
+        22.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "worker_house_green",
+      "path": "assets/buildings/worker_house_green.png",
+      "x": 141,
+      "y": 2139,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 90,
+      "height": 194,
+      "source_width": 110,
+      "source_height": 237,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_house_green_base.png",
+      "roof_path": "assets/buildings/worker_house_green_roof.png",
+      "collision": [
+        90.0,
+        194.0,
+        0.0,
+        -97.0
+      ]
+    },
+    {
+      "asset": "merchant_house",
+      "path": "assets/buildings/merchant_house.png",
+      "x": 354,
+      "y": 2161,
+      "scale": 1,
+      "kind": "building",
+      "width": 132,
+      "height": 185,
+      "source_width": 132,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/merchant_house_base.png",
+      "roof_path": "assets/buildings/merchant_house_roof.png",
+      "collision": [
+        132.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 415,
+      "y": 2186,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 27,
+      "height": 42,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        20.25,
+        9.24,
+        0,
+        -4.62
+      ]
+    },
+    {
+      "asset": "worker_house",
+      "path": "assets/buildings/worker_house.png",
+      "x": 656,
+      "y": 2139,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 90,
+      "height": 194,
+      "source_width": 110,
+      "source_height": 237,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_house_base.png",
+      "roof_path": "assets/buildings/worker_house_roof.png",
+      "collision": [
+        90.0,
+        194.0,
+        0.0,
+        -97.0
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 705,
+      "y": 2186,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 46,
+      "height": 39,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        34.5,
+        8.58,
+        0,
+        -4.29
+      ]
+    },
+    {
+      "asset": "canal_house",
+      "path": "assets/buildings/canal_house.png",
+      "x": 920,
+      "y": 2146,
+      "scale": 1,
+      "kind": "building",
+      "width": 114,
+      "height": 185,
+      "source_width": 114,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/canal_house_base.png",
+      "roof_path": "assets/buildings/canal_house_roof.png",
+      "collision": [
+        114.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 990,
+      "y": 2186,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 27,
+      "height": 42,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        20.25,
+        9.24,
+        0,
+        -4.62
+      ]
+    },
+    {
+      "asset": "old_workshop",
+      "path": "assets/buildings/old_workshop.png",
+      "x": 1163,
+      "y": 2155,
+      "scale": 1,
+      "kind": "building",
+      "width": 122,
+      "height": 185,
+      "source_width": 122,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/old_workshop_base.png",
+      "roof_path": "assets/buildings/old_workshop_roof.png",
+      "collision": [
+        122.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "worker_row_red",
+      "path": "assets/buildings/worker_row_red.png",
+      "x": 1485,
+      "y": 2135,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_red_base.png",
+      "roof_path": "assets/buildings/worker_row_red_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "barrels",
+      "path": "assets/props/barrels.png",
+      "x": 1545,
+      "y": 2186,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 30,
+      "height": 24,
+      "source_width": 75,
+      "source_height": 60,
+      "label": "barrels",
+      "collision": [
+        22.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "worker_row_red",
+      "path": "assets/buildings/worker_row_red.png",
+      "x": 624,
+      "y": 2586,
+      "scale": 1,
+      "kind": "building",
+      "width": 190,
+      "height": 185,
+      "source_width": 190,
+      "source_height": 185,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_row_red_base.png",
+      "roof_path": "assets/buildings/worker_row_red_roof.png",
+      "collision": [
+        190.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 705,
+      "y": 2616,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 27,
+      "height": 42,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        20.25,
+        9.24,
+        0,
+        -4.62
+      ]
+    },
+    {
+      "asset": "worker_house_green",
+      "path": "assets/buildings/worker_house_green.png",
+      "x": 921,
+      "y": 2577,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 90,
+      "height": 194,
+      "source_width": 110,
+      "source_height": 237,
+      "label": "Old Ward residence",
+      "base_path": "assets/buildings/worker_house_green_base.png",
+      "roof_path": "assets/buildings/worker_house_green_roof.png",
+      "collision": [
+        90.0,
+        194.0,
+        0.0,
+        -97.0
+      ]
+    },
+    {
+      "asset": "barrels",
+      "path": "assets/props/barrels.png",
+      "x": 990,
+      "y": 2616,
+      "scale": 0.4,
+      "kind": "prop",
+      "width": 30,
+      "height": 24,
+      "source_width": 75,
+      "source_height": 60,
+      "label": "barrels",
+      "collision": [
+        22.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "foundry",
+      "path": "assets/buildings/foundry.png",
+      "x": 440,
+      "y": 1115,
+      "scale": 1.12,
+      "kind": "building",
+      "width": 265,
+      "height": 261,
+      "source_width": 237,
+      "source_height": 233,
+      "label": "Pressure Cathedral furnace hall",
+      "base_path": "assets/buildings/foundry_base.png",
+      "roof_path": "assets/buildings/foundry_roof.png",
+      "collision": [
+        265.0,
+        261.0,
+        0.0,
+        -130.5
+      ]
+    },
+    {
+      "asset": "foundry",
+      "path": "assets/buildings/foundry.png",
+      "x": 690,
+      "y": 1115,
+      "scale": 1.12,
+      "kind": "building",
+      "width": 265,
+      "height": 261,
+      "source_width": 237,
+      "source_height": 233,
+      "label": "Pressure Cathedral furnace hall",
+      "base_path": "assets/buildings/foundry_base.png",
+      "roof_path": "assets/buildings/foundry_roof.png",
+      "collision": [
+        265.0,
+        261.0,
+        0.0,
+        -130.5
+      ]
+    },
+    {
+      "asset": "railway_hall",
+      "path": "assets/buildings/railway_hall.png",
+      "x": 555,
+      "y": 1390,
+      "scale": 1.28,
+      "kind": "building",
+      "width": 342,
+      "height": 255,
+      "source_width": 267,
+      "source_height": 199,
+      "label": "Pressure Cathedral turbine hall",
+      "base_path": "assets/buildings/railway_hall_base.png",
+      "roof_path": "assets/buildings/railway_hall_roof.png",
+      "collision": [
+        342.0,
+        255.0,
+        0.0,
+        -127.5
+      ]
+    },
+    {
+      "asset": "copper_boiler",
+      "path": "assets/buildings/copper_boiler.png",
+      "x": 340,
+      "y": 875,
+      "scale": 1.12,
+      "kind": "prop",
+      "width": 122,
+      "height": 167,
+      "source_width": 109,
+      "source_height": 149,
+      "label": "Primary pressure vessel",
+      "collision": [
+        91.5,
+        30,
+        0,
+        -15
+      ]
+    },
+    {
+      "asset": "copper_boiler",
+      "path": "assets/buildings/copper_boiler.png",
+      "x": 540,
+      "y": 875,
+      "scale": 1.12,
+      "kind": "prop",
+      "width": 122,
+      "height": 167,
+      "source_width": 109,
+      "source_height": 149,
+      "label": "Primary pressure vessel",
+      "collision": [
+        91.5,
+        30,
+        0,
+        -15
+      ]
+    },
+    {
+      "asset": "copper_boiler",
+      "path": "assets/buildings/copper_boiler.png",
+      "x": 750,
+      "y": 875,
+      "scale": 1.12,
+      "kind": "prop",
+      "width": 122,
+      "height": 167,
+      "source_width": 109,
+      "source_height": 149,
+      "label": "Primary pressure vessel",
+      "collision": [
+        91.5,
+        30,
+        0,
+        -15
+      ]
+    },
+    {
+      "asset": "pump_house",
+      "path": "assets/buildings/pump_house.png",
+      "x": 928,
+      "y": 1115,
+      "scale": 0.85,
+      "kind": "building",
+      "width": 158,
+      "height": 172,
+      "source_width": 186,
+      "source_height": 202,
+      "label": "Condensate return house",
+      "base_path": "assets/buildings/pump_house_base.png",
+      "roof_path": "assets/buildings/pump_house_roof.png",
+      "collision": [
+        158.0,
+        172.0,
+        0.0,
+        -86.0
+      ]
+    },
+    {
+      "asset": "engineer_workshop",
+      "path": "assets/buildings/engineer_workshop.png",
+      "x": 920,
+      "y": 1450,
+      "scale": 0.85,
+      "kind": "building",
+      "width": 241,
+      "height": 177,
+      "source_width": 284,
+      "source_height": 208,
+      "label": "Municipal repair shop",
+      "base_path": "assets/buildings/engineer_workshop_base.png",
+      "roof_path": "assets/buildings/engineer_workshop_roof.png",
+      "collision": [
+        241.0,
+        177.0,
+        0.0,
+        -88.5
+      ]
+    },
+    {
+      "asset": "clock_tower",
+      "path": "assets/buildings/clock_tower.png",
+      "x": 1600,
+      "y": 1090,
+      "scale": 1.03,
+      "kind": "building",
+      "width": 99,
+      "height": 289,
+      "source_width": 96,
+      "source_height": 281,
+      "label": "Meridian Clock",
+      "base_path": "assets/buildings/clock_tower_base.png",
+      "roof_path": "assets/buildings/clock_tower_roof.png",
+      "collision": [
+        99.0,
+        289.0,
+        0.0,
+        -144.5
+      ]
+    },
+    {
+      "asset": "market_burgundy",
+      "path": "assets/props/market_burgundy.png",
+      "x": 1210,
+      "y": 1400,
+      "scale": 0.73,
+      "kind": "prop",
+      "width": 78,
+      "height": 100,
+      "source_width": 107,
+      "source_height": 137,
+      "label": "market burgundy",
+      "collision": [
+        58.5,
+        22.0,
+        0,
+        -11.0
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 1157,
+      "y": 1414,
+      "scale": 0.33,
+      "kind": "prop",
+      "width": 22,
+      "height": 34,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        16.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "market_teal",
+      "path": "assets/props/market_teal.png",
+      "x": 1380,
+      "y": 1400,
+      "scale": 0.73,
+      "kind": "prop",
+      "width": 75,
+      "height": 100,
+      "source_width": 103,
+      "source_height": 137,
+      "label": "market teal",
+      "collision": [
+        56.25,
+        22.0,
+        0,
+        -11.0
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 1327,
+      "y": 1414,
+      "scale": 0.33,
+      "kind": "prop",
+      "width": 22,
+      "height": 34,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        16.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "market_teal",
+      "path": "assets/props/market_teal.png",
+      "x": 1550,
+      "y": 1400,
+      "scale": 0.73,
+      "kind": "prop",
+      "width": 75,
+      "height": 100,
+      "source_width": 103,
+      "source_height": 137,
+      "label": "market teal",
+      "collision": [
+        56.25,
+        22.0,
+        0,
+        -11.0
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 1497,
+      "y": 1414,
+      "scale": 0.33,
+      "kind": "prop",
+      "width": 22,
+      "height": 34,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        16.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "market_burgundy",
+      "path": "assets/props/market_burgundy.png",
+      "x": 1210,
+      "y": 1580,
+      "scale": 0.73,
+      "kind": "prop",
+      "width": 78,
+      "height": 100,
+      "source_width": 107,
+      "source_height": 137,
+      "label": "market burgundy",
+      "collision": [
+        58.5,
+        22.0,
+        0,
+        -11.0
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 1157,
+      "y": 1594,
+      "scale": 0.33,
+      "kind": "prop",
+      "width": 22,
+      "height": 34,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        16.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "market_teal",
+      "path": "assets/props/market_teal.png",
+      "x": 1380,
+      "y": 1580,
+      "scale": 0.73,
+      "kind": "prop",
+      "width": 75,
+      "height": 100,
+      "source_width": 103,
+      "source_height": 137,
+      "label": "market teal",
+      "collision": [
+        56.25,
+        22.0,
+        0,
+        -11.0
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 1327,
+      "y": 1594,
+      "scale": 0.33,
+      "kind": "prop",
+      "width": 22,
+      "height": 34,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        16.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "market_teal",
+      "path": "assets/props/market_teal.png",
+      "x": 1550,
+      "y": 1580,
+      "scale": 0.73,
+      "kind": "prop",
+      "width": 75,
+      "height": 100,
+      "source_width": 103,
+      "source_height": 137,
+      "label": "market teal",
+      "collision": [
+        56.25,
+        22.0,
+        0,
+        -11.0
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 1497,
+      "y": 1594,
+      "scale": 0.33,
+      "kind": "prop",
+      "width": 22,
+      "height": 34,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        16.5,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "bench",
+      "path": "assets/props/bench.png",
+      "x": 1130,
+      "y": 1170,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 57,
+      "height": 45,
+      "source_width": 103,
+      "source_height": 81,
+      "label": "bench",
+      "collision": [
+        42.75,
+        9.9,
+        0,
+        -4.95
+      ]
+    },
+    {
+      "asset": "bench",
+      "path": "assets/props/bench.png",
+      "x": 1510,
+      "y": 1170,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 57,
+      "height": 45,
+      "source_width": 103,
+      "source_height": 81,
+      "label": "bench",
+      "collision": [
+        42.75,
+        9.9,
+        0,
+        -4.95
+      ]
+    },
+    {
+      "asset": "canal_house",
+      "path": "assets/buildings/canal_house.png",
+      "x": 1660,
+      "y": 700,
+      "scale": 1,
+      "kind": "building",
+      "width": 114,
+      "height": 185,
+      "source_width": 114,
+      "source_height": 185,
+      "label": "Towpath house",
+      "base_path": "assets/buildings/canal_house_base.png",
+      "roof_path": "assets/buildings/canal_house_roof.png",
+      "collision": [
+        114.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "canal_house",
+      "path": "assets/buildings/canal_house.png",
+      "x": 1660,
+      "y": 1930,
+      "scale": 1,
+      "kind": "building",
+      "width": 114,
+      "height": 185,
+      "source_width": 114,
+      "source_height": 185,
+      "label": "Towpath house",
+      "base_path": "assets/buildings/canal_house_base.png",
+      "roof_path": "assets/buildings/canal_house_roof.png",
+      "collision": [
+        114.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "canal_house",
+      "path": "assets/buildings/canal_house.png",
+      "x": 1680,
+      "y": 2240,
+      "scale": 1,
+      "kind": "building",
+      "width": 114,
+      "height": 185,
+      "source_width": 114,
+      "source_height": 185,
+      "label": "Towpath house",
+      "base_path": "assets/buildings/canal_house_base.png",
+      "roof_path": "assets/buildings/canal_house_roof.png",
+      "collision": [
+        114.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "railway_hall",
+      "path": "assets/buildings/railway_hall.png",
+      "x": 2640,
+      "y": 575,
+      "scale": 1.66,
+      "kind": "building",
+      "width": 443,
+      "height": 330,
+      "source_width": 267,
+      "source_height": 199,
+      "label": "Grand Meridian Terminal",
+      "base_path": "assets/buildings/railway_hall_base.png",
+      "roof_path": "assets/buildings/railway_hall_roof.png",
+      "collision": [
+        443.0,
+        330.0,
+        0.0,
+        -165.0
+      ]
+    },
+    {
+      "asset": "merchant_house",
+      "path": "assets/buildings/merchant_house.png",
+      "x": 2210,
+      "y": 550,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 108,
+      "height": 152,
+      "source_width": 132,
+      "source_height": 185,
+      "label": "Station Quarter",
+      "base_path": "assets/buildings/merchant_house_base.png",
+      "roof_path": "assets/buildings/merchant_house_roof.png",
+      "collision": [
+        108.0,
+        152.0,
+        0.0,
+        -76.0
+      ]
+    },
+    {
+      "asset": "stone_townhouse",
+      "path": "assets/buildings/stone_townhouse.png",
+      "x": 2350,
+      "y": 550,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 144,
+      "height": 152,
+      "source_width": 176,
+      "source_height": 185,
+      "label": "Station Quarter",
+      "base_path": "assets/buildings/stone_townhouse_base.png",
+      "roof_path": "assets/buildings/stone_townhouse_roof.png",
+      "collision": [
+        144.0,
+        152.0,
+        0.0,
+        -76.0
+      ]
+    },
+    {
+      "asset": "victorian_manor",
+      "path": "assets/buildings/victorian_manor.png",
+      "x": 3030,
+      "y": 540,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 183,
+      "height": 203,
+      "source_width": 223,
+      "source_height": 248,
+      "label": "Station Quarter",
+      "base_path": "assets/buildings/victorian_manor_base.png",
+      "roof_path": "assets/buildings/victorian_manor_roof.png",
+      "collision": [
+        183.0,
+        203.0,
+        0.0,
+        -101.5
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 3310,
+      "y": 535,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 195,
+      "height": 152,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Station Quarter",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        195.0,
+        152.0,
+        0.0,
+        -76.0
+      ]
+    },
+    {
+      "asset": "worker_house",
+      "path": "assets/buildings/worker_house.png",
+      "x": 3480,
+      "y": 540,
+      "scale": 0.82,
+      "kind": "building",
+      "width": 90,
+      "height": 194,
+      "source_width": 110,
+      "source_height": 237,
+      "label": "Station Quarter",
+      "base_path": "assets/buildings/worker_house_base.png",
+      "roof_path": "assets/buildings/worker_house_roof.png",
+      "collision": [
+        90.0,
+        194.0,
+        0.0,
+        -97.0
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 2210,
+      "y": 830,
+      "scale": 0.84,
+      "kind": "building",
+      "width": 200,
+      "height": 155,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Freight store",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        200.0,
+        155.0,
+        0.0,
+        -77.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 2280,
+      "y": 852,
+      "scale": 0.5,
+      "kind": "prop",
+      "width": 34,
+      "height": 52,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        25.5,
+        11.44,
+        0,
+        -5.72
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 2480,
+      "y": 830,
+      "scale": 0.84,
+      "kind": "building",
+      "width": 200,
+      "height": 155,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Freight store",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        200.0,
+        155.0,
+        0.0,
+        -77.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 2550,
+      "y": 852,
+      "scale": 0.5,
+      "kind": "prop",
+      "width": 34,
+      "height": 52,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        25.5,
+        11.44,
+        0,
+        -5.72
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 2770,
+      "y": 830,
+      "scale": 0.84,
+      "kind": "building",
+      "width": 200,
+      "height": 155,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Freight store",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        200.0,
+        155.0,
+        0.0,
+        -77.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 2840,
+      "y": 852,
+      "scale": 0.5,
+      "kind": "prop",
+      "width": 34,
+      "height": 52,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        25.5,
+        11.44,
+        0,
+        -5.72
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 3090,
+      "y": 830,
+      "scale": 0.84,
+      "kind": "building",
+      "width": 200,
+      "height": 155,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Freight store",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        200.0,
+        155.0,
+        0.0,
+        -77.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 3160,
+      "y": 852,
+      "scale": 0.5,
+      "kind": "prop",
+      "width": 34,
+      "height": 52,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        25.5,
+        11.44,
+        0,
+        -5.72
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 3390,
+      "y": 830,
+      "scale": 0.84,
+      "kind": "building",
+      "width": 200,
+      "height": 155,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Freight store",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        200.0,
+        155.0,
+        0.0,
+        -77.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 3460,
+      "y": 852,
+      "scale": 0.5,
+      "kind": "prop",
+      "width": 34,
+      "height": 52,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        25.5,
+        11.44,
+        0,
+        -5.72
+      ]
+    },
+    {
+      "asset": "engineer_workshop",
+      "path": "assets/buildings/engineer_workshop.png",
+      "x": 2280,
+      "y": 1110,
+      "scale": 1,
+      "kind": "building",
+      "width": 284,
+      "height": 208,
+      "source_width": 284,
+      "source_height": 208,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/engineer_workshop_base.png",
+      "roof_path": "assets/buildings/engineer_workshop_roof.png",
+      "collision": [
+        284.0,
+        208.0,
+        0.0,
+        -104.0
+      ]
+    },
+    {
+      "asset": "pressure_tank",
+      "path": "assets/props/pressure_tank.png",
+      "x": 2398,
+      "y": 1146,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 42,
+      "height": 78,
+      "source_width": 76,
+      "source_height": 142,
+      "label": "pressure tank",
+      "collision": [
+        31.5,
+        17.16,
+        0,
+        -8.58
+      ]
+    },
+    {
+      "asset": "glass_workshop",
+      "path": "assets/buildings/glass_workshop.png",
+      "x": 2610,
+      "y": 1090,
+      "scale": 1,
+      "kind": "building",
+      "width": 182,
+      "height": 185,
+      "source_width": 182,
+      "source_height": 185,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/glass_workshop_base.png",
+      "roof_path": "assets/buildings/glass_workshop_roof.png",
+      "collision": [
+        182.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 2728,
+      "y": 1126,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 37,
+      "height": 57,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        27.75,
+        12.540000000000001,
+        0,
+        -6.2700000000000005
+      ]
+    },
+    {
+      "asset": "pump_house",
+      "path": "assets/buildings/pump_house.png",
+      "x": 2920,
+      "y": 1100,
+      "scale": 1,
+      "kind": "building",
+      "width": 186,
+      "height": 202,
+      "source_width": 186,
+      "source_height": 202,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/pump_house_base.png",
+      "roof_path": "assets/buildings/pump_house_roof.png",
+      "collision": [
+        186.0,
+        202.0,
+        0.0,
+        -101.0
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 3038,
+      "y": 1136,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 37,
+      "height": 57,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        27.75,
+        12.540000000000001,
+        0,
+        -6.2700000000000005
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 3290,
+      "y": 1120,
+      "scale": 1,
+      "kind": "building",
+      "width": 238,
+      "height": 185,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        238.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "barrels",
+      "path": "assets/props/barrels.png",
+      "x": 3408,
+      "y": 1156,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 41,
+      "height": 33,
+      "source_width": 75,
+      "source_height": 60,
+      "label": "barrels",
+      "collision": [
+        30.75,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "old_workshop",
+      "path": "assets/buildings/old_workshop.png",
+      "x": 3480,
+      "y": 1100,
+      "scale": 1,
+      "kind": "building",
+      "width": 122,
+      "height": 185,
+      "source_width": 122,
+      "source_height": 185,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/old_workshop_base.png",
+      "roof_path": "assets/buildings/old_workshop_roof.png",
+      "collision": [
+        122.0,
+        185.0,
+        0.0,
+        -92.5
+      ]
+    },
+    {
+      "asset": "pressure_tank",
+      "path": "assets/props/pressure_tank.png",
+      "x": 3598,
+      "y": 1136,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 42,
+      "height": 78,
+      "source_width": 76,
+      "source_height": 142,
+      "label": "pressure tank",
+      "collision": [
+        31.5,
+        17.16,
+        0,
+        -8.58
+      ]
+    },
+    {
+      "asset": "pump_house",
+      "path": "assets/buildings/pump_house.png",
+      "x": 2290,
+      "y": 1450,
+      "scale": 1,
+      "kind": "building",
+      "width": 186,
+      "height": 202,
+      "source_width": 186,
+      "source_height": 202,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/pump_house_base.png",
+      "roof_path": "assets/buildings/pump_house_roof.png",
+      "collision": [
+        186.0,
+        202.0,
+        0.0,
+        -101.0
+      ]
+    },
+    {
+      "asset": "pressure_tank",
+      "path": "assets/props/pressure_tank.png",
+      "x": 2408,
+      "y": 1486,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 42,
+      "height": 78,
+      "source_width": 76,
+      "source_height": 142,
+      "label": "pressure tank",
+      "collision": [
+        31.5,
+        17.16,
+        0,
+        -8.58
+      ]
+    },
+    {
+      "asset": "foundry",
+      "path": "assets/buildings/foundry.png",
+      "x": 2600,
+      "y": 1470,
+      "scale": 1,
+      "kind": "building",
+      "width": 237,
+      "height": 233,
+      "source_width": 237,
+      "source_height": 233,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/foundry_base.png",
+      "roof_path": "assets/buildings/foundry_roof.png",
+      "collision": [
+        237.0,
+        233.0,
+        0.0,
+        -116.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 2718,
+      "y": 1506,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 37,
+      "height": 57,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        27.75,
+        12.540000000000001,
+        0,
+        -6.2700000000000005
+      ]
+    },
+    {
+      "asset": "foundry",
+      "path": "assets/buildings/foundry.png",
+      "x": 2910,
+      "y": 1460,
+      "scale": 1,
+      "kind": "building",
+      "width": 237,
+      "height": 233,
+      "source_width": 237,
+      "source_height": 233,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/foundry_base.png",
+      "roof_path": "assets/buildings/foundry_roof.png",
+      "collision": [
+        237.0,
+        233.0,
+        0.0,
+        -116.5
+      ]
+    },
+    {
+      "asset": "pressure_tank",
+      "path": "assets/props/pressure_tank.png",
+      "x": 3028,
+      "y": 1496,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 42,
+      "height": 78,
+      "source_width": 76,
+      "source_height": 142,
+      "label": "pressure tank",
+      "collision": [
+        31.5,
+        17.16,
+        0,
+        -8.58
+      ]
+    },
+    {
+      "asset": "foundry",
+      "path": "assets/buildings/foundry.png",
+      "x": 3310,
+      "y": 1460,
+      "scale": 1,
+      "kind": "building",
+      "width": 237,
+      "height": 233,
+      "source_width": 237,
+      "source_height": 233,
+      "label": "Ironreach engineering works",
+      "base_path": "assets/buildings/foundry_base.png",
+      "roof_path": "assets/buildings/foundry_roof.png",
+      "collision": [
+        237.0,
+        233.0,
+        0.0,
+        -116.5
+      ]
+    },
+    {
+      "asset": "barrels",
+      "path": "assets/props/barrels.png",
+      "x": 3428,
+      "y": 1496,
+      "scale": 0.55,
+      "kind": "prop",
+      "width": 41,
+      "height": 33,
+      "source_width": 75,
+      "source_height": 60,
+      "label": "barrels",
+      "collision": [
+        30.75,
+        8,
+        0,
+        -4
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 3370,
+      "y": 1930,
+      "scale": 0.98,
+      "kind": "building",
+      "width": 233,
+      "height": 181,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Harbor bonded warehouse",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        233.0,
+        181.0,
+        0.0,
+        -90.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 3466,
+      "y": 1954,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 41,
+      "height": 62,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        30.75,
+        13.64,
+        0,
+        -6.82
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 3270,
+      "y": 2000,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 3370,
+      "y": 2230,
+      "scale": 0.98,
+      "kind": "building",
+      "width": 233,
+      "height": 181,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Harbor bonded warehouse",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        233.0,
+        181.0,
+        0.0,
+        -90.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 3466,
+      "y": 2254,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 41,
+      "height": 62,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        30.75,
+        13.64,
+        0,
+        -6.82
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 3270,
+      "y": 2300,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 3290,
+      "y": 2570,
+      "scale": 0.98,
+      "kind": "building",
+      "width": 233,
+      "height": 181,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Harbor bonded warehouse",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        233.0,
+        181.0,
+        0.0,
+        -90.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 3386,
+      "y": 2594,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 41,
+      "height": 62,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        30.75,
+        13.64,
+        0,
+        -6.82
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 3190,
+      "y": 2640,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 2850,
+      "y": 2570,
+      "scale": 0.98,
+      "kind": "building",
+      "width": 233,
+      "height": 181,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Harbor bonded warehouse",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        233.0,
+        181.0,
+        0.0,
+        -90.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 2946,
+      "y": 2594,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 41,
+      "height": 62,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        30.75,
+        13.64,
+        0,
+        -6.82
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 2750,
+      "y": 2640,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "warehouse",
+      "path": "assets/buildings/warehouse.png",
+      "x": 2540,
+      "y": 2570,
+      "scale": 0.98,
+      "kind": "building",
+      "width": 233,
+      "height": 181,
+      "source_width": 238,
+      "source_height": 185,
+      "label": "Harbor bonded warehouse",
+      "base_path": "assets/buildings/warehouse_base.png",
+      "roof_path": "assets/buildings/warehouse_roof.png",
+      "collision": [
+        233.0,
+        181.0,
+        0.0,
+        -90.5
+      ]
+    },
+    {
+      "asset": "crates",
+      "path": "assets/props/crates.png",
+      "x": 2636,
+      "y": 2594,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 41,
+      "height": 62,
+      "source_width": 68,
+      "source_height": 104,
+      "label": "crates",
+      "collision": [
+        30.75,
+        13.64,
+        0,
+        -6.82
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 2440,
+      "y": 2640,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "pump_house",
+      "path": "assets/buildings/pump_house.png",
+      "x": 295,
+      "y": 2490,
+      "scale": 0.9,
+      "kind": "building",
+      "width": 167,
+      "height": 182,
+      "source_width": 186,
+      "source_height": 202,
+      "label": "Retired pumping works",
+      "base_path": "assets/buildings/pump_house_base.png",
+      "roof_path": "assets/buildings/pump_house_roof.png",
+      "collision": [
+        167.0,
+        182.0,
+        0.0,
+        -91.0
+      ]
+    },
+    {
+      "asset": "pressure_tank",
+      "path": "assets/props/pressure_tank.png",
+      "x": 110,
+      "y": 2520,
+      "scale": 0.8,
+      "kind": "prop",
+      "width": 61,
+      "height": 114,
+      "source_width": 76,
+      "source_height": 142,
+      "label": "pressure tank",
+      "collision": [
+        45.75,
+        25.080000000000002,
+        0,
+        -12.540000000000001
+      ]
+    },
+    {
+      "asset": "pipe_elbow",
+      "path": "assets/props/pipe_elbow.png",
+      "x": 435,
+      "y": 2520,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 38,
+      "height": 55,
+      "source_width": 64,
+      "source_height": 91,
+      "label": "pipe elbow",
+      "collision": [
+        28.5,
+        12.1,
+        0,
+        -6.05
+      ]
+    },
+    {
+      "asset": "glass_workshop",
+      "path": "assets/buildings/glass_workshop.png",
+      "x": 1410,
+      "y": 2450,
+      "scale": 1.02,
+      "kind": "building",
+      "width": 186,
+      "height": 189,
+      "source_width": 182,
+      "source_height": 185,
+      "label": "Glasshouse workshop",
+      "base_path": "assets/buildings/glass_workshop_base.png",
+      "roof_path": "assets/buildings/glass_workshop_roof.png",
+      "collision": [
+        186.0,
+        189.0,
+        0.0,
+        -94.5
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 202,
+      "y": 1630,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 747,
+      "y": 1610,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 1080,
+      "y": 2050,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 1520,
+      "y": 2070,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 2320,
+      "y": 1560,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "cargo_cart",
+      "path": "assets/props/cargo_cart.png",
+      "x": 3460,
+      "y": 2420,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 68,
+      "height": 58,
+      "source_width": 114,
+      "source_height": 97,
+      "label": "cargo cart",
+      "collision": [
+        51.0,
+        12.76,
+        0,
+        -6.38
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 100,
+      "y": 180,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 650,
+      "y": 310,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 745,
+      "y": 200,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 1150,
+      "y": 160,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 1550,
+      "y": 200,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 101,
+      "y": 2270,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 530,
+      "y": 2500,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 1200,
+      "y": 2220,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 1570,
+      "y": 2420,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 1520,
+      "y": 1120,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 1690,
+      "y": 1110,
+      "scale": 0.9,
+      "kind": "prop",
+      "width": 65,
+      "height": 72,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        48.75,
+        15.84,
+        0,
+        -7.92
+      ]
+    },
+    {
+      "asset": "dock_crane",
+      "path": "assets/props/dock_crane.png",
+      "x": 2260,
+      "y": 1730,
+      "scale": 1,
+      "kind": "prop",
+      "width": 168,
+      "height": 112,
+      "source_width": 168,
+      "source_height": 112,
+      "label": "dock crane",
+      "collision": [
+        126.0,
+        24.64,
+        0,
+        -12.32
+      ]
+    },
+    {
+      "asset": "dock_crane",
+      "path": "assets/props/dock_crane.png",
+      "x": 3060,
+      "y": 1810,
+      "scale": 1,
+      "kind": "prop",
+      "width": 168,
+      "height": 112,
+      "source_width": 168,
+      "source_height": 112,
+      "label": "dock crane",
+      "collision": [
+        126.0,
+        24.64,
+        0,
+        -12.32
+      ]
+    },
+    {
+      "asset": "dock_crane",
+      "path": "assets/props/dock_crane.png",
+      "x": 3040,
+      "y": 2300,
+      "scale": 1,
+      "kind": "prop",
+      "width": 168,
+      "height": 112,
+      "source_width": 168,
+      "source_height": 112,
+      "label": "dock crane",
+      "collision": [
+        126.0,
+        24.64,
+        0,
+        -12.32
+      ]
+    },
+    {
+      "asset": "dock",
+      "path": "assets/props/dock.png",
+      "x": 2520,
+      "y": 1640,
+      "scale": 1,
+      "kind": "prop",
+      "width": 148,
+      "height": 140,
+      "source_width": 148,
+      "source_height": 140,
+      "label": "dock"
+    },
+    {
+      "asset": "dock",
+      "path": "assets/props/dock.png",
+      "x": 2770,
+      "y": 1640,
+      "scale": 1,
+      "kind": "prop",
+      "width": 148,
+      "height": 140,
+      "source_width": 148,
+      "source_height": 140,
+      "label": "dock"
+    },
+    {
+      "asset": "dock",
+      "path": "assets/props/dock.png",
+      "x": 3150,
+      "y": 2040,
+      "scale": 1,
+      "kind": "prop",
+      "width": 148,
+      "height": 140,
+      "source_width": 148,
+      "source_height": 140,
+      "label": "dock"
+    },
+    {
+      "asset": "steam_tug",
+      "path": "assets/props/steam_tug.png",
+      "x": 2700,
+      "y": 1990,
+      "scale": 1.1,
+      "kind": "prop",
+      "width": 180,
+      "height": 90,
+      "source_width": 164,
+      "source_height": 82,
+      "label": "steam tug"
+    },
+    {
+      "asset": "steam_tug",
+      "path": "assets/props/steam_tug.png",
+      "x": 2190,
+      "y": 2060,
+      "scale": 0.8,
+      "kind": "prop",
+      "width": 131,
+      "height": 66,
+      "source_width": 164,
+      "source_height": 82,
+      "label": "steam tug"
+    },
+    {
+      "asset": "steam_locomotive",
+      "path": "assets/props/steam_locomotive.png",
+      "x": 2860,
+      "y": 224,
+      "scale": 1,
+      "kind": "prop",
+      "width": 184,
+      "height": 66,
+      "source_width": 184,
+      "source_height": 66,
+      "label": "steam locomotive"
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 75,
+      "y": 805,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 1030,
+      "y": 805,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 1540,
+      "y": 805,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 1690,
+      "y": 1270,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 1100,
+      "y": 1620,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 1600,
+      "y": 1770,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 630,
+      "y": 2140,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 1050,
+      "y": 2550,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 2180,
+      "y": 850,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 2770,
+      "y": 850,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 3480,
+      "y": 850,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 2140,
+      "y": 1240,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 3450,
+      "y": 1550,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 3290,
+      "y": 2360,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "street_lamp",
+      "path": "assets/props/street_lamp.png",
+      "x": 2320,
+      "y": 2470,
+      "scale": 0.6,
+      "kind": "prop",
+      "width": 20,
+      "height": 87,
+      "source_width": 34,
+      "source_height": 145,
+      "label": "street lamp",
+      "collision": [
+        15.0,
+        19.14,
+        0,
+        -9.57
+      ]
+    },
+    {
+      "asset": "merchant_house",
+      "path": "assets/buildings/merchant_house.png",
+      "x": 1450,
+      "y": 730,
+      "scale": 0.76,
+      "kind": "building",
+      "width": 100,
+      "height": 141,
+      "source_width": 132,
+      "source_height": 185,
+      "label": "Old Ward infill residence",
+      "base_path": "assets/buildings/merchant_house_base.png",
+      "roof_path": "assets/buildings/merchant_house_roof.png",
+      "collision": [
+        100.0,
+        141.0,
+        0.0,
+        -70.5
+      ]
+    },
+    {
+      "asset": "canal_house",
+      "path": "assets/buildings/canal_house.png",
+      "x": 790,
+      "y": 2160,
+      "scale": 0.76,
+      "kind": "building",
+      "width": 87,
+      "height": 141,
+      "source_width": 114,
+      "source_height": 185,
+      "label": "Old Ward infill residence",
+      "base_path": "assets/buildings/canal_house_base.png",
+      "roof_path": "assets/buildings/canal_house_roof.png",
+      "collision": [
+        87.0,
+        141.0,
+        0.0,
+        -70.5
+      ]
+    },
+    {
+      "asset": "worker_house_green",
+      "path": "assets/buildings/worker_house_green.png",
+      "x": 1285,
+      "y": 2160,
+      "scale": 0.62,
+      "kind": "building",
+      "width": 68,
+      "height": 147,
+      "source_width": 110,
+      "source_height": 237,
+      "label": "Old Ward infill residence",
+      "base_path": "assets/buildings/worker_house_green_base.png",
+      "roof_path": "assets/buildings/worker_house_green_roof.png",
+      "collision": [
+        68.0,
+        147.0,
+        0.0,
+        -73.5
+      ]
+    },
+    {
+      "asset": "canal_house",
+      "path": "assets/buildings/canal_house.png",
+      "x": 790,
+      "y": 2580,
+      "scale": 0.76,
+      "kind": "building",
+      "width": 87,
+      "height": 141,
+      "source_width": 114,
+      "source_height": 185,
+      "label": "Old Ward infill residence",
+      "base_path": "assets/buildings/canal_house_base.png",
+      "roof_path": "assets/buildings/canal_house_roof.png",
+      "collision": [
+        87.0,
+        141.0,
+        0.0,
+        -70.5
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 1105,
+      "y": 2310,
+      "scale": 0.8,
+      "kind": "prop",
+      "width": 58,
+      "height": 64,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        43.5,
+        14.08,
+        0,
+        -7.04
+      ]
+    },
+    {
+      "asset": "courtyard_tree",
+      "path": "assets/props/courtyard_tree.png",
+      "x": 2110,
+      "y": 360,
+      "scale": 0.8,
+      "kind": "prop",
+      "width": 58,
+      "height": 64,
+      "source_width": 72,
+      "source_height": 80,
+      "label": "courtyard tree",
+      "collision": [
+        43.5,
+        14.08,
+        0,
+        -7.04
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 300,
+      "y": 1182,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 880,
+      "y": 1182,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 1020,
+      "y": 927,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 1020,
+      "y": 582,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 2120,
+      "y": 1192,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 2920,
+      "y": 1192,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 2300,
+      "y": 1542,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    },
+    {
+      "asset": "valve",
+      "path": "assets/props/valve.png",
+      "x": 3450,
+      "y": 1542,
+      "scale": 0.45,
+      "kind": "prop",
+      "width": 32,
+      "height": 44,
+      "source_width": 70,
+      "source_height": 98,
+      "label": "valve",
+      "collision": [
+        24.0,
+        9.68,
+        0,
+        -4.84
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "animation": "steam",
+      "x": 545,
+      "y": 755,
+      "scale": 1.4,
+      "phase": 7
+    },
+    {
+      "animation": "furnace",
+      "x": 487,
+      "y": 1093,
+      "scale": 1,
+      "phase": 6
+    },
+    {
+      "animation": "sparks",
+      "x": 505,
+      "y": 1082,
+      "scale": 0.7,
+      "phase": 6
+    },
+    {
+      "animation": "steam",
+      "x": 795,
+      "y": 755,
+      "scale": 1.4,
+      "phase": 3
+    },
+    {
+      "animation": "furnace",
+      "x": 737,
+      "y": 1093,
+      "scale": 1,
+      "phase": 6
+    },
+    {
+      "animation": "sparks",
+      "x": 755,
+      "y": 1082,
+      "scale": 0.7,
+      "phase": 1
+    },
+    {
+      "animation": "steam",
+      "x": 340,
+      "y": 750,
+      "scale": 0.8,
+      "phase": 4
+    },
+    {
+      "animation": "steam",
+      "x": 540,
+      "y": 750,
+      "scale": 0.8,
+      "phase": 6
+    },
+    {
+      "animation": "steam",
+      "x": 750,
+      "y": 750,
+      "scale": 0.8,
+      "phase": 4
+    },
+    {
+      "animation": "drive_gear",
+      "x": 916,
+      "y": 1090,
+      "scale": 0.7,
+      "phase": 0
+    },
+    {
+      "animation": "sparks",
+      "x": 976,
+      "y": 1418,
+      "scale": 0.7,
+      "phase": 3
+    },
+    {
+      "animation": "drive_gear",
+      "x": 2905,
+      "y": 1058,
+      "scale": 0.7,
+      "phase": 5
+    },
+    {
+      "animation": "drive_gear",
+      "x": 2275,
+      "y": 1408,
+      "scale": 0.7,
+      "phase": 6
+    },
+    {
+      "animation": "steam",
+      "x": 2696,
+      "y": 1192,
+      "scale": 1.3,
+      "phase": 7
+    },
+    {
+      "animation": "furnace",
+      "x": 2644,
+      "y": 1449,
+      "scale": 0.8,
+      "phase": 3
+    },
+    {
+      "animation": "sparks",
+      "x": 2664,
+      "y": 1440,
+      "scale": 0.6,
+      "phase": 0
+    },
+    {
+      "animation": "steam",
+      "x": 3006,
+      "y": 1182,
+      "scale": 1.3,
+      "phase": 7
+    },
+    {
+      "animation": "furnace",
+      "x": 2954,
+      "y": 1439,
+      "scale": 0.8,
+      "phase": 5
+    },
+    {
+      "animation": "sparks",
+      "x": 2974,
+      "y": 1430,
+      "scale": 0.6,
+      "phase": 1
+    },
+    {
+      "animation": "steam",
+      "x": 3406,
+      "y": 1182,
+      "scale": 1.3,
+      "phase": 2
+    },
+    {
+      "animation": "furnace",
+      "x": 3354,
+      "y": 1439,
+      "scale": 0.8,
+      "phase": 2
+    },
+    {
+      "animation": "sparks",
+      "x": 3374,
+      "y": 1430,
+      "scale": 0.6,
+      "phase": 1
+    },
+    {
+      "animation": "steam",
+      "x": 2663,
+      "y": 1944,
+      "scale": 0.8,
+      "phase": 3
+    },
+    {
+      "animation": "steam",
+      "x": 2163,
+      "y": 2025,
+      "scale": 0.6,
+      "phase": 5
+    },
+    {
+      "animation": "steam",
+      "x": 2802,
+      "y": 184,
+      "scale": 1.15,
+      "phase": 5
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 75,
+      "y": 740,
+      "scale": 0.75,
+      "phase": 3
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 1030,
+      "y": 740,
+      "scale": 0.75,
+      "phase": 3
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 1540,
+      "y": 740,
+      "scale": 0.75,
+      "phase": 1
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 1690,
+      "y": 1205,
+      "scale": 0.75,
+      "phase": 2
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 1100,
+      "y": 1555,
+      "scale": 0.75,
+      "phase": 1
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 1600,
+      "y": 1705,
+      "scale": 0.75,
+      "phase": 1
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 630,
+      "y": 2075,
+      "scale": 0.75,
+      "phase": 3
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 1050,
+      "y": 2485,
+      "scale": 0.75,
+      "phase": 0
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 2180,
+      "y": 785,
+      "scale": 0.75,
+      "phase": 3
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 2770,
+      "y": 785,
+      "scale": 0.75,
+      "phase": 2
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 3480,
+      "y": 785,
+      "scale": 0.75,
+      "phase": 1
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 2140,
+      "y": 1175,
+      "scale": 0.75,
+      "phase": 2
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 3450,
+      "y": 1485,
+      "scale": 0.75,
+      "phase": 3
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 3290,
+      "y": 2295,
+      "scale": 0.75,
+      "phase": 0
+    },
+    {
+      "animation": "lamp_glow",
+      "x": 2320,
+      "y": 2405,
+      "scale": 0.75,
+      "phase": 2
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1794,
+      "y": 716,
+      "scale": 1,
+      "phase": 4
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2003,
+      "y": 1569,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1912,
+      "y": 1637,
+      "scale": 1,
+      "phase": 0
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2037,
+      "y": 1345,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2054,
+      "y": 2108,
+      "scale": 1,
+      "phase": 7
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1848,
+      "y": 334,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2911,
+      "y": 1795,
+      "scale": 1,
+      "phase": 7
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2397,
+      "y": 1672,
+      "scale": 1,
+      "phase": 7
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2611,
+      "y": 2299,
+      "scale": 1,
+      "phase": 0
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1967,
+      "y": 1977,
+      "scale": 1,
+      "phase": 4
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1944,
+      "y": 1531,
+      "scale": 1,
+      "phase": 5
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1817,
+      "y": 1456,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2629,
+      "y": 2291,
+      "scale": 1,
+      "phase": 2
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2165,
+      "y": 2279,
+      "scale": 1,
+      "phase": 2
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2506,
+      "y": 2147,
+      "scale": 1,
+      "phase": 5
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2211,
+      "y": 2372,
+      "scale": 1,
+      "phase": 7
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2227,
+      "y": 1701,
+      "scale": 1,
+      "phase": 7
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2525,
+      "y": 2224,
+      "scale": 1,
+      "phase": 0
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2580,
+      "y": 1667,
+      "scale": 1,
+      "phase": 6
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2893,
+      "y": 2267,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 3178,
+      "y": 1756,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2360,
+      "y": 2136,
+      "scale": 1,
+      "phase": 3
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1916,
+      "y": 460,
+      "scale": 1,
+      "phase": 5
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2724,
+      "y": 1601,
+      "scale": 1,
+      "phase": 3
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1924,
+      "y": 1275,
+      "scale": 1,
+      "phase": 4
+    },
+    {
+      "animation": "water_ripple",
+      "x": 3046,
+      "y": 1776,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2105,
+      "y": 1912,
+      "scale": 1,
+      "phase": 3
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1890,
+      "y": 95,
+      "scale": 1,
+      "phase": 5
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2188,
+      "y": 2313,
+      "scale": 1,
+      "phase": 2
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2586,
+      "y": 1898,
+      "scale": 1,
+      "phase": 2
+    },
+    {
+      "animation": "water_ripple",
+      "x": 3136,
+      "y": 2086,
+      "scale": 1,
+      "phase": 6
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1837,
+      "y": 1266,
+      "scale": 1,
+      "phase": 0
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2086,
+      "y": 2190,
+      "scale": 1,
+      "phase": 3
+    },
+    {
+      "animation": "water_ripple",
+      "x": 1849,
+      "y": 510,
+      "scale": 1,
+      "phase": 1
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2152,
+      "y": 2124,
+      "scale": 1,
+      "phase": 5
+    },
+    {
+      "animation": "water_ripple",
+      "x": 2164,
+      "y": 2142,
+      "scale": 1,
+      "phase": 7
+    }
+  ],
+  "water_collision_polygons": [
+    [
+      [
+        1970.0,
+        530.0
+      ],
+      [
+        1970.0,
+        0.0
+      ],
+      [
+        1740.0,
+        0.0
+      ],
+      [
+        1740.0,
+        560.0
+      ],
+      [
+        1790.0,
+        850.0
+      ],
+      [
+        1790.0,
+        1142.0
+      ],
+      [
+        2070.0,
+        1142.0
+      ],
+      [
+        2070.0,
+        760.0
+      ]
+    ],
+    [
+      [
+        1850.0,
+        1690.0
+      ],
+      [
+        1850.0,
+        2398.0
+      ],
+      [
+        2329.728260869565,
+        2398.0
+      ],
+      [
+        2370.0,
+        2320.0
+      ],
+      [
+        3180.0,
+        2320.0
+      ],
+      [
+        3180.0,
+        1600.0
+      ],
+      [
+        2340.0,
+        1600.0
+      ],
+      [
+        2070.0,
+        1410.0
+      ],
+      [
+        2070.0,
+        1232.0
+      ],
+      [
+        1790.0,
+        1232.0
+      ],
+      [
+        1790.0,
+        1400.0
+      ]
+    ],
+    [
+      [
+        1850.0,
+        2688.0
+      ],
+      [
+        2180.0,
+        2688.0
+      ],
+      [
+        2286.358695652174,
+        2482.0
+      ],
+      [
+        1850.0,
+        2482.0
+      ]
+    ]
+  ],
+  "bridges": [
+    [
+      1755,
+      1134,
+      2100,
+      1240
+    ],
+    [
+      1815,
+      2390,
+      2360,
+      2490
+    ]
+  ],
+  "districts": [
+    {
+      "name": "Copper Heights",
+      "rect": [
+        0,
+        0,
+        1710,
+        420
+      ]
+    },
+    {
+      "name": "Pressure Cathedral",
+      "rect": [
+        220,
+        760,
+        1080,
+        1520
+      ]
+    },
+    {
+      "name": "Meridian Market",
+      "rect": [
+        1100,
+        900,
+        1750,
+        1710
+      ]
+    },
+    {
+      "name": "Old Ward",
+      "rect": [
+        0,
+        420,
+        1710,
+        1600
+      ]
+    },
+    {
+      "name": "Workers Crescent",
+      "rect": [
+        0,
+        1600,
+        1760,
+        2688
+      ]
+    },
+    {
+      "name": "Grand Terminal",
+      "rect": [
+        2020,
+        0,
+        3584,
+        850
+      ]
+    },
+    {
+      "name": "Ironreach",
+      "rect": [
+        2080,
+        850,
+        3584,
+        1590
+      ]
+    },
+    {
+      "name": "Brasswater Harbor",
+      "rect": [
+        2100,
+        1600,
+        3584,
+        2688
+      ]
+    }
+  ]
+}

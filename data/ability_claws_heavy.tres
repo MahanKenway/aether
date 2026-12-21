@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ability_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Raptor Rend"
+description = "Quick heavy flurry that spends Pressure."
+power = 20
+target_type = 2
+ability_type = 0
+pressure_cost = 25
+hitstop_sec = 0.06
+duration_sec = 0.35
+strike_at_sec = 0.2
+knockback_power = 200.0

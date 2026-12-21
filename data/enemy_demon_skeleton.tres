@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/enemy_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/game/enemies/skel_demon.png" id="2_dem"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Demon Skeleton"
+max_hp = 200
+max_mp = 0
+strength = 13
+defense = 6
+speed = 6
+experience_reward = 80
+gold_reward = 40
+attack_power = 13
+resonance_contribution = 14
+crit_chance = 0.1
+crit_multiplier = 1.5
+attack_trauma = 0.4
+attack_hitstop = 0.06
+fracture_max = 80.0
+anim_set = "rtp"
+sprite_sheet = ExtResource("2_dem")
+anim_cell = Vector2(24, 32)
+sprite_rect = Rect2(0, 0, 0, 0)
+visual_scale = 2.0
+move_speed = 70.0
+detect_range = 300.0
+attack_range = 220.0
+attack_cooldown_sec = 1.7
+heart_drop_chance = 0.6
+pressure_drop_chance = 0.4
+is_ranged = true
+projectile_speed = 240.0
+preferred_range = 210.0
+volley_count = 2

@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="GameBalanceData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/game_balance.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+xp_base_next = 70
+xp_growth = 1.18
+xp_max_next = 1200
+level_hp_bonus = 15
+level_stat_bonus = 2
+combo_kill_bonus_gold = 3
+combo_kill_xp_mult = 1.15
+boss_bonus_gold = 40
+combo_milestone_hits = 5
+combo_milestone_resonance = 20
+combo_buff_mult = 1.25
+combo_buff_sec = 4.0
+parry_window_sec = 0.14
+parry_siphon_mult = 0.8
+parry_cooldown_sec = 0.35
+vent_lure_min_knockback = 200.0
+vent_lure_bonus_mult = 1.5
+vent_lure_stagger_sec = 1.2
+fracture_stagger_sec = 2.5
+fracture_bonus_mult = 1.5
+mark_range = 320.0
+room_clear_xp = 25
+room_clear_gold = 8
+input_buffer_sec = 0.15
+dash_iframe_ratio = 0.7
+action_buffer_sec = 0.3
+chain_window_sec = 0.7
+jump_buffer_sec = 0.15
+coyote_sec = 0.1
+variable_jump_sec = 0.2
+apex_hang = true
+jump_velocity = -323.0
+gravity_mult = 1.0
+boost_cd_resonant_sec = 0.8
+boost_cd_plain_sec = 2.5
+boost_active_window_sec = 0.45
+boost_fail_note_cd_sec = 0.8
+vent_cooldown_sec = 12.0

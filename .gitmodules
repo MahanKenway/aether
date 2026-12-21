@@ -1,0 +1,15 @@
+[submodule "skills/awesome-gamedev-agent-skills"]
+	path = skills/awesome-gamedev-agent-skills
+	url = https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git
+[submodule "skills/claude-code-game-studios"]
+	path = skills/claude-code-game-studios
+	url = https://github.com/donchitos/claude-code-game-studios.git
+[submodule "skills/claude-pxl"]
+	path = skills/claude-pxl
+	url = https://github.com/crsolver/claude-pxl.git
+[submodule "skills/godot-mcp"]
+	path = skills/godot-mcp
+	url = https://github.com/Coding-Solo/godot-mcp.git
+[submodule "skills/pixelfx"]
+	path = skills/pixelfx
+	url = https://github.com/patch-gg/pixelfx.git
